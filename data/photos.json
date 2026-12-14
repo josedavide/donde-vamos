@@ -25,32 +25,33 @@
 },
 "ev-apertura-cauterets-oco": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-apertura-grand-tourmalet-oco": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-apertura-luz-ardiden-oco": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Luz_Ardiden_%28Hautes-Pyr%C3%A9n%C3%A9es%29_1.jpg/1280px-Luz_Ardiden_%28Hautes-Pyr%C3%A9n%C3%A9es%29_1.jpg",
+"src": "https://es.wikipedia.org/wiki/Luz-Ardiden",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-apertura-peyragudes-oco": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-apertura-piau-oco": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-apertura-pont-espagne-oco": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-apertura-saint-lary-oco": {
@@ -67,7 +68,7 @@
 },
 "ev-b-cambre-aze-apertura": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-b-castanyera-begur": {
@@ -156,12 +157,12 @@
 },
 "ev-b-font-romeu-apertura": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-b-formigueres-apertura": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-b-grandvalira-apertura": {
@@ -184,7 +185,7 @@
 },
 "ev-b-les-angles-apertura": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-b-lucques-bize": {
@@ -230,18 +231,20 @@
 "fecha": "2026-10-06"
 },
 "ev-b-ordino-arcalis-apertura": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://instagram.fleu1-1.fna.fbcdn.net/v/t39.30808-6/937799694_1210393361660481_533200689172452531_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjA2NDQyNjkzNjE0ODc5MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=C7P-reIfFAsQ7kNvwGbLMlV&_nc_oc=AdrIgT3cBkImyEMEmtGu6fJE8fjnRmsjJrDlBvEPwS39psHgZK2cY97iZo-QoK7Q_hs&_nc_zt=23&_nc_ht=instagram.fleu1-1.fna&edm=ANo9K5cEAAAA&_nc_gid=lq9qs2t-k8Xxdd_125n-7A&_nc_tpa=Q5bMBQKNNuNG1cqAP90YQvZz4RVPtDlWPeNv2Yj_Cm_2AqH5HM0-OUkXjD6eTm2qiWr9d_1BTiWmXWeg6A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVBxjd1BLbE6mva7sWYJF2iiw9YiPjX8Ka-moPWl1d4Bw&oe=6B261ADE",
+"src": "https://www.ordinoarcalis.com/en/resort/opening-times",
+"site": "ordinoarcalis.com",
+"fecha": "2026-12-14"
 },
 "ev-b-pal-arinsal-apertura": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://instagram.fleu1-1.fna.fbcdn.net/v/t51.82787-15/958103724_1654200372372295_911015788815760556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQxNzk1MjU2MjYxMTg5Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=lHHblIdq5I0Q7kNvwGoid56&_nc_oc=AdotcUVherqljWI2pXcA9CaigzkMGUS5fFWuohjhtZ0434C9MKKRXa5EAUIaHTX7oMQ&_nc_zt=23&_nc_ht=instagram.fleu1-1.fna&edm=ANo9K5cEAAAA&_nc_gid=JLZf18xnLxCdpEumGgb-UQ&_nc_tpa=Q5bMBQIZcNJZuF_O8FODDieyhcEZbP-BTofW3y8TCxXXiy1-ZX8o73zDio2V2SzvYA-IyXY3x_re_7qtyA&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXAm92s6awaxhjvqoxaJ5cqfVRq-lI0HSWSGajjrZYgkw&oe=6B2631C6",
+"src": "https://www.palarinsal.com/en",
+"site": "palarinsal.com",
+"fecha": "2026-12-14"
 },
 "ev-b-porte-puymorens-apertura": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-b-salon-agricultura-perpignan": {
@@ -300,7 +303,7 @@
 },
 "ev-bolet-vilassar-dalt": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-bonbons-deveze-oce": {
@@ -311,7 +314,7 @@
 },
 "ev-brickania-montblanc": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-bruixes-sant-feliu-sasserra": {
@@ -334,12 +337,12 @@
 },
 "ev-castagnade-antraigues-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castagnade-chalencon-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castagnade-crouvelus-oce": {
@@ -348,13 +351,14 @@
 "wiki": 1
 },
 "ev-castagnade-desaignes-oce": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mairie_D%C3%A9saignes_2011-08-23-013.jpg/1280px-Mairie_D%C3%A9saignes_2011-08-23-013.jpg",
+"src": "https://fr.wikipedia.org/wiki/D%C3%A9saignes",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-castagnade-jaujac-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castagnade-joannas-oce": {
@@ -376,27 +380,28 @@
 },
 "ev-castagnade-meyras-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castagnade-privas-oce": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Privas2.jpg/1280px-Privas2.jpg",
+"src": "https://fr.wikipedia.org/wiki/Privas",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-castagnade-saint-pierreville-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castagnade-st-laurent-bains-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castagnade-vesseaux-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-castanyada-halloween-seu-urgell": {
@@ -437,7 +442,7 @@
 },
 "ev-chateau-hante-bourg-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-circa-auch-oco": {
@@ -448,7 +453,7 @@
 },
 "ev-clownic-torrelles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-cometas-gandia-va": {
@@ -471,27 +476,27 @@
 },
 "ev-diada-castellers-lleida": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-diada-castellers-sants": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-diada-del-roser-vilafranca": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-diada-moixiganguers-igualada": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-diada-santa-ursula-valls": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-diada-tots-sants-vilafranca": {
@@ -501,20 +506,22 @@
 "fecha": "2026-10-06"
 },
 "ev-diada-xiquets-reus": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/3_de_9_amb_folre_al_XXIX_Concurs_de_Castells.jpg/1280px-3_de_9_amb_folre_al_XXIX_Concurs_de_Castells.jpg",
+"src": "https://ca.wikipedia.org/wiki/Xiquets_de_Reus",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-diba-animals-fantastics-montesquiu": {
-"img": "https://do.diba.cat/imgs/baner-do-petit.jpg",
-"src": "https://do.diba.cat/data/ds/actesparcs/graella",
-"site": "do.diba.cat",
-"fecha": "2026-10-09"
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Castell_de_Montesquiu.jpg/1280px-Castell_de_Montesquiu.jpg",
+"src": "https://es.wikipedia.org/wiki/Castillo_de_Montesquiu",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-diba-fageda-collformic": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Les_agudes.jpg/1280px-Les_agudes.jpg",
+"src": "https://ca.wikipedia.org/wiki/Mass%C3%ADs_del_Montseny",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-diba-masia-mariona": {
 "error": "sin-imagen",
@@ -533,10 +540,9 @@
 "wiki": 1
 },
 "ev-diba-tines-vall-flequer": {
-"img": "https://do.diba.cat/imgs/baner-do-petit.jpg",
-"src": "https://do.diba.cat/data/ds/actesparcs/graella",
-"site": "do.diba.cat",
-"fecha": "2026-10-09"
+"error": "generica",
+"fecha": "2026-12-14",
+"wiki": 1
 },
 "ev-elfinena-ontinena-ar": {
 "error": "sin-imagen",
@@ -557,12 +563,12 @@
 },
 "ev-expo-guay-alcaniz-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-expocalamocha-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-exproreus-2026": {
@@ -573,12 +579,12 @@
 },
 "ev-feria-aceite-enguera-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-feria-agro-muro-alcoy-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-feria-animales-turia-va": {
@@ -624,9 +630,10 @@
 "fecha": "2026-10-06"
 },
 "ev-feria-olivo-calaceite-te": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/E61_Calaceit_des_de_Sant_Crist%C3%B2fol.jpg/1280px-E61_Calaceit_des_de_Sant_Crist%C3%B2fol.jpg",
+"src": "https://es.wikipedia.org/wiki/Calaceite",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-feria-otono-biescas-ar": {
 "img": "https://feriasenaragon.com/assets/sites/fer_cdir/shop_thumbnail_ferias_aragon-3ca41f5e53027020f9ea90a9664f9e085b700f41c0f694aa7915adae8b5e4ad6.jpg",
@@ -651,9 +658,10 @@
 "wiki": 1
 },
 "ev-ferias-otono-elizondo-na": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Panoramica_de_Elizondo.jpg/1280px-Panoramica_de_Elizondo.jpg",
+"src": "https://es.wikipedia.org/wiki/Elizondo",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-ferma-barbastro-ar": {
 "error": "sin-imagen",
@@ -662,17 +670,17 @@
 },
 "ev-festa-bolet-calella": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-festa-bolet-ribes": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-festa-bolet-seva": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-festa-clotxa-garcia": {
@@ -701,7 +709,7 @@
 },
 "ev-festival-magia-solsona": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-festival-pallasses-circ-cric": {
@@ -784,22 +792,22 @@
 },
 "ev-fiestas-villava-na": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-avet-espinelves": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-bolet-albanya": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-bolet-cantonigros": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-bolet-llagostera": {
@@ -828,22 +836,22 @@
 },
 "ev-fira-bruixes-lloret": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-bruixes-martorell": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-carbassa-sant-joan": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-cassalla-real-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-castanya-navarcles": {
@@ -866,12 +874,12 @@
 },
 "ev-fira-codony-tremp": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-de-fires-castelltercol": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-del-bosc-sant-celoni": {
@@ -900,23 +908,25 @@
 },
 "ev-fira-gall-vilafranca": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-guilleries": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-llenega-cardona": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CastellCardona.jpg/1280px-CastellCardona.jpg",
+"src": "https://ca.wikipedia.org/wiki/Cardona",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-fira-mediterrania-manresa": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Casa_d%27Exercicis_Espirituals_in_Manresa_%285%29.jpg/1280px-Casa_d%27Exercicis_Espirituals_in_Manresa_%285%29.jpg",
+"src": "https://fr.wikipedia.org/wiki/Manresa",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-fira-muntanya-vic": {
 "img": "https://www.vic.cat/ciutat/agenda/fira-de-la-muntanya-2026/@@images/image/large",
@@ -926,17 +936,17 @@
 },
 "ev-fira-nadal-banyoles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-nadal-cardedeu": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-nou-montesquiu": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-onda-va": {
@@ -947,17 +957,17 @@
 },
 "ev-fira-origens-olot": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-pessebre-olot": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-poma-barbens": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-rocaguinarda-olost": {
@@ -1010,17 +1020,17 @@
 },
 "ev-fira-tardor-sort": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-tio-arbucies": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-tofona-centelles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fira-torrada-sant-salvador-guardiola": {
@@ -1036,9 +1046,10 @@
 "fecha": "2026-10-06"
 },
 "ev-fira-tots-sants-cocentaina-va": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cocentaina_a_l%27ombra.JPG/1280px-Cocentaina_a_l%27ombra.JPG",
+"src": "https://ca.wikipedia.org/wiki/Cocentaina",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-fira-xocolata-ratafia-berga": {
 "img": "https://totnens.cat/wp-content/uploads/2024/11/fira-xocolata-i-ratafia-berga.jpg",
@@ -1047,9 +1058,10 @@
 "fecha": "2026-10-06"
 },
 "ev-fires-sant-narcis": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/3_de_10_dels_Minyons_a_Sant_Narc%C3%ADs_2014.jpg/1280px-3_de_10_dels_Minyons_a_Sant_Narc%C3%ADs_2014.jpg",
+"src": "https://ca.wikipedia.org/wiki/Diada_de_Sant_Narc%C3%ADs",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-fitruf-sarrion-te": {
 "img": "https://www.tuberuniversum.com/wp-content/uploads/2024/03/Una-feria-para-todos-los-publicos.jpg",
@@ -1058,9 +1070,10 @@
 "fecha": "2026-10-06"
 },
 "ev-flabiol-arbucies": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/130_Bassa_de_la_Farga_%28Arb%C3%BAcies%29.jpg/1280px-130_Bassa_de_la_Farga_%28Arb%C3%BAcies%29.jpg",
+"src": "https://es.wikipedia.org/wiki/Balsa_de_la_Farga",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-foire-pomme-oignon-vigan-oce": {
 "img": "https://www.levigan.fr/apidae/files/7480209_fpo.jpg",
@@ -1076,7 +1089,7 @@
 },
 "ev-foire-santons-arles-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-follarasca-ainsa-ar": {
@@ -1092,27 +1105,27 @@
 },
 "ev-fr-castanyada-saint-cyprien": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-collioure-lumiere-sur-mer": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-collioure-marche-noel": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-collioure-nochevieja": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-escape-amelia-les-angles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-feeries-noel-narbonne": {
@@ -1237,17 +1250,17 @@
 },
 "ev-fr-noel-canet": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-noel-perpignan": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-noel-sorede": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-fr-transbordeuse-cerbere": {
@@ -1312,7 +1325,7 @@
 },
 "ev-halloween-roure-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-halloween-sendaviva-na": {
@@ -1335,7 +1348,7 @@
 },
 "ev-halloween-vogue-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-huesca-es-dulce-ar": {
@@ -1346,7 +1359,7 @@
 },
 "ev-joc-joc-tona": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-jornadas-micologicas-ayerbe-ar": {
@@ -1397,7 +1410,7 @@
 },
 "ev-marche-noel-toulouse-oco": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-marionnettissimo-oco": {
@@ -1408,13 +1421,14 @@
 },
 "ev-mecanik-paradize-familia-oco": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-medieval-alcasser-va": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Alc%C3%A0sser._Entrada_Norte.JPG/1280px-Alc%C3%A0sser._Entrada_Norte.JPG",
+"src": "https://es.wikipedia.org/wiki/Alc%C3%A1cer",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-medieval-alfafar-va": {
 "img": "https://demercadosmedievales.info/wp-content/uploads/2026/02/Copia-de-alfafar_2026_fb_oct.jpg",
@@ -1466,7 +1480,7 @@
 },
 "ev-medieval-suria": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-medieval-turia-valencia-va": {
@@ -1513,12 +1527,12 @@
 },
 "ev-mercat-nadal-caldes": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-mercat-nadal-valls": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-mon-magic-seu": {
@@ -1529,12 +1543,12 @@
 },
 "ev-monstres-balazuc-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-mostra-gastronomica-garrigues": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-nadal-reis-montblanc": {
@@ -1646,19 +1660,22 @@
 "fecha": "2026-10-06"
 },
 "ev-noel-uzes-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.uzes.fr/wp-content/uploads/2026/09/csm_Mardis_nocturnes_Uzes_1_2020_085_d8ae1d80a6-1.jpg",
+"src": "https://www.uzes.fr/loisirs-et-sorties/animations-et-festivites/animations-et-festivites-2026",
+"site": "Ville d'Uzès, site officiel",
+"fecha": "2026-12-14"
 },
 "ev-oli-verd-maials": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Esgl%C3%A9sia_barroca_a_Maials.JPG/1280px-Esgl%C3%A9sia_barroca_a_Maials.JPG",
+"src": "https://ca.wikipedia.org/wiki/Maials",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-olive-corconne-oce": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Village_de_corconne.JPG/1280px-Village_de_corconne.JPG",
+"src": "https://fr.wikipedia.org/wiki/Corconne",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-ordenes-militares-vilafames-va": {
 "img": "https://www.discovercastellon.es/wp-content/uploads/2026/07/vilafames02-1.jpg",
@@ -1668,7 +1685,7 @@
 },
 "ev-parque-infantil-navidad-calamocha-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-patate-thueyts-oce": {
@@ -1721,7 +1738,7 @@
 },
 "ev-purissima-sant-boi": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-reus-1900-festa-modernista": {
@@ -1738,27 +1755,27 @@
 },
 "ev-sant-andreu-manresa": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-sant-andreu-torroella": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-sant-martiria-banyoles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-santa-llucia-canyelles": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-santa-llucia-manresa": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-sarroca-medieval": {
@@ -1768,13 +1785,14 @@
 "fecha": "2026-10-06"
 },
 "ev-sobre-ruedas-teruel-te": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Plaza_de_toros_de_Teruel.jpg/1280px-Plaza_de_toros_de_Teruel.jpg",
+"src": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Teruel",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ev-solsoterra": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-sorcieres-saint-chaptes-oce": {
@@ -1785,17 +1803,17 @@
 },
 "ev-tardor-dolca-llavaneres": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-tgn-juga": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-tiempo-nueces-viver-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-titeres-alcaniz-te": {
@@ -1806,12 +1824,12 @@
 },
 "ev-tocats-bolets-montmajor": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-tots-sants-oliana": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-toulouse-game-show-oco": {
@@ -1828,12 +1846,12 @@
 },
 "ev-trobada-colles-sud-montblanc": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-turno-del-torno-manises-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-utiel-gastronomica-va": {
@@ -1844,12 +1862,12 @@
 },
 "ev-vendanges-histoire-chusclan-oce": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-vilamagore-medieval": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ev-zagalandia-barbastro-ar": {
@@ -1918,9 +1936,10 @@
 "fecha": "2026-10-09"
 },
 "na-anna-va": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Anna%2C_Valencia.jpg/1280px-Anna%2C_Valencia.jpg",
+"src": "https://ca.wikipedia.org/wiki/Anna",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-ar-cascada-sorrosal": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Interior_d%27a_ilesia_de_Sant_Pero%2C_Broto.jpg/1280px-Interior_d%27a_ilesia_de_Sant_Pero%2C_Broto.jpg",
@@ -1941,14 +1960,16 @@
 "fecha": "2026-10-09"
 },
 "na-ar-laguna-sarinena": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sari%C3%B1ena_2.jpg/1280px-Sari%C3%B1ena_2.jpg",
+"src": "https://es.wikipedia.org/wiki/Sari%C3%B1ena",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-ar-llanos-hospital": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hospital_de_Benasque.JPG/1280px-Hospital_de_Benasque.JPG",
+"src": "https://ca.wikipedia.org/wiki/Hospital_de_Benasc",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-ar-mallos-riglos": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Atardecer_en_los_Mallos_%288358722971%29.jpg/1280px-Atardecer_en_los_Mallos_%288358722971%29.jpg",
@@ -1957,9 +1978,10 @@
 "fecha": "2026-10-09"
 },
 "na-ar-moncayo": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%C3%93lvega._Soria_-_53480211546.jpg/1280px-%C3%93lvega._Soria_-_53480211546.jpg",
+"src": "https://ca.wikipedia.org/wiki/Moncayo",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-ar-ordesa-cascadas": {
 "img": "https://ordesabus.com/wp-content/uploads/2026/08/qr-horarios-ordesa-2026.png",
@@ -1981,7 +2003,7 @@
 },
 "na-ar-selva-oza": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-ar-valle-pineta": {
@@ -2063,13 +2085,14 @@
 "fecha": "2026-10-09"
 },
 "na-balco-priorat-coll-solans": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/LaFiguera1.JPG/1280px-LaFiguera1.JPG",
+"src": "https://ca.wikipedia.org/wiki/La_Figuera",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-balma-andalo-rellinars": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-balneari-vallfogona": {
@@ -2170,7 +2193,7 @@
 },
 "na-brama-boumort": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-bufadors-bevi": {
@@ -2192,9 +2215,10 @@
 "fecha": "2026-10-09"
 },
 "na-cadires-gegants-sant-esteve": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/SEsteveS_esglesia01.JPG/1280px-SEsteveS_esglesia01.JPG",
+"src": "https://ca.wikipedia.org/wiki/Sant_Esteve_Sesrovires",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-cala-aiguablava": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/29454cala-aiguablava-begur-costa-brava-shutterstock435621151.jpg",
@@ -2372,7 +2396,7 @@
 },
 "na-carança": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-cascada-de-la-vall-montblanc": {
@@ -2431,7 +2455,7 @@
 },
 "na-castell-eramprunya": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-castell-granera": {
@@ -2453,9 +2477,10 @@
 "fecha": "2026-10-09"
 },
 "na-castell-voltrera-abrera": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Castell_de_Voltrera.jpg/1280px-Castell_de_Voltrera.jpg",
+"src": "https://ca.wikipedia.org/wiki/Castell_de_Voltrera",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-castellar-vell": {
 "img": "https://visitvalles.com/wp-content/uploads/2017/03/banner_on_menjar11.jpg",
@@ -2489,7 +2514,7 @@
 },
 "na-cirerers-sant-climent": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-congost-del-mu": {
@@ -2613,9 +2638,10 @@
 "fecha": "2026-10-09"
 },
 "na-desert-palmes-va": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Monasterioviejodesert.JPG/1280px-Monasterioviejodesert.JPG",
+"src": "https://ca.wikipedia.org/wiki/Monestir_dels_Pares_Carmelites_del_Desert_de_les_Palmes",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-devesa-saler-va": {
 "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFY65QZIv2mrCDCFdzsyuSKVBzMU6REAK8XkMdmDPMG2Fl0M5Fqh3sairTnCoPZqzXB5jjuumYm1445uhgeGnx_RJern3h40sxidBJ8zAimhIh3Kqk791BRzCe6EKdPlE28T6cYeIce3ke/w1200-h630-p-k-no-nu/valencia%252C+ciudad+de+las+artes.jpg",
@@ -2672,9 +2698,10 @@
 "fecha": "2026-10-09"
 },
 "na-ermita-consolacio-gratallops": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gratallops_-_Ermita_de_la_Mare_de_D%C3%A9u_de_la_Consolaci%C3%B3_-_Entrada.JPG/1280px-Gratallops_-_Ermita_de_la_Mare_de_D%C3%A9u_de_la_Consolaci%C3%B3_-_Entrada.JPG",
+"src": "https://ca.wikipedia.org/wiki/Mare_de_D%C3%A9u_de_la_Consolaci%C3%B3_de_Gratallops",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-ermita-montgoi-vilaverd": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/86591vilaverdhome-escapada.jpg",
@@ -2684,7 +2711,7 @@
 },
 "na-ermita-pinyeres-masroig": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-ermita-sant-gregori-falset": {
@@ -2712,9 +2739,10 @@
 "fecha": "2026-10-09"
 },
 "na-ermitage-font-romeu": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Font-Romeu-Odeillo-Via_%2866%29.JPG/1280px-Font-Romeu-Odeillo-Via_%2866%29.JPG",
+"src": "https://fr.wikipedia.org/wiki/Font-Romeu-Odeillo-Via",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-escletxes-papiol": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Les_Escletxes_-_20230326_115202.jpg/1280px-Les_Escletxes_-_20230326_115202.jpg",
@@ -2741,9 +2769,10 @@
 "fecha": "2026-10-09"
 },
 "na-espiguette-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/LeGrau5.JPG/1280px-LeGrau5.JPG",
+"src": "https://fr.wikipedia.org/wiki/Pointe_de_l%27Espiguette",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-estany-grauges": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/64514grauges-avia-shutterstock708247282.jpg",
@@ -2812,9 +2841,10 @@
 "fecha": "2026-10-06"
 },
 "na-etang-canet": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Saint_Nazaire_eglise.jpg/1280px-Saint_Nazaire_eglise.jpg",
+"src": "https://ca.wikipedia.org/wiki/Sant_Nazari_de_Rossell%C3%B3",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-etang-lers": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Etang_de_Lers_3_jcb.jpg/1280px-Etang_de_Lers_3_jcb.jpg",
@@ -3058,7 +3088,7 @@
 },
 "na-gorg-mola-corbera": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-gorg-moli-salt": {
@@ -3153,7 +3183,7 @@
 },
 "na-hoz-calomarde-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-ile-sainte-lucie": {
@@ -3211,9 +3241,10 @@
 "fecha": "2026-10-12"
 },
 "na-lac-matemale": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Matemale_7.jpg/1280px-Matemale_7.jpg",
+"src": "https://fr.wikipedia.org/wiki/Matemale",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-lac-montbel": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Montbel_-_Lac_de_Montbel_02.jpg/1280px-Montbel_-_Lac_de_Montbel_02.jpg",
@@ -3253,7 +3284,7 @@
 },
 "na-les-arenes-castellar": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-les-dous-torrelles-de-foix": {
@@ -3288,7 +3319,7 @@
 },
 "na-lles-nordic": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-llosa-del-cavall": {
@@ -3328,19 +3359,21 @@
 "fecha": "2026-10-09"
 },
 "na-mas-larrieu": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Embouchure_du_Tech_a_la_reserve_naturelle_du_Mas_Larrieu.JPG/1280px-Embouchure_du_Tech_a_la_reserve_naturelle_du_Mas_Larrieu.JPG",
+"src": "https://fr.wikipedia.org/wiki/R%C3%A9serve_naturelle_nationale_du_Mas_Larrieu",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-masmut-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-matagalls-coll-formic": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://formularis.diba.cat/sites/formularis.diba.cat/files/public/webform/disseny_sense_titol_33.png",
+"src": "https://parcs.diba.cat/web/montseny",
+"site": "Montseny",
+"fecha": "2026-12-14"
 },
 "na-mina-victoria-bassa-arres": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/76292bassa-arres-shutterstock745875805.jpg",
@@ -3409,14 +3442,16 @@
 "fecha": "2026-10-09"
 },
 "na-mont-rebei": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/MontRebei1.jpg/1280px-MontRebei1.jpg",
+"src": "https://ca.wikipedia.org/wiki/Congost_de_Mont-rebei",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-mont-saint-clair-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Meze_plage.JPG/1280px-Meze_plage.JPG",
+"src": "https://ca.wikipedia.org/wiki/Puig_de_Sant_Clar",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-montanejos-va": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Montanejos.jpg/1280px-Montanejos.jpg",
@@ -3472,22 +3507,23 @@
 },
 "na-na-foz-arbayun": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-na-foz-lumbier": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2015_irunberri_001.JPG/1280px-2015_irunberri_001.JPG",
+"src": "https://ca.wikipedia.org/wiki/Lumbier",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-na-larra-belagua": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-na-selva-irati": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-na-urederra": {
@@ -3498,13 +3534,14 @@
 },
 "na-na-vv-plazaola": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-navacelles-belvedere-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/243_Gorges_de_la_Vis_M%C3%A9andre_recoup%C3%A9_de_Navacelles_2.JPG/1280px-243_Gorges_de_la_Vis_M%C3%A9andre_recoup%C3%A9_de_Navacelles_2.JPG",
+"src": "https://fr.wikipedia.org/wiki/Cirque_de_Navacelles",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-necropolis-del-llor": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/41269img1766.jpg",
@@ -3579,14 +3616,15 @@
 "fecha": "2026-10-06"
 },
 "na-oliveres-ulldecona": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-olla-del-rei": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Estany_de_l%27Olla_del_Rei_P1480702.jpg/1280px-Estany_de_l%27Olla_del_Rei_P1480702.jpg",
+"src": "https://ca.wikipedia.org/wiki/Olla_del_Rei",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-orgues-ille": {
 "img": "https://www.ille-sur-tet.com/wp-content/uploads/2026/09/Poins-de-collecte-1024x727.jpg",
@@ -3602,7 +3640,7 @@
 },
 "na-palmar-barca-va": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-palol-castell-pou-glac": {
@@ -3612,9 +3650,10 @@
 "fecha": "2026-10-09"
 },
 "na-panta-can-borrell": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Pant%C3%A0_de_can_Borrell_P1230445.JPG/1280px-Pant%C3%A0_de_can_Borrell_P1230445.JPG",
+"src": "https://ca.wikipedia.org/wiki/Torrent_de_la_Rabassada",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-panta-de-foix-castellet": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/35646img8804.jpg",
@@ -3803,9 +3842,10 @@
 "fecha": "2026-10-09"
 },
 "na-pedraforca-gresolet": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Pedraforca2.jpg/1280px-Pedraforca2.jpg",
+"src": "https://ca.wikipedia.org/wiki/Pedraforca",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-petjades-cal-prat-barrina": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/26858fossil.jpg",
@@ -3820,8 +3860,8 @@
 "fecha": "2026-10-09"
 },
 "na-pi-gros-senia": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-picnic-cami-aigua-barruera": {
@@ -3831,9 +3871,10 @@
 "fecha": "2026-10-09"
 },
 "na-pitarque-te": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOHSPNpJ5sPALO4m5IY1IMhIx5gWsDrXoB4BM2SjmOqhBfN6iOc4EBicUf8Wmvcw2W4MVctAVGc2BrbjZzBnOgxMOo2UMJKHmP7hJgH_0HUSfSjlsjZWCQex2yeqXgB4ngxVT3QAWu7vw/w1200-h630-p-k-no-nu/DSC_0019.JPG",
+"src": "https://conryluisviajandoenautocaravana.blogspot.com/2015/06/el-maestrazgo-teruel-del-17-al-20-de.html",
+"site": "conryluisviajandoenautocaravana.blogspot.com",
+"fecha": "2026-12-14"
 },
 "na-plan-batalher": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/64842xumets.jpg",
@@ -3897,7 +3938,7 @@
 },
 "na-playa-peniscola-va": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-pletera-estartit": {
@@ -3926,7 +3967,7 @@
 },
 "na-pont-diable-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-pont-llierca": {
@@ -3979,7 +4020,7 @@
 },
 "na-racou-sentier-littoral": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-rafting-llavorsi": {
@@ -3989,9 +4030,10 @@
 "fecha": "2026-10-09"
 },
 "na-rasos-peguera": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Rasos_de_peguera_1_%281%29.JPG/1280px-Rasos_de_peguera_1_%281%29.JPG",
+"src": "https://ca.wikipedia.org/wiki/Rasos_de_Peguera",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "na-rec-del-sola": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Pont_de_Paris-vista_oest.jpg/1280px-Pont_de_Paris-vista_oest.jpg",
@@ -4295,7 +4337,7 @@
 },
 "na-santuari-corredor": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-santuari-munts": {
@@ -4306,7 +4348,7 @@
 },
 "na-santuari-queralt": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-santuari-rocacorba": {
@@ -4346,8 +4388,8 @@
 "fecha": "2026-10-09"
 },
 "na-serra-cardo-rasquera": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-serra-llaberia": {
@@ -4357,8 +4399,8 @@
 "fecha": "2026-10-09"
 },
 "na-serra-montsia": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-set-gorgs-campdevanol": {
@@ -4573,7 +4615,7 @@
 },
 "na-via-verde-mar-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "na-volca-banya-del-bosc": {
@@ -4638,7 +4680,7 @@
 },
 "osm-n10049532655": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n10115793878": {
@@ -4655,7 +4697,7 @@
 },
 "osm-n10747813368": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n10852610038": {
@@ -4677,14 +4719,16 @@
 "fecha": "2026-10-09"
 },
 "osm-n11013912641": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.ossau-iraty.fr/img/packshot-tomes.webp",
+"src": "https://www.ossau-iraty.fr/etape/jean-michel-armagnague",
+"site": "ossau-iraty.fr",
+"fecha": "2026-12-14"
 },
 "osm-n11020936016": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4344-1724148949-c10303ec-509a-4666-9a01-4e38a0db5320-cropped_image-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/camping/nouvelle-aquitaine/40-landes/pouillon",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-n11071059110": {
 "img": "https://covesdesantjosep.es/wp-content/uploads/2024/12/coves-galeria-1.webp",
@@ -4694,7 +4738,7 @@
 },
 "osm-n11146979890": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n1115003013": {
@@ -4716,9 +4760,10 @@
 "fecha": "2026-10-09"
 },
 "osm-n11429577519": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-288-1721840429-55f164f8-a532-4529-8106-50ce6a5b5c69-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/46-lot/albas",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-n11497466770": {
 "img": "https://www.closdepougette.fr/images/legacy/photo/vins/AOC-Cahors/closdepougette.png",
@@ -4734,7 +4779,7 @@
 },
 "osm-n11501397526": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n11503639040": {
@@ -4775,18 +4820,20 @@
 },
 "osm-n11914165044": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n11915880403": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4462-1793107429-c4b3a8ce-3d8c-4d9c-a65e-cd9c426bae10-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/48-lozere/massegros-causses-gorges",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-n11915885576": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4449-1793107224-67d3bdd7-b6d1-4352-970a-054f8b6447c5-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/34-herault/frontignan",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-n11935740546": {
 "img": "https://parandou.com/wp-content/uploads/2024/07/domaine-du-parandou-un-village.jpg",
@@ -4838,22 +4885,22 @@
 },
 "osm-n11944670086": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n11987532243": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12085262272": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12085298384": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12099384088": {
@@ -4869,7 +4916,7 @@
 },
 "osm-n12106094407": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12116014760": {
@@ -4880,12 +4927,12 @@
 },
 "osm-n12116709833": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12116932384": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12116975439": {
@@ -4896,7 +4943,7 @@
 },
 "osm-n12117002110": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12117146402": {
@@ -4907,13 +4954,14 @@
 },
 "osm-n12117155607": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12117178592": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://medias.hit.enaveyron.fr/fiches/26096/images/474415_ce29dc04-c8db-491d-92f9-3e86e6c8f6a9/600.webp",
+"src": "https://www.tourisme-aveyron.com/fr/diffusio/campings/aire-de-camping-car-municipale-de-campuac-campuac_TFO12049-HPA-20241129160839549",
+"site": "Tourisme Aveyron",
+"fecha": "2026-12-14"
 },
 "osm-n12119211436": {
 "img": "https://lemoulinduzes.com/wp-content/uploads/2021/03/Huile-dolive-de-France-3l-BIB-300x300.png",
@@ -4923,7 +4971,7 @@
 },
 "osm-n12120299260": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12120377752": {
@@ -4940,13 +4988,14 @@
 },
 "osm-n12144420295": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12144548277": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://fermedelamude.fr/wp-content/uploads/2026/11/137109-1731967960-lifestyle1731967953-600x602.jpg",
+"src": "https://www.fermedelamude.fr/",
+"site": "fermedelamude.fr",
+"fecha": "2026-12-14"
 },
 "osm-n12144548280": {
 "img": "https://cdn.iris-etourism.io/media/adt_tarn_garonne/6273334/6be8bb68922bce51-800x520.webp",
@@ -4968,22 +5017,22 @@
 },
 "osm-n12157489119": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12167420575": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12206751272": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214048951": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214156191": {
@@ -5000,7 +5049,7 @@
 },
 "osm-n12214164548": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214223842": {
@@ -5011,7 +5060,7 @@
 },
 "osm-n12214231324": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214259273": {
@@ -5034,7 +5083,7 @@
 },
 "osm-n12214799810": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214810738": {
@@ -5057,12 +5106,12 @@
 },
 "osm-n12214925432": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214987949": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n12214995014": {
@@ -5143,9 +5192,10 @@
 "fecha": "2026-10-12"
 },
 "osm-n14275368008": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4841-1784723664-c1832dde-4daa-4781-a49d-29a2e0644e3c-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/comunidad-valenciana/castellon/burriana",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-n14277549946": {
 "error": "sin-imagen",
@@ -5192,23 +5242,24 @@
 "fecha": "2026-10-09"
 },
 "osm-n1723311606": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://i0.wp.com/lepasdeceilhes.com/wp-content/uploads/2026/12/d9320-titel.png?resize=1226%2C226",
+"src": "https://www.lepasdeceilhes.com/",
+"site": "Le Pas de Ceilhes – camping naturiste",
+"fecha": "2026-12-14"
 },
 "osm-n1785957847": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n1833352239": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n1846876954": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n1854100731": {
@@ -5231,7 +5282,7 @@
 },
 "osm-n1867298089": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n1904146097": {
@@ -5242,7 +5293,7 @@
 },
 "osm-n1973604464": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n1976946565": {
@@ -5277,7 +5328,7 @@
 },
 "osm-n2294941037": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n2442542927": {
@@ -5288,7 +5339,7 @@
 },
 "osm-n2525512869": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n26858361": {
@@ -5305,7 +5356,7 @@
 },
 "osm-n2985985724": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n3010087990": {
@@ -5322,7 +5373,7 @@
 },
 "osm-n3207331384": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n3703760337": {
@@ -5351,7 +5402,7 @@
 },
 "osm-n4225646328": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n4301770029": {
@@ -5362,12 +5413,12 @@
 },
 "osm-n4319685913": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n4380822563": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n4467733047": {
@@ -5384,7 +5435,7 @@
 },
 "osm-n4912345495": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n5046531621": {
@@ -5431,7 +5482,7 @@
 },
 "osm-n5641311511": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n5760371349": {
@@ -5460,7 +5511,7 @@
 },
 "osm-n6234334885": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n627843730": {
@@ -5501,12 +5552,12 @@
 },
 "osm-n6736747302": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n6744813058": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n6755781156": {
@@ -5517,17 +5568,17 @@
 },
 "osm-n6996345429": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n7015342702": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n7145909786": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n7390070598": {
@@ -5550,7 +5601,7 @@
 },
 "osm-n7894928927": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n8222878357": {
@@ -5566,9 +5617,10 @@
 "fecha": "2026-10-09"
 },
 "osm-n8393744435": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4452-1723217550-e3be0aa6-b1cb-4bb6-bc80-6e96ef260d79-cropped_image-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/biscarrosse",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-n8408864000": {
 "img": "https://www.chalosse.fr/app/uploads/terredechalosse/2026/02/thumbs/8139/ratio_2_1/carbonel-sournia-taule-terrasse-jardin-1920x960.webp",
@@ -5602,12 +5654,12 @@
 },
 "osm-n9681907594": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n9682069900": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-n9682103933": {
@@ -5648,7 +5700,7 @@
 },
 "osm-r11062162": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r11259296": {
@@ -5689,12 +5741,12 @@
 },
 "osm-r13103706": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r13277607": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r14074801": {
@@ -5723,7 +5775,7 @@
 },
 "osm-r14447326": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r14485980": {
@@ -5746,7 +5798,7 @@
 },
 "osm-r15448619": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r16271850": {
@@ -5769,12 +5821,12 @@
 },
 "osm-r18626599": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r19369165": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r20708015": {
@@ -5785,7 +5837,7 @@
 },
 "osm-r21095049": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r21653405": {
@@ -5795,13 +5847,14 @@
 "fecha": "2026-10-19"
 },
 "osm-r2340861": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.campingmobydick.com/assets/transicion-1.jpg",
+"src": "https://www.campingmobydick.com/",
+"site": "Camping & Bungalows Moby Dick",
+"fecha": "2026-12-14"
 },
 "osm-r3531310": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r5191319": {
@@ -5812,7 +5865,7 @@
 },
 "osm-r6505736": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r6505970": {
@@ -5835,7 +5888,7 @@
 },
 "osm-r7283193": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r7742828": {
@@ -5846,7 +5899,7 @@
 },
 "osm-r8283727": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r8297849": {
@@ -5869,7 +5922,7 @@
 },
 "osm-r8671140": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-r8777768": {
@@ -5922,7 +5975,7 @@
 },
 "osm-w1018529964": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1018779507": {
@@ -5939,7 +5992,7 @@
 },
 "osm-w102360752": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w102611407": {
@@ -5956,7 +6009,7 @@
 },
 "osm-w1042068116": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1046898541": {
@@ -5991,7 +6044,7 @@
 },
 "osm-w1063369986": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1064812045": {
@@ -6002,7 +6055,7 @@
 },
 "osm-w1065471058": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1066957030": {
@@ -6030,9 +6083,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1069092125": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-214-1721840519-9e530634-806f-43b7-8b86-1477c2352c0f-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/32-gers/riscle",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w107438229": {
 "img": "https://camping-garanel.fr/wp-content/uploads/2023/09/AdobeStock_121185245-scaled.jpeg.webp",
@@ -6042,17 +6096,17 @@
 },
 "osm-w1079474578": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1088912080": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1090408763": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w109285835": {
@@ -6063,7 +6117,7 @@
 },
 "osm-w1095158252": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1095387097": {
@@ -6074,7 +6128,7 @@
 },
 "osm-w1096201796": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1097489617": {
@@ -6109,12 +6163,12 @@
 },
 "osm-w1126060577": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1127525848": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1127615357": {
@@ -6124,9 +6178,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1132919327": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://lanoisettedoc.com/wp-content/uploads/2020/09/BON_CADEAU_50.png",
+"src": "https://lanoisettedoc.com/aire-camping-car-meze/",
+"site": "Exploitation conchylicole La Noisette d'",
+"fecha": "2026-12-14"
 },
 "osm-w1134259996": {
 "img": "https://cdn.iris-etourism.io/media/grand_armagnac/6470363/2bca168b784f3eec-800x520.webp",
@@ -6154,7 +6209,7 @@
 },
 "osm-w1154040280": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1154916925": {
@@ -6177,12 +6232,12 @@
 },
 "osm-w1156163168": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1159176863": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1159392006": {
@@ -6247,7 +6302,7 @@
 },
 "osm-w116615512": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w116701513": {
@@ -6258,12 +6313,12 @@
 },
 "osm-w1167190943": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w116794677": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w116797066": {
@@ -6310,12 +6365,12 @@
 },
 "osm-w1191938514": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1193250674": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1194233804": {
@@ -6350,7 +6405,7 @@
 },
 "osm-w1198225117": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1202565751": {
@@ -6415,7 +6470,7 @@
 },
 "osm-w122008064": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w122107046": {
@@ -6432,7 +6487,7 @@
 },
 "osm-w122112466": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w122221394": {
@@ -6448,9 +6503,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1228874762": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4264-1721840444-0fd840f4-06f7-4972-ba83-d9630f4c1830-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/saint-paul-les-dax",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1228881752": {
 "img": "https://www.cavedejurancon.com/media/wysiwyg/slide_accueil/slide1.jpg",
@@ -6459,38 +6515,40 @@
 "fecha": "2026-10-09"
 },
 "osm-w1231648001": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4399-1721840467-67ab0f44-ba0e-435e-bab5-a58cdaebfe7d-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/morcenx-la-nouvelle",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1232227412": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-144-1721840520-5be82cb1-4702-4ad1-9cee-0c4a69cb6b7e-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/en_GB/motor-home/occitanie/tarn-et-garonne/caussade?areaType=stopover-site-motorhome",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1232234990": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1232234994": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1232240764": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1232240765": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1232240769": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1232720717": {
@@ -6500,9 +6558,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1232720720": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4459-1735554964-97316676-ec13-4a48-8c51-8ba921fe9dbb-cropped_image-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/castets",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1233056173": {
 "img": "https://api.cloudly.space/resize/crop/1200/627/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTU5LzE4Ny8zMTk2NDA2My5qcGc=/image.webp",
@@ -6512,7 +6571,7 @@
 },
 "osm-w123451555": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1234773164": {
@@ -6522,18 +6581,19 @@
 "fecha": "2026-10-09"
 },
 "osm-w1234966947": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4626-1793283734-a337a3c4-dc1e-4279-87d8-212147674e0f-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/es_ES/estancia-autocaravanas/comunidad-valenciana/12-castellon/onda?areaType=area-de-etapa-autocaravanas",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1234996251": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1234996252": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1235478154": {
@@ -6544,27 +6604,27 @@
 },
 "osm-w1235565656": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1236137068": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1237366939": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1247316731": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w124978706": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1251198333": {
@@ -6587,12 +6647,12 @@
 },
 "osm-w126505746": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1267579111": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1268505823": {
@@ -6615,17 +6675,17 @@
 },
 "osm-w1277937862": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1277937863": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1278089974": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1279943921": {
@@ -6642,7 +6702,7 @@
 },
 "osm-w1281655957": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1281803257": {
@@ -6653,17 +6713,17 @@
 },
 "osm-w1281966335": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1282003682": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1282007724": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1282187642": {
@@ -6674,7 +6734,7 @@
 },
 "osm-w1282189353": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1282212151": {
@@ -6685,88 +6745,95 @@
 },
 "osm-w1284228660": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284261535": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4325-1721840448-2caa56e6-35ac-41bb-b805-e0e2251235ee-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/ardeche/lagorce",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w128428940": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284370520": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4401-1721840449-c8caf674-83a7-43c2-96d2-e2dd4a4c2280-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/11-aude/homps",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1284389682": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284397691": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-258-1721840551-0c3286fb-fb53-4236-a2fa-245b28b7ee8a-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/30-gard/aveze",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1284399409": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284596304": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284602343": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4383-1721840457-990521ed-4d77-4efc-9d77-f048d29507e1-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/30-gard/saint-ambroix",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1284637917": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284640420": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284646668": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284871154": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4386-1721840461-fe3140da-653a-45d8-bd75-bdd76815c763-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/amou",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1284881112": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-71-1721840530-69979bb1-c1db-4088-950e-03a5dd55ebd3-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/labenne",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1284900926": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1284901934": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1285616632": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4370-1721840460-86d5d27c-33c3-422d-b41e-864735d41c52-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/auvergne-rhone-alpes/07-ardeche/orgnac-l-aven",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1286302316": {
 "img": "https://europe.huttopia.com/uploads/2024/01/gorges-du-tarn-1920x1080-1.webp",
@@ -6782,7 +6849,7 @@
 },
 "osm-w1287378614": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1287386177": {
@@ -6799,7 +6866,7 @@
 },
 "osm-w128925829": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1293290381": {
@@ -6822,7 +6889,7 @@
 },
 "osm-w1300735960": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1301965591": {
@@ -6832,9 +6899,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1304921640": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4530-1793202797-8752fcf5-681f-4fb9-8dee-8eedee136a3d-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/aveyron/mostuejouls",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1305289050": {
 "img": "https://www.campingleserables.fr/wp-content/uploads/2021/03/image-header.jpg",
@@ -6844,17 +6912,17 @@
 },
 "osm-w1305552807": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1306408642": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1306420697": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1306429010": {
@@ -6876,12 +6944,12 @@
 },
 "osm-w1306878482": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1307545628": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308357434": {
@@ -6892,7 +6960,7 @@
 },
 "osm-w1308402467": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308420121": {
@@ -6903,7 +6971,7 @@
 },
 "osm-w1308427447": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308444989": {
@@ -6914,7 +6982,7 @@
 },
 "osm-w1308447532": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308447790": {
@@ -6925,12 +6993,12 @@
 },
 "osm-w1308448378": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308455957": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308458843": {
@@ -6941,7 +7009,7 @@
 },
 "osm-w1308475003": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1308684467": {
@@ -6982,7 +7050,7 @@
 },
 "osm-w1311010488": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1311088813": {
@@ -7005,17 +7073,17 @@
 },
 "osm-w1312050106": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1312057410": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1312063066": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1312064897": {
@@ -7038,7 +7106,7 @@
 },
 "osm-w1318544846": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1318914355": {
@@ -7049,12 +7117,12 @@
 },
 "osm-w1318918585": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w131948720": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1319865748": {
@@ -7065,12 +7133,12 @@
 },
 "osm-w1319882827": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1319944675": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1319957368": {
@@ -7152,12 +7220,12 @@
 },
 "osm-w1341399706": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w134242923": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w135195869": {
@@ -7240,7 +7308,7 @@
 },
 "osm-w140315159": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1409803130": {
@@ -7256,9 +7324,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1412304965": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4517-1770385959-76efc08a-b927-4470-86ff-355fe91c0423-cropped_image-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/lot-et-garonne/agen?areaType=aire-etape-camping-car",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w141415377": {
 "img": "https://www.camping-farret.com/media/site/af422dd799-1699006389/camping_farret_og.webp",
@@ -7268,23 +7337,24 @@
 },
 "osm-w141754220": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1423280398": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w142592697": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1432299513": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4477-1793107944-2d48a838-42ea-481d-9649-a5304ed7e7a2-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/comps",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1432357680": {
 "error": "sin-imagen",
@@ -7317,7 +7387,7 @@
 },
 "osm-w144210367": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w144965050": {
@@ -7340,7 +7410,7 @@
 },
 "osm-w1456360344": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w1457738334": {
@@ -7350,19 +7420,22 @@
 "fecha": "2026-10-09"
 },
 "osm-w146745318": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://img.sandayagroupe.eu/images/9/2/2/5/575229-28-fre-FR/f314e329cc20-ALO_Infrastructures_005.jpg",
+"src": "https://www.alohacamping.com/",
+"site": "sandaya.fr",
+"fecha": "2026-12-14"
 },
 "osm-w146745327": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://img.sandayagroupe.eu/images/9/2/2/5/575229-28-fre-FR/f314e329cc20-ALO_Infrastructures_005.jpg",
+"src": "https://www.alohacamping.com/",
+"site": "sandaya.fr",
+"fecha": "2026-12-14"
 },
 "osm-w1471806870": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://domaine-des-mimosas-argeles.fr/images/og-domaine-des-mimosas.webp",
+"src": "https://www.domaine-des-mimosas.com/",
+"site": "domaine-des-mimosas.com",
+"fecha": "2026-12-14"
 },
 "osm-w147629478": {
 "img": "https://www.mediterranee-plage.com/wp-content/uploads/2025/10/acces-direct-plage.webp",
@@ -7372,7 +7445,7 @@
 },
 "osm-w148667415": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w148751999": {
@@ -7388,9 +7461,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w149408642": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-226-1721840491-d3d345bd-bc87-4141-9190-0035e5eea96d-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/46-lot/montcuq-en-quercy-blanc",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w149408985": {
 "img": "https://www.campinglescasteillets.com/wp-content/uploads/2026/04/maison-fleurs-girone.webp",
@@ -7399,18 +7473,19 @@
 "fecha": "2026-10-09"
 },
 "osm-w151893090": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-244-1721840572-d0fa0763-337d-4f57-919a-969373fb3ab8-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/camping/auvergne-rhone-alpes/07-ardeche/ruoms",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w153814053": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w154716920": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w155866493": {
@@ -7420,9 +7495,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w1567597189": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4744-1782727464-ed19580a-d126-462f-a652-f65ec4cb2106-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/aude/durban-corbieres",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w1567704265": {
 "error": "sin-imagen",
@@ -7511,9 +7587,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w162874354": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://medias.yellohvillage.fr/338/panoramique_sp_grange_de_monteillac_0494076065.jpg",
+"src": "http://www.la-grange-de-monteillac.com/",
+"site": "aveyron-location.com",
+"fecha": "2026-12-14"
 },
 "osm-w162946508": {
 "img": "https://www.gruissan-mediterranee.com/wp-content/uploads/wpetourisme/CC-tourin-2.jpg",
@@ -7553,7 +7630,7 @@
 },
 "osm-w167895290": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w168570000": {
@@ -7570,12 +7647,12 @@
 },
 "osm-w169980125": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w170014329": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w170080597": {
@@ -7592,7 +7669,7 @@
 },
 "osm-w170869474": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w171634698": {
@@ -7609,7 +7686,7 @@
 },
 "osm-w171756574": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w172057813": {
@@ -7620,12 +7697,12 @@
 },
 "osm-w172785312": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w173130791": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w173904583": {
@@ -7648,7 +7725,7 @@
 },
 "osm-w174962433": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w177077191": {
@@ -7659,17 +7736,17 @@
 },
 "osm-w179576431": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w179679757": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w180322079": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w180421277": {
@@ -7680,7 +7757,7 @@
 },
 "osm-w180608774": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w180985129": {
@@ -7697,12 +7774,12 @@
 },
 "osm-w181654383": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w182010338": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w182545494": {
@@ -7712,9 +7789,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w182702898": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-236-1721840531-69d3c2a8-7f87-45f0-8147-fd928c3eceb1-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/11-aude/fabrezan#0",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w183005471": {
 "img": "https://medias.hit.enaveyron.fr/fiches/5411/images/52095_c96d4f0c-ef8c-43b0-a839-81aa8a6b06a5/600.webp",
@@ -7753,13 +7831,14 @@
 "fecha": "2026-10-09"
 },
 "osm-w187696954": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4535-1793281049-273ba382-6e0c-4cbb-ae67-91f4f8fb6066-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/en_GB/motor-home/occitanie/aude/cazilhac-cite-de-carcassonne",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w187787447": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w187790460": {
@@ -7776,12 +7855,12 @@
 },
 "osm-w189945112": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w190510016": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w190520085": {
@@ -7834,17 +7913,17 @@
 },
 "osm-w196017229": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w196017252": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w196771967": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w197792754": {
@@ -7861,7 +7940,7 @@
 },
 "osm-w198926898": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w200142605": {
@@ -7878,7 +7957,7 @@
 },
 "osm-w200769943": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w200910680": {
@@ -7912,13 +7991,14 @@
 "fecha": "2026-10-09"
 },
 "osm-w202972464": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4650-1793108141-ce0d3b68-b28f-4dd1-bc67-389729d299b3-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/aude/castelnaudary-canal-du-midi",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w203432506": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w204128850": {
@@ -7964,9 +8044,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w211192769": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4513-1790931606-e698b661-b683-41f8-a041-c6ebb2dbdc87-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/barjac",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w212337036": {
 "img": "https://www.campingjoncarmar.com/wp-content/uploads/2022/10/bg-temps.jpg",
@@ -8000,7 +8081,7 @@
 },
 "osm-w214768208": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w215452317": {
@@ -8017,7 +8098,7 @@
 },
 "osm-w216078426": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w216159423": {
@@ -8058,7 +8139,7 @@
 },
 "osm-w221975201": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w222064940": {
@@ -8080,9 +8161,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w223992072": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4755-1793371410-caf7166c-5080-4944-ab08-eb706b95b9b8-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/saint-paul-de-fenouillet",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w224276148": {
 "img": "https://www.cerisierdujaur.com/IMGHOME/etoile.png",
@@ -8092,7 +8174,7 @@
 },
 "osm-w227172261": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w227225744": {
@@ -8145,7 +8227,7 @@
 },
 "osm-w230936987": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w231026177": {
@@ -8192,7 +8274,7 @@
 },
 "osm-w232983355": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w233173505": {
@@ -8215,7 +8297,7 @@
 },
 "osm-w233959748": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w234541707": {
@@ -8304,7 +8386,7 @@
 },
 "osm-w242239242": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w242656555": {
@@ -8332,9 +8414,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w248875196": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://campingelreal.com/imgs/puente.jpg",
+"src": "http://www.campingelreal.com/",
+"site": "campingelreal.com",
+"fecha": "2026-12-14"
 },
 "osm-w250536152": {
 "img": "https://www.camping-loupignada.com/wp-content/uploads/2023/11/camping-familial-dans-les-landes.jpg",
@@ -8362,7 +8445,7 @@
 },
 "osm-w260078510": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w260145635": {
@@ -8396,9 +8479,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w266656082": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.lasousta.com/Local/gus/files/843/bigCamping.Gard.Riviere.La.Sousta.2.jpg",
+"src": "https://www.lasousta.com/",
+"site": "Camping  la Sousta, Pont Du Gard",
+"fecha": "2026-12-14"
 },
 "osm-w267683563": {
 "img": "https://www.camping-lesportesducanigou.fr/content/uploads/2020/01/lpdc-slide-homepage-mobil-home.jpg",
@@ -8438,7 +8522,7 @@
 },
 "osm-w283123412": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w283456338": {
@@ -8467,7 +8551,7 @@
 },
 "osm-w285722032": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w286125260": {
@@ -8478,7 +8562,7 @@
 },
 "osm-w287390130": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w28801765": {
@@ -8531,17 +8615,17 @@
 },
 "osm-w292818237": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w292870437": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w293103293": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w293215734": {
@@ -8552,7 +8636,7 @@
 },
 "osm-w293617529": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w293718166": {
@@ -8575,7 +8659,7 @@
 },
 "osm-w293719590": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w293719592": {
@@ -8652,17 +8736,18 @@
 },
 "osm-w298077736": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w298488753": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4488-1793108994-6fab93e1-8b5f-4620-9709-fd764817e430-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/12-aveyron/villeneuve-d-aveyron",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w298506671": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w298776399": {
@@ -8673,7 +8758,7 @@
 },
 "osm-w299822091": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w300069427": {
@@ -8684,17 +8769,18 @@
 },
 "osm-w300490929": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w300615314": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-5027-1784534187-ab7b81b1-2e8e-4f84-b935-ad1f07f9538a-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/lot-et-garonne/meilhan-sur-garonne",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w300854796": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w301983056": {
@@ -8705,7 +8791,7 @@
 },
 "osm-w302029251": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w303448789": {
@@ -8716,7 +8802,7 @@
 },
 "osm-w303783613": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w304243757": {
@@ -8727,7 +8813,7 @@
 },
 "osm-w305411446": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w305914013": {
@@ -8738,7 +8824,7 @@
 },
 "osm-w307131553": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w308063351": {
@@ -8749,7 +8835,7 @@
 },
 "osm-w308208456": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w309968973": {
@@ -8760,7 +8846,7 @@
 },
 "osm-w309968974": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w312138553": {
@@ -8795,7 +8881,7 @@
 },
 "osm-w317892011": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w319698371": {
@@ -8824,7 +8910,7 @@
 },
 "osm-w323690501": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w323974560": {
@@ -8841,23 +8927,24 @@
 },
 "osm-w326384454": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w327205762": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w328801689": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w329093815": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4526-1793202194-664c47cf-2c72-4c8d-b991-885ba04c19ad-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/tarn-et-garonne/saint-antonin-noble-val",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w329837868": {
 "img": "https://static.en-pays-basque.fr/wp-content/uploads/tourinsoft/62ee255db27a5f06cd31bff8c1c23d8e-Aire-de-stationnement-Espelette-1000x710.jpg",
@@ -8897,7 +8984,7 @@
 },
 "osm-w331921016": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w332011593": {
@@ -8944,7 +9031,7 @@
 },
 "osm-w341781142": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w344111580": {
@@ -8954,9 +9041,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w344585852": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-89-1721840498-f39a5d60-b889-4b31-b659-98ec58dc7835-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/11-aude/quillan",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w345581086": {
 "img": "https://campingmascun.com/templates/mascun_v2/images/designer/dee4a63e3f47bab207b9695c919b117c_Terraza.jpg",
@@ -9020,12 +9108,12 @@
 },
 "osm-w366542863": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w367079386": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w367084967": {
@@ -9102,7 +9190,7 @@
 },
 "osm-w370931351": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w37374719": {
@@ -9113,7 +9201,7 @@
 },
 "osm-w374102774": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w374251785": {
@@ -9130,7 +9218,7 @@
 },
 "osm-w376203364": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w376211969": {
@@ -9147,12 +9235,12 @@
 },
 "osm-w376258829": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w377551452": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w378316959": {
@@ -9163,17 +9251,17 @@
 },
 "osm-w380508350": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w381448508": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w385316426": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w386207131": {
@@ -9202,12 +9290,12 @@
 },
 "osm-w396000296": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w39691848": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w397104153": {
@@ -9236,7 +9324,7 @@
 },
 "osm-w404270899": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w405015261": {
@@ -9276,18 +9364,19 @@
 "fecha": "2026-10-09"
 },
 "osm-w41503784": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://img.sandayagroupe.eu/images/1/3/2/3/833231-53-fre-FR/85be7e32e678-FRQ_Drone_019.jpg",
+"src": "https://www.sandaya.fr/nos-campings/domaine-la-franqui",
+"site": "sandaya.fr",
+"fecha": "2026-12-14"
 },
 "osm-w420032456": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w420566815": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w422054012": {
@@ -9303,9 +9392,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w426172715": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.campingplandeau.com/IMG/webp/lagon-plage-sable-toboggans-vue-large.webp",
+"src": "http://campingplandeau.com",
+"site": "Camping le Plan d",
+"fecha": "2026-12-14"
 },
 "osm-w426329103": {
 "img": "https://img1.wsimg.com/isteam/ip/ea8faa12-e996-41ba-92a0-0ddc52e2b27e/IMG_6829.JPG",
@@ -9381,17 +9471,17 @@
 },
 "osm-w439693901": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w440024651": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w440448645": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w440448646": {
@@ -9407,7 +9497,7 @@
 },
 "osm-w442766168": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w442804917": {
@@ -9418,17 +9508,17 @@
 },
 "osm-w443023725": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w443199704": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w448015731": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w448184431": {
@@ -9439,7 +9529,7 @@
 },
 "osm-w450593840": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w451370211": {
@@ -9468,12 +9558,12 @@
 },
 "osm-w459022590": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w459375834": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w45980412": {
@@ -9508,7 +9598,7 @@
 },
 "osm-w46348620": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w463594530": {
@@ -9519,7 +9609,7 @@
 },
 "osm-w464343967": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w464605867": {
@@ -9566,7 +9656,7 @@
 },
 "osm-w467443849": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w467451571": {
@@ -9589,7 +9679,7 @@
 },
 "osm-w475423551": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w475428241": {
@@ -9599,9 +9689,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w476903598": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-3940-1721840435-d498c87b-e162-4709-a190-33a4d7f13b26-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/34-herault/lamalou-les-bains",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w477748839": {
 "img": "https://campingloarre.es/wp-content/uploads/estrella.png",
@@ -9629,7 +9720,7 @@
 },
 "osm-w478069019": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w478069024": {
@@ -9646,7 +9737,7 @@
 },
 "osm-w48238911": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w48418101": {
@@ -9669,12 +9760,12 @@
 },
 "osm-w490377603": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w49201755": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w492312621": {
@@ -9703,7 +9794,7 @@
 },
 "osm-w494215475": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w494220248": {
@@ -9714,7 +9805,7 @@
 },
 "osm-w494422635": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w494424978": {
@@ -9736,9 +9827,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w495251477": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4520-1729865566-55217fd9-2227-4c69-ba33-d3663c980c69-cropped_image-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/nouvelle-aquitaine/pyrenees-atlantiques/izeste",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w495428384": {
 "img": "https://europe.huttopia.com/uploads/2024/01/landes-sud-1920x1080-1.webp",
@@ -9748,12 +9840,12 @@
 },
 "osm-w495456981": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w495480297": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w496610003": {
@@ -9769,13 +9861,14 @@
 "fecha": "2026-10-09"
 },
 "osm-w499939975": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://i0.wp.com/altomijares.org/wp-content/uploads/2015/02/cropped-cropped-IMG_3381_stitch_11.jpg?fit=512%2C512&ssl=1",
+"src": "https://altomijares.org/",
+"site": "Refugio Alto Mijares",
+"fecha": "2026-12-14"
 },
 "osm-w500062047": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w501658557": {
@@ -9786,7 +9879,7 @@
 },
 "osm-w502083795": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w504281692": {
@@ -9839,7 +9932,7 @@
 },
 "osm-w507796677": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w507796986": {
@@ -9862,13 +9955,14 @@
 },
 "osm-w507898113": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w507898226": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-109-1721840561-ad7a2bb9-2a27-4d36-bcc0-3bcc5bffd465-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/30-gard/ales",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w508283046": {
 "img": "https://www.camping-saint-claude.fr/uploads/sites/64/2025/07/image-principale-copie-min.jpg",
@@ -9908,13 +10002,14 @@
 },
 "osm-w509678676": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w509681126": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.domainelaromance.com/img/drapo_fr.jpg",
+"src": "https://www.domainelaromance.com/",
+"site": "domainelaromance.com",
+"fecha": "2026-12-14"
 },
 "osm-w509687576": {
 "img": "https://www.venejan.fr/images/Actus/CADRE2VIE/PUMPTRACK_DEMO_3.jpg",
@@ -9936,7 +10031,7 @@
 },
 "osm-w512624248": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w514764379": {
@@ -9959,7 +10054,7 @@
 },
 "osm-w52040376": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w524018556": {
@@ -9970,7 +10065,7 @@
 },
 "osm-w525940763": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w527573111": {
@@ -9991,8 +10086,8 @@
 "fecha": "2026-10-09"
 },
 "osm-w532282770": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w532294874": {
@@ -10003,7 +10098,7 @@
 },
 "osm-w532316989": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w532766930": {
@@ -10038,7 +10133,7 @@
 },
 "osm-w535365040": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w543997666": {
@@ -10061,12 +10156,12 @@
 },
 "osm-w553341103": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w562242056": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w563953566": {
@@ -10083,7 +10178,7 @@
 },
 "osm-w574538094": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w580428560": {
@@ -10111,14 +10206,16 @@
 "fecha": "2026-10-09"
 },
 "osm-w586408299": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-92-1721840568-b4a810eb-66d4-46ab-b283-791654bf9d75-image_migration-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/provence-alpes-cote-dazur/bouches-du-rhone/port-st-louis-du-rhone?areaType=stopover-site-motorhome",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w587719223": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4204-1721840437-c8cd0376-0221-45bb-a4e6-dd53aa102c12-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/auvergne-rhone-alpes/26-drome/la-begude-de-mazenc",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w595896088": {
 "img": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x10000:format=jpg/path/s989e7c1ddebab091/image/i01971a3571e44a98/version/1548953786/image.jpg",
@@ -10140,7 +10237,7 @@
 },
 "osm-w602698577": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w603396173": {
@@ -10151,7 +10248,7 @@
 },
 "osm-w603990533": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w603998862": {
@@ -10162,17 +10259,17 @@
 },
 "osm-w60440016": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w604989535": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w605214101": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w605216695": {
@@ -10189,12 +10286,12 @@
 },
 "osm-w605225180": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w605258080": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w605259709": {
@@ -10217,17 +10314,17 @@
 },
 "osm-w60697318": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w607065284": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w61031557": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w612929341": {
@@ -10249,9 +10346,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w617799933": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-1497-1721840565-944c59d3-a729-4ccd-a6ec-9c4f746c7d8e-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/11-aude/limoux",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w619169464": {
 "img": "https://www.camping-municipal-de-la-plage.com/wp-content/uploads/2022/04/camping-sainte-marie-guillaume-dufnerr-12.jpg",
@@ -10272,9 +10370,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w622676040": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-259-1721840534-1a3c8b3a-4f8d-4fb1-a29a-553a183b7e37-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/12-aveyron/saint-affrique",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w624248296": {
 "img": "https://www.camping-arize.com/wp-content/uploads/2024/11/CAMPING-PAS-CHER-ARIEGE-1-scaled.webp",
@@ -10284,12 +10383,12 @@
 },
 "osm-w624248297": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w624248298": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w624278612": {
@@ -10312,7 +10411,7 @@
 },
 "osm-w624488529": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w630198446": {
@@ -10329,12 +10428,12 @@
 },
 "osm-w633584141": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w637117224": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w641591694": {
@@ -10351,7 +10450,7 @@
 },
 "osm-w649233500": {
 "error": "sin-imagen",
-"fecha": "2026-10-12",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w653113747": {
@@ -10362,7 +10461,7 @@
 },
 "osm-w655206463": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w656323030": {
@@ -10373,7 +10472,7 @@
 },
 "osm-w661250009": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w661610338": {
@@ -10402,12 +10501,12 @@
 },
 "osm-w66771156": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w66771157": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w66897750": {
@@ -10447,7 +10546,7 @@
 },
 "osm-w673317950": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w676331050": {
@@ -10488,7 +10587,7 @@
 },
 "osm-w686693416": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w688215278": {
@@ -10523,7 +10622,7 @@
 },
 "osm-w705037204": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w70528663": {
@@ -10533,9 +10632,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w71220577": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4506-1724333909-3c2e6248-5811-4043-96e9-8a93376abb61-cropped_image-1.png",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/aveyron/aubin",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w71283698": {
 "img": "https://www.pavillon-royal.com/site/wp-content/uploads/2020/01/Le-Pavillon-Royal.jpg",
@@ -10623,7 +10723,7 @@
 },
 "osm-w716904389": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w720178151": {
@@ -10640,27 +10740,27 @@
 },
 "osm-w722024078": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w729827410": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w730105435": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w730105438": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w730105456": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w730448966": {
@@ -10689,12 +10789,12 @@
 },
 "osm-w731815331": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w73438544": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w737817365": {
@@ -10717,7 +10817,7 @@
 },
 "osm-w756281910": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w761095504": {
@@ -10745,9 +10845,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w761344175": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
-"wiki": 1
+"img": "https://www.camping-le-clapas.com/images/og.jpg",
+"src": "https://www.camping-le-clapas.com/",
+"site": "Camping Le Clapas",
+"fecha": "2026-12-14"
 },
 "osm-w762026250": {
 "img": "https://www.campagnac.fr/Portals/0/campagnac-blason.png?ver=qIvh-4_IVjDUt2s9FSwCCg%3d%3d",
@@ -10762,9 +10863,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w763187303": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4349-1721840451-6df76bd8-a2d2-49b5-bf8d-7ef3c4b3345c-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/nouvelle-aquitaine/40-landes/roquefort",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w763745086": {
 "img": "https://www.camping-le-ruisseau.fr/wp-content/uploads/2017/11/map-1-1130x720.jpg",
@@ -10780,12 +10882,12 @@
 },
 "osm-w767344719": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w768113855": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w77006488": {
@@ -10795,9 +10897,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w774529707": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.eden-villages.fr/wp-content/uploads/2020/11/Piscine-Camping-Eden-Villages-Bela-Basque-1.jpg",
+"src": "https://www.eden-villages.fr/campings/belabasque/",
+"site": "Eden Villages",
+"fecha": "2026-12-14"
 },
 "osm-w775119783": {
 "img": "https://api.cloudly.space/resize/crop/1200/627/75/aHR0cHM6Ly9zdGF0aWMuYXBpZGFlLXRvdXJpc21lLmNvbS9maWxlc3RvcmUvb2JqZXRzLXRvdXJpc3RpcXVlcy9pbWFnZXMvMTYzLzkwLzI2NDk5NzQ3LmpwZWc=/image.webp",
@@ -10807,17 +10910,18 @@
 },
 "osm-w777349904": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w778604508": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4276-1793099764-a4e084aa-e95e-498a-b830-c874e2fd6608-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/en_GB/motor-home/nouvelle-aquitaine/landes/mimizan",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w778711478": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w783346418": {
@@ -10888,7 +10992,7 @@
 },
 "osm-w827006731": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w827344960": {
@@ -10911,7 +11015,7 @@
 },
 "osm-w833234141": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w833240446": {
@@ -10952,7 +11056,7 @@
 },
 "osm-w836097056": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w836098676": {
@@ -11010,13 +11114,14 @@
 "fecha": "2026-10-09"
 },
 "osm-w840324968": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-127-1721840504-b5b93382-fea1-4346-a61f-83c39bef82b0-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/camping/occitanie/81-tarn/roquecourbe",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w842188131": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w844359225": {
@@ -11045,7 +11150,7 @@
 },
 "osm-w848300212": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w858652144": {
@@ -11056,7 +11161,7 @@
 },
 "osm-w860918989": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w870445151": {
@@ -11085,7 +11190,7 @@
 },
 "osm-w875709769": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w875741866": {
@@ -11113,9 +11218,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w875749657": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://i0.wp.com/www.campinglemoulin.com/wp-content/uploads/SitesEtPaysage-CampingLeMoulin-Toulouse.jpg?fit=2508%2C1511&ssl=1",
+"src": "https://www.campinglemoulin.com/",
+"site": "Camping Le Moulin",
+"fecha": "2026-12-14"
 },
 "osm-w880620388": {
 "img": "https://www.domainegatinie.com/wp-content/uploads/2026/05/affiche-marche-nocturne-1.png",
@@ -11131,7 +11237,7 @@
 },
 "osm-w890083059": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w890934427": {
@@ -11148,7 +11254,7 @@
 },
 "osm-w891182179": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w891186441": {
@@ -11165,7 +11271,7 @@
 },
 "osm-w891198543": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w891450634": {
@@ -11182,7 +11288,7 @@
 },
 "osm-w893629768": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w893712054": {
@@ -11193,12 +11299,12 @@
 },
 "osm-w893727146": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w893921109": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w893935124": {
@@ -11209,7 +11315,7 @@
 },
 "osm-w894052718": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w894052738": {
@@ -11244,7 +11350,7 @@
 },
 "osm-w896122174": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w896185719": {
@@ -11255,7 +11361,7 @@
 },
 "osm-w896192883": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w898393467": {
@@ -11265,9 +11371,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w898422067": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-94-1721840481-e1dcec63-40a3-4ccb-b9a4-d2900fcb3d1f-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/en_GB/motor-home/nouvelle-aquitaine/landes/messanges",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w899157686": {
 "img": "https://www.tourismelandes.com/wp-content/uploads/wpetourisme/Labastide-d-Armagnac---Aire-de-service-cpg-cars.JPG",
@@ -11287,7 +11394,7 @@
 },
 "osm-w899187953": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w899394293": {
@@ -11303,22 +11410,22 @@
 },
 "osm-w902266274": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w904413299": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w904419160": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w904424233": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w904430814": {
@@ -11335,12 +11442,12 @@
 },
 "osm-w904437900": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w904442949": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w904444561": {
@@ -11363,7 +11470,7 @@
 },
 "osm-w906842032": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w914413132": {
@@ -11386,7 +11493,7 @@
 },
 "osm-w923038265": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w923972909": {
@@ -11397,7 +11504,7 @@
 },
 "osm-w925252366": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w930647867": {
@@ -11408,7 +11515,7 @@
 },
 "osm-w953217361": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w954188435": {
@@ -11419,7 +11526,7 @@
 },
 "osm-w964585345": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w96883677": {
@@ -11436,7 +11543,7 @@
 },
 "osm-w970850685": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w971877775": {
@@ -11447,12 +11554,12 @@
 },
 "osm-w971900912": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w977932179": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "osm-w985740643": {
@@ -11474,9 +11581,10 @@
 "fecha": "2026-10-09"
 },
 "osm-w989016956": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-83-1721840482-d80f315c-81fe-4acd-810e-9ed44dfd42e4-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/sejour/aire-etape-camping-car/occitanie/34-herault/olargues",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "osm-w991751358": {
 "img": "https://www.bozouls.fr/sites/default/files/styles/bandeau_1300/public/bandeaux/dscf5205_1.jpg?itok=cms1f8NR",
@@ -11510,12 +11618,12 @@
 },
 "pe-agramunt-parc-convent": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-aigues-mortes-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-aitona-area-ac": {
@@ -11526,12 +11634,12 @@
 },
 "pe-albarracin-area-te": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-albi-area-ac": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-alcover-area": {
@@ -11560,7 +11668,7 @@
 },
 "pe-alos-de-balaguer": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-amposta-casa-fusta": {
@@ -11595,17 +11703,17 @@
 },
 "pe-anduze-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-anglesola": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-anna-va": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-ainsa": {
@@ -11632,17 +11740,17 @@
 },
 "pe-ar-canfranc": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-fiscal": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-grisel": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-jaca": {
@@ -11652,7 +11760,7 @@
 },
 "pe-ar-loarre": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-nuevalos": {
@@ -11663,23 +11771,24 @@
 },
 "pe-ar-sallent": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-sos": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ar-zaragoza": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-aramon-ccp-pr": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-160-1721840532-6286ea00-d408-4720-8b22-2df93a83b024-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/aramon",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-area-ac-arseguel": {
 "img": "https://cdn3.park4night.com/lieu/343701_343800/343739_gd.jpg",
@@ -11701,7 +11810,7 @@
 },
 "pe-area-ac-peramola": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-area-ac-pobla-segur": {
@@ -11736,7 +11845,7 @@
 },
 "pe-area-sant-celoni": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-arles-quais-pr": {
@@ -11747,12 +11856,12 @@
 },
 "pe-artesa-de-segre": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-avinyo": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-banyoles-draga": {
@@ -11769,7 +11878,7 @@
 },
 "pe-belianes": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-bellcaire-massis-montgri": {
@@ -11779,13 +11888,14 @@
 "fecha": "2026-10-09"
 },
 "pe-bellegarde-ccp-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4217-1721840434-2bb8bf34-5c38-4535-a4e6-76464db0439f-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/bellegarde",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-bellpuig-parc-convent": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-bellvei-area-les-plans": {
@@ -11850,7 +11960,7 @@
 },
 "pe-camarles-area-arrossaires": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-cambrils-corralet": {
@@ -11873,7 +11983,7 @@
 },
 "pe-camping-albera-capmany": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-alfacs-alcanar": {
@@ -11884,7 +11994,7 @@
 },
 "pe-camping-altes-emporda-garriguella": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-arnes": {
@@ -11895,7 +12005,7 @@
 },
 "pe-camping-barcelona-mataro": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-bella-terra-blanes": {
@@ -11906,7 +12016,7 @@
 },
 "pe-camping-bon-repos": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-cadi-vacances-gosol": {
@@ -11917,7 +12027,7 @@
 },
 "pe-camping-cala-gogo": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-conca-de-ter": {
@@ -11940,12 +12050,12 @@
 },
 "pe-camping-el-vedado": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-era-yerla-arties": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-espelt": {
@@ -11980,7 +12090,7 @@
 },
 "pe-camping-interpals": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-la-noguera": {
@@ -11997,7 +12107,7 @@
 },
 "pe-camping-la-vall-taradell": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-laube-deltebre": {
@@ -12098,7 +12208,7 @@
 },
 "pe-camping-sant-salvador-coma-ruga": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-serra-prades": {
@@ -12109,7 +12219,7 @@
 },
 "pe-camping-sitges-garrofer": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camping-solana-segre": {
@@ -12174,7 +12284,7 @@
 },
 "pe-camping-vilanova-park": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-camprodon-vall": {
@@ -12185,7 +12295,7 @@
 },
 "pe-camprodon-zona-ac": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-canet-oliviers": {
@@ -12196,12 +12306,12 @@
 },
 "pe-cantallops-can-pau": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-cantavieja-te": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-capellades-area": {
@@ -12223,9 +12333,10 @@
 "fecha": "2026-10-06"
 },
 "pe-cases-de-pene-ccp": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-1490-1721840523-6345c6b2-594a-43ce-9aa9-21287e0836c2-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/pyrenees-orientales/cases-de-pene",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-castellar-de-nhug": {
 "img": "https://cdn3.park4night.com/lieu/1757701_1757800/1757767_gd.jpg",
@@ -12247,12 +12358,12 @@
 },
 "pe-castello-de-farfanya": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-castellsera": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-catllar-area": {
@@ -12263,13 +12374,14 @@
 },
 "pe-centelles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-codolet-ccp-pr": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4484-1793108906-80133336-f3cc-4d3e-b781-399b9ece802b-cropped_image-1.jpeg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/codolet",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-collioure-cap-dourats": {
 "img": "https://cdn.iris-etourism.io/media/ot_collioure/ACCAMLAR0660000A/8bab83243fc3a431-800x520.webp",
@@ -12291,7 +12403,7 @@
 },
 "pe-culla-ccp-va": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-cunit-area": {
@@ -12320,7 +12432,7 @@
 },
 "pe-devesa-gardens-va": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-empuriabrava": {
@@ -12331,12 +12443,12 @@
 },
 "pe-falset-area": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-figueres-esclat": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-figueres-exstoso": {
@@ -12359,7 +12471,7 @@
 },
 "pe-folgueroles": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-fulleda-area-ac": {
@@ -12393,9 +12505,10 @@
 "fecha": "2026-10-06"
 },
 "pe-goudargues-ccp-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-237-1721840511-c91e54de-b231-48de-9dd3-368aa92fed55-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/goudargues",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-granja-escarp-area-ac": {
 "img": "https://cdn3.park4night.com/lieu/839001_839100/839027_gd.jpg",
@@ -12404,13 +12517,14 @@
 "fecha": "2026-10-09"
 },
 "pe-grau-du-roi-ccp-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4339-1721840459-21ed5899-42e8-4802-9165-6e28004d318b-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/le%20grau-du-roi",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-guimera": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-guissona-bonarea": {
@@ -12427,7 +12541,7 @@
 },
 "pe-hospitalet-infant-area": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-ivars-urgell-ctra-barbens-area-ac": {
@@ -12486,7 +12600,7 @@
 },
 "pe-lesquirol-cantonigros": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-lestartit-costa-brava-area": {
@@ -12509,7 +12623,7 @@
 },
 "pe-lleida-camping-car-park-sanui": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-macanet-selva-area": {
@@ -12520,22 +12634,22 @@
 },
 "pe-malda": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-manlleu": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-masies-voltrega": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-mirambel-te": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-miravet-parquing-autocaravanes": {
@@ -12563,9 +12677,10 @@
 "fecha": "2026-10-09"
 },
 "pe-montclus-ccp-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-229-1721840514-dde62458-44c5-485c-b1b2-48d7c9ed405e-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/montclus",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-montesquiu": {
 "img": "https://www.montesquiu.cat/themes/montesquiu/images/logos/header.png",
@@ -12575,7 +12690,7 @@
 },
 "pe-montroig-playa-y-fiesta": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-montserrat-monestir": {
@@ -12592,27 +12707,27 @@
 },
 "pe-morella-ccp-va": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-moureze-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-na-arguedas": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-na-baquedano": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-na-irache": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-na-isaba": {
@@ -12633,12 +12748,12 @@
 },
 "pe-nalec": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-navarcles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-nomadic-va": {
@@ -12655,7 +12770,7 @@
 },
 "pe-oasis-montseny": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-oco-albi": {
@@ -12689,9 +12804,10 @@
 "fecha": "2026-10-06"
 },
 "pe-oco-la-cavalerie": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-17-1721840496-c12db23b-a10b-4997-b0e6-d0c31f82a188-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/aveyron/la-cavalerie",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-oco-lourdes-gave": {
 "img": "https://cdn3.park4night.com/lieu/1207901_1208000/1207971_gd.jpg",
@@ -12713,7 +12829,7 @@
 },
 "pe-oco-millau": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-oco-padirac": {
@@ -12754,7 +12870,7 @@
 },
 "pe-oco-sainte-eulalie": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-olot-santa-coloma": {
@@ -12789,7 +12905,7 @@
 },
 "pe-parking-ac-arties": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-parking-ac-terrassa": {
@@ -12800,12 +12916,12 @@
 },
 "pe-penelles": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-peniscola-daus-va": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-peniscola-rotonda-va": {
@@ -12822,7 +12938,7 @@
 },
 "pe-pla-ermita-taull": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-platja-daro-tramuntana": {
@@ -12839,32 +12955,32 @@
 },
 "pe-pont-diable-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-port-de-la-selva-ac": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-prats-de-llucanes": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-prats-llucanes": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-preixana-montalba": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-puertomingalvo-te": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rapita-area-municipal": {
@@ -12874,9 +12990,10 @@
 "fecha": "2026-10-09"
 },
 "pe-remoulins-ccp-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-180-1721840534-107c64ef-c61b-4eeb-b952-3664817a474b-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/remoulins",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-renau-athipika": {
 "img": "https://cdn3.park4night.com/lieu/2059701_2059800/2059733_gd.jpg",
@@ -12904,7 +13021,7 @@
 },
 "pe-rocallaura": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-roda-bera-area-340": {
@@ -12921,47 +13038,47 @@
 },
 "pe-rubielos-te": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rupit": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-castellvi-de-la-marca": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-el-pla-del-penedes": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-mediona": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-sant-cugat-sesgarrigues": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-sant-marti-sarroca": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-sant-pere-de-riudebitlles": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-sant-quinti-de-mediona": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-sant-sadurni-danoia": {
@@ -12972,32 +13089,32 @@
 },
 "pe-rv-penedes-santa-margarida-i-els-monjos": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-subirats": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-torrelles-de-foix": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-vilafranca-del-penedes": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-rv-penedes-vilobi-del-penedes": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-sagaro-area": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-saint-cyprien": {
@@ -13013,13 +13130,14 @@
 "fecha": "2026-10-06"
 },
 "pe-saint-martin-ardeche-pr": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4214-1721840440-2962a921-163a-4c77-b1d1-c9574f8f1641-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/ardeche/saint-martin-d-ardeche",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-sainte-marie-night4campingcar": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-saintes-maries-d85a-pr": {
@@ -13036,22 +13154,23 @@
 },
 "pe-salagou-ccp-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-salou-joan-fuster": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-sampzon-ccp-pr": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-3935-1721840435-5eec9493-4564-4573-ab53-f34121cf65b1-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/auvergne-rhone-alpes/ardeche/sampzon",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-sant-boi-llucanes": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-sant-feliu-guixols-area": {
@@ -13086,7 +13205,7 @@
 },
 "pe-sant-julia-vilatorta": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-sant-llorenc-de-morunys": {
@@ -13097,7 +13216,7 @@
 },
 "pe-sant-pere-torello": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-santa-coloma-queralt-area": {
@@ -13150,7 +13269,7 @@
 },
 "pe-tarrega-joan-tous": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-tarres-area-ac": {
@@ -13167,22 +13286,22 @@
 },
 "pe-teruel-planos-te": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-torello": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-tornabous": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-torres-albarracin-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-torroella-la-granja": {
@@ -13205,7 +13324,7 @@
 },
 "pe-ultramort-camperfarm": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-uzes-saint-firmin-oce": {
@@ -13216,17 +13335,18 @@
 },
 "pe-val-daran-camper-park": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-vallabregues-ccp-pr": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://static.campingcarpark.com/media/cache/vich_sylius_admin_product_original/layout/plan/layout-plan-4427-1721840405-00094c25-55d9-4eff-822a-9e629a45b2f4-image_migration-1.jpg",
+"src": "https://www.campingcarpark.com/fr_FR/camping-car/occitanie/gard/vallabregues",
+"site": "CAMPING-CAR PARK",
+"fecha": "2026-12-14"
 },
 "pe-vallbona-piscines": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-vallverd-ivars-area-ac": {
@@ -13237,7 +13357,7 @@
 },
 "pe-verdu": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-vic": {
@@ -13266,7 +13386,7 @@
 },
 "pe-vilanova-sau": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-vilobi-mas-bes": {
@@ -13288,13 +13408,13 @@
 "fecha": "2026-10-09"
 },
 "pe-xativa-alto-va": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-xerta-parking-riu": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "pe-xirivella-va": {
@@ -13310,9 +13430,10 @@
 "fecha": "2026-10-06"
 },
 "ru-anna-xativa-valencia-va": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Estubeny_07.JPG/1280px-Estubeny_07.JPG",
+"src": "https://fr.wikipedia.org/wiki/Estubeny",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "ru-ar-huesca-6dias": {
 "img": "https://www.comopedroporsucasa.com/wp-content/uploads/2018/10/torla-autocaravana-huesca.jpg",
@@ -13322,12 +13443,12 @@
 },
 "ru-ar-pirineo-3dias": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-ardeche-cece-autocaravanas-pr": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-ariege-prehistoria-castillos": {
@@ -13350,7 +13471,7 @@
 },
 "ru-camarga-acpasion-pr": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-camarga-arles-peques-pr": {
@@ -13427,13 +13548,14 @@
 },
 "ru-herault-salagou-guilhem-oce": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-maestrazgo-te": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOHSPNpJ5sPALO4m5IY1IMhIx5gWsDrXoB4BM2SjmOqhBfN6iOc4EBicUf8Wmvcw2W4MVctAVGc2BrbjZzBnOgxMOo2UMJKHmP7hJgH_0HUSfSjlsjZWCQex2yeqXgB4ngxVT3QAWu7vw/w1200-h630-p-k-no-nu/DSC_0019.JPG",
+"src": "https://conryluisviajandoenautocaravana.blogspot.com/2015/06/el-maestrazgo-teruel-del-17-al-20-de.html",
+"site": "conryluisviajandoenautocaravana.blogspot.com",
+"fecha": "2026-12-14"
 },
 "ru-matarranya": {
 "img": "https://condestinoalmundo.com/wp-content/uploads/2026/05/valderrobres-portada.jpg",
@@ -13455,7 +13577,7 @@
 },
 "ru-na-navarra-4dias": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-na-olite-ujue": {
@@ -13466,12 +13588,12 @@
 },
 "ru-na-pirineo-navarro-3dias": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-na-tierra-estella-baztan": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-navidad-avet-vic": {
@@ -13488,7 +13610,7 @@
 },
 "ru-nuria-queralbs": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-oco-hautes-pyrenees": {
@@ -13529,7 +13651,7 @@
 },
 "ru-prades-priorat-siurana": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-ripolles-garrotxa-banyoles": {
@@ -13552,12 +13674,12 @@
 },
 "ru-sierra-albarracin-gudar-te": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-terra-alta-miravet": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "ru-teruel-dinopolis-te": {
@@ -13687,9 +13809,10 @@
 "fecha": "2026-10-06"
 },
 "vi-ar-ayerbe": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ayerbe_palacioa_2006_06.jpg/1280px-Ayerbe_palacioa_2006_06.jpg",
+"src": "https://fr.wikipedia.org/wiki/Ayerbe",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-ar-belchite": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Belchite_IV_%288390541946%29_%282%29.jpg/1280px-Belchite_IV_%288390541946%29_%282%29.jpg",
@@ -13812,9 +13935,10 @@
 "fecha": "2026-10-09"
 },
 "vi-ares-va": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ares%2C_amb_la_mola_del_Castell_%28II%29.jpg/1280px-Ares%2C_amb_la_mola_del_Castell_%28II%29.jpg",
+"src": "https://ca.wikipedia.org/wiki/Ares_del_Maestrat",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-arles-pr": {
 "img": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIvQmt-o2CJcyFnjSkboBiyQN3dWIDvp5R_zvbu6Y_Jd-bQyED6PLj4oBRuhhdgLPbTumonIUnbm0EYB1r0zN2z9CN4lgFg0l6hUs7YMMFh7amY25bnsGsB3Zp_3ZYNNEQa1hWCRMNP4Z2/w1200-h630-p-k-no-nu/45.+Verneque+circuito.JPG",
@@ -13901,9 +14025,10 @@
 "fecha": "2026-10-09"
 },
 "vi-bambouseraie-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://bambouseraie.fr/web/image/623-493b80db/Village%20Laotien.png",
+"src": "https://bambouseraie.fr/en_GB",
+"site": "La Bambouseraie en Cévennes",
+"fecha": "2026-12-14"
 },
 "vi-banyoles-barri-vell-monestir": {
 "img": "https://turisme.plaestany.cat/wp-content/uploads/2018/07/monestiriarqueta.jpg",
@@ -14159,7 +14284,7 @@
 },
 "vi-carrieres-lumieres-pr": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-carrilet-vilamanya": {
@@ -14386,7 +14511,7 @@
 },
 "vi-castell-palau-bisbal": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-castell-peralada": {
@@ -14408,8 +14533,8 @@
 "fecha": "2026-10-06"
 },
 "vi-castell-sant-joan-algars-batea": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-castell-sant-joan-blanes": {
@@ -14546,7 +14671,7 @@
 },
 "vi-centre-aeronautic-prat": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-centre-arros-camarles": {
@@ -14640,13 +14765,13 @@
 "fecha": "2026-10-09"
 },
 "vi-centre-serra-godall": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-centre-serra-montsia-freginals": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-centre-tallo-cadi": {
@@ -14734,8 +14859,8 @@
 "fecha": "2026-10-09"
 },
 "vi-coll-del-moro-gandesa": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-collbato-nucli-medieval": {
@@ -14817,13 +14942,14 @@
 "fecha": "2026-10-09"
 },
 "vi-cova-daina": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cova_d%27en_Daina_-_002.jpg/1280px-Cova_d%27en_Daina_-_002.jpg",
+"src": "https://ca.wikipedia.org/wiki/Cova_d%27en_Daina",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-cova-mallada-perello": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-cova-vallmajor-albinyana": {
@@ -14846,7 +14972,7 @@
 },
 "vi-cram-prat": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-crarc-masquefa": {
@@ -14959,7 +15085,7 @@
 },
 "vi-ecozonia": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-el-pi-negre-arboc": {
@@ -15012,7 +15138,7 @@
 },
 "vi-espai-ceretania-bolvir": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-espai-crater-olot": {
@@ -15071,13 +15197,14 @@
 },
 "vi-eus": {
 "error": "generica",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-evol": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Evol-France_un_des_plus_beaux_villages_de_France20092010_1956.jpg/1280px-Evol-France_un_des_plus_beaux_villages_de_France20092010_1956.jpg",
+"src": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Andr%C3%A9_d%27%C3%89vol",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-far-calella": {
 "img": "https://femturisme.cat/_fotos/pobles/main/calella.jpg",
@@ -15141,7 +15268,7 @@
 },
 "vi-formatges-cuirols": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-four-solaire-odeillo": {
@@ -15151,9 +15278,10 @@
 "fecha": "2026-10-09"
 },
 "vi-fumanya": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/ENSIJA_DES_DE_PEGUERA_-_IB-225.JPG/1280px-ENSIJA_DES_DE_PEGUERA_-_IB-225.JPG",
+"src": "https://ca.wikipedia.org/wiki/Serra_d%27Ensija",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-fundacio-mona": {
 "img": "https://fundaciomona.org/wp-content/uploads/2023/03/img-visual-001.jpg",
@@ -15247,7 +15375,7 @@
 },
 "vi-granja-corominas-beguda": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-granja-corral-neri": {
@@ -15300,7 +15428,7 @@
 },
 "vi-grotte-aguzou": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-grotte-fontrabiouse": {
@@ -15328,9 +15456,10 @@
 "fecha": "2026-10-09"
 },
 "vi-haribo-uzes-oce": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://www.uzes.fr/wp-content/uploads/2026/09/csm__G9A0299_da269f94cb.jpg",
+"src": "https://www.uzes.fr/decouvrir-uzes/a-voir-a-faire/patrimoine-et-culture/musee-haribo",
+"site": "Ville d'Uzès, site officiel",
+"fecha": "2026-12-14"
 },
 "vi-homilies-organya": {
 "img": "https://www.escapadaambnens.com/fotografies/petites/72674parapent-shutterstock1192463626.jpg",
@@ -15664,7 +15793,7 @@
 },
 "vi-mines-cercs": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-mines-gava": {
@@ -15764,8 +15893,8 @@
 "fecha": "2026-10-06"
 },
 "vi-moli-rafelet-deltebre": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-moli-vella-senia": {
@@ -16027,8 +16156,8 @@
 "fecha": "2026-10-09"
 },
 "vi-museu-ceramica-ametlla": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-museu-cerda": {
@@ -16272,14 +16401,16 @@
 "fecha": "2026-10-09"
 },
 "vi-museu-xocolata": {
-"error": "sin-imagen",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Museu_de_la_Xocolata_de_Barcelona_fa%C3%A7ana.JPG/1280px-Museu_de_la_Xocolata_de_Barcelona_fa%C3%A7ana.JPG",
+"src": "https://es.wikipedia.org/wiki/Museo_del_Chocolate_%28Barcelona%29",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-na-castillo-javier": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Castillo_de_Javier_Aircraft_Turismo_de_Navarra.jpg/1280px-Castillo_de_Javier_Aircraft_Turismo_de_Navarra.jpg",
+"src": "https://ca.wikipedia.org/wiki/Castell_de_Xavier",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-na-estella": {
 "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/St_John_the_Baptist_church_in_Estella-Lizarra_%281%29.jpg/1280px-St_John_the_Baptist_church_in_Estella-Lizarra_%281%29.jpg",
@@ -16313,7 +16444,7 @@
 },
 "vi-na-sendaviva": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-na-ujue": {
@@ -16323,9 +16454,10 @@
 "fecha": "2026-10-09"
 },
 "vi-na-zugarramurdi": {
-"error": "generica",
-"fecha": "2026-10-09",
-"wiki": 1
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cuevas_de_Zugarramurdi.jpg/1280px-Cuevas_de_Zugarramurdi.jpg",
+"src": "https://ca.wikipedia.org/wiki/Coves_de_Zugarramurdi",
+"site": "Wikipedia",
+"fecha": "2026-12-14"
 },
 "vi-naturland-tobotronc": {
 "img": "https://andorra.com/api/media/file/naturlandia.webp",
@@ -17360,8 +17492,8 @@
 "fecha": "2026-10-09"
 },
 "vi-terracota-galera": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-teruel-mudejar-te": {
@@ -17516,7 +17648,7 @@
 },
 "vi-tren-volcans-santa-pau": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-trenet-can-rull-sabadell": {
@@ -17538,8 +17670,8 @@
 "fecha": "2026-10-09"
 },
 "vi-trinxeres-berrus-riba-roja": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-trinxeres-del-merengue": {
@@ -17622,12 +17754,12 @@
 },
 "vi-vies-altes-porrera": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-vilafranca-va": {
 "error": "sin-imagen",
-"fecha": "2026-10-09",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-vilella-baixa": {
@@ -17661,8 +17793,8 @@
 "fecha": "2026-10-09"
 },
 "vi-viure-poble-masdenverge": {
-"error": "sin-imagen",
-"fecha": "2026-10-12",
+"error": "generica",
+"fecha": "2026-12-14",
 "wiki": 1
 },
 "vi-volta-ferreres-olvan": {
