@@ -1,293 +1,8 @@
 {
-"ev-abracadabouh-montpellier-oce": {
-"img": "https://festivalabracadabra.com/wp-content/uploads/2026/08/AbracadaBouh_INSTAGRAM_Dates_modif-225x300.jpg",
-"src": "https://festivalabracadabra.com/",
-"site": "Le festival Halloween pour les enfants d",
-"fecha": "2026-10-06"
-},
-"ev-ad-anima-encamp": {
-"img": "https://visitandorra.com/content/dam/visitandorra/en/assets/images/cfs/event/festival-de-titelles-2026/Solitudes 2.jpg",
-"src": "https://visitandorra.com/en/events/anima-andorra-puppet-festival-2026/",
-"site": "visitandorra.com",
-"fecha": "2026-10-06"
-},
-"ev-ad-jorge-luengo": {
-"img": "https://www.agenda.ad/thumbnail-force/222x0/am9yZ2VfbHVlbmdvX2Vuc3Vlbm9zX3Bvc3QuanBn",
-"src": "https://www.agenda.ad/activitat/andorra-la-vella/mes-cultura/espectacle-de-magia-i-illusionisme-ensuenos-amb-jorge-luengo",
-"site": "agenda.ad",
-"fecha": "2026-10-06"
-},
-"ev-animaloween-oco": {
-"img": "https://www.animaparc.com/wp-content/uploads/2025/05/plan-menu.jpg",
-"src": "https://www.animaparc.com/",
-"site": "Animaparc",
-"fecha": "2026-10-06"
-},
-"ev-apertura-cauterets-oco": {
-"error": "generica",
-"fecha": "2026-12-14",
+"ev-badanadal-manlleu": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
 "wiki": 1
-},
-"ev-apertura-grand-tourmalet-oco": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-apertura-luz-ardiden-oco": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Luz_Ardiden_%28Hautes-Pyr%C3%A9n%C3%A9es%29_1.jpg/1280px-Luz_Ardiden_%28Hautes-Pyr%C3%A9n%C3%A9es%29_1.jpg",
-"src": "https://es.wikipedia.org/wiki/Luz-Ardiden",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-apertura-peyragudes-oco": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-apertura-piau-oco": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-apertura-pont-espagne-oco": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-apertura-saint-lary-oco": {
-"img": "https://www.saintlary.com/app/uploads/saintlary-tourisme/2022/04/thumbs/vincentfrasiak-ski-enfants-vallon-du-portet-06-fevrier-2022-dsc06776-web-1920x960.jpg",
-"src": "https://www.saintlary.com/winter/to-do-on-site/glide/ski-area/",
-"site": "Saint-Lary Tourism",
-"fecha": "2026-10-06"
-},
-"ev-b-bianyal": {
-"img": "https://www.bonart.cat/storage/media/81077/cartell202025b-1754x2480.webp",
-"src": "https://www.bonart.cat/en/agenda/acte/1955/bianyal-2026",
-"site": "bonart.cat",
-"fecha": "2026-10-06"
-},
-"ev-b-cambre-aze-apertura": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-b-castanyera-begur": {
-"img": "https://visitbegur.cat/wp-content/uploads/2026/04/castanyera-bloc-home.png",
-"src": "https://visitbegur.cat/evento/fira-de-la-castanyera-begur-01-11-2026/",
-"site": "Visit Begur",
-"fecha": "2026-10-06"
-},
-"ev-b-chataigne-castans": {
-"img": "https://www.escapadeslr.com/img/agenda/451-foire-chataigne-castans-2.jpg",
-"src": "https://www.escapadeslr.com/agenda-foire-a-la-chataigne-de-castans-castans-aude-451.html",
-"site": "Escapadeslr",
-"fecha": "2026-10-06"
-},
-"ev-b-chataigne-vernet": {
-"img": "https://www.jds.fr/medias/image/fete-de-la-chataigne-1093501-1200-630.webp",
-"src": "https://www.jds.fr/prades/foires-et-salons/marches/fete-de-la-chataigne-1752019_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-festac-sant-julia": {
-"img": "https://www.agenda.ad/thumbnail-force/222x0/cHJvZ3JhbWFfZmVzdGFjXzI2X3BhZ2UtMDAwMS5qcGc=",
-"src": "https://www.agenda.ad/activitat/sant-julia-de-loria/teatre-i-dansa/festac-23381",
-"site": "agenda.ad",
-"fecha": "2026-10-06"
-},
-"ev-b-fete-rotja-sahorre": {
-"img": "https://www.jds.fr/medias/image/fete-de-la-rotja-1107069-1200-630.webp",
-"src": "https://www.jds.fr/prades/foires-et-salons/marches/fete-de-la-rotja-1771893_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-andorra-la-vella": {
-"img": "https://all-andorra.com/wp-content/uploads/2020/09/Andorra-acorda-suspendre-la-Fira-d’Andorra-la-Vella-a-causa-de-la-situació-sanitària.jpg",
-"src": "https://all-andorra.com/ca/la-fira-dandorra-la-vella-obrira-del-23-al-25-doctubre-i-fixa-el-calendari-de-muntatge-i-desmuntatge/",
-"site": "TOTS ELS PIRINEUS - política, negocis, t",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-magrana-siurana": {
-"img": "https://surtdecasa.cat/sites/default/files//imatges-pujades/2026-10/imatges/festa-major-siurana-demporda.jpg",
-"src": "https://surtdecasa.cat/emporda/agenda/2026/festa-i-fira-de-la-magrana/269661",
-"site": "Surtdecasa.cat",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-medieval-lloret": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/7449667344festival-familiar-medieval-shutterstock80633929.jpg",
-"src": "https://www.escapadaambnens.com/festival/163/fira-medieval-a-lloret-de-mar-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-olla-breda": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/62991breda-ceramica-shutterstock340319567.jpg",
-"src": "https://www.escapadaambnens.com/es/festival/727/feria-de-la-olla-2026-breda-programa-y-actividades/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-pa-xocolata-sant-gregori": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/89329xocolata-shutterstock1721265295.jpg",
-"src": "https://www.escapadaambnens.com/festival/54/fira-del-pa-i-de-la-xocolata-de-sant-gregori-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-ramadera-tallo": {
-"img": "https://surtdecasa.cat/sites/default/files//imatges-pujades/2026-09/imatges/firaramaderatollo.jpg",
-"src": "https://surtdecasa.cat/pirineus/agenda/2026/52a-fira-ramadera-de-tallo-bellver-de-cerdanya/269174",
-"site": "Surtdecasa.cat",
-"fecha": "2026-10-06"
-},
-"ev-b-fira-tots-sants-girona": {
-"img": "https://www.girona.cat/adminwebs/docs/m/i/Mineral_5ba385b397ffe.JPG",
-"src": "https://web2.girona.cat/agenda/cat/agenda_fitxa.php?id=8843&ta=age",
-"site": "web2.girona.cat",
-"fecha": "2026-10-06"
-},
-"ev-b-foire-elevage-espezel": {
-"img": "https://www.escapadeslr.com/img/agenda/692-foire-riz-pomme-aigues-vives-2.jpg",
-"src": "https://www.escapadeslr.com/agenda-aude.html",
-"site": "Escapadeslr",
-"fecha": "2026-10-06"
-},
-"ev-b-foire-pomme-aigues-vives": {
-"img": "https://www.jds.fr/medias/image/foire-de-la-pomme-du-vin-et-du-riz-914282-1200-630.webp",
-"src": "https://www.jds.fr/carcassonne/foires-et-salons/marches/foire-de-la-pomme-du-vin-et-du-riz-1476423_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-font-romeu-apertura": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-b-formigueres-apertura": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-b-grandvalira-apertura": {
-"img": "https://www.grandvalira.com/themes/custom/grandvalira/images/bg-main-sponsors-desktop-1x.jpg",
-"src": "https://www.grandvalira.com/en/resort/openning-times",
-"site": "grandvalira.com",
-"fecha": "2026-10-06"
-},
-"ev-b-halloween-monstruos-st-cyprien": {
-"img": "https://www.jds.fr/medias/image/halloween-atelier-creatif-enfants-1064390-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-atelier-creatif-enfants-1709158_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-halloween-pollestres": {
-"img": "https://www.jds.fr/medias/image/atelier-vacances-en-attendant-halloween-1106037-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/atelier-vacances-en-attendant-halloween-1770144_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-les-angles-apertura": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-b-lucques-bize": {
-"img": "https://static.cotedumidi.com/wp-content/uploads/2023/10/visites-theatraliseesl-oulibo.jpg",
-"src": "https://www.cotedumidi.com/agenda/les-grands-evenements/autres-evenements-a-decouvrir/la-fete-de-la-lucques-nouvelle/",
-"site": "Côte du Midi -",
-"fecha": "2026-10-06"
-},
-"ev-b-mimaa-planes-hostoles": {
-"img": "https://totnens.cat/wp-content/uploads/2024/12/festivals-de-teatre-i-de-titelles.jpg",
-"src": "https://totnens.cat/festivals-de-teatre-i-titelles/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-b-noel-belesta": {
-"img": "https://www.jds.fr/medias/image/91fc8b73680841d1f4b904f6b030bfd338640c94fcc51909-1107329-1200-630.webp",
-"src": "https://www.jds.fr/lavelanet/manifestations/marche-de-noel/les-cabos-fetent-noel-1772324_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-noel-fabricreateurs-prades": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-des-fabricreateurs-1097834-1200-630.webp",
-"src": "https://www.jds.fr/prades/manifestations/marche-de-noel/marche-de-noel-des-fabricreateurs-1759353_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-noel-los-masos": {
-"img": "https://www.jds.fr/medias/image/village-de-noel-1106066-1200-630.webp",
-"src": "https://www.jds.fr/prades/manifestations/marche-de-noel/village-de-noel-1770173_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-noel-molitg": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-de-molitg-les-bains-1106054-1200-630.webp",
-"src": "https://www.jds.fr/prades/manifestations/marche-de-noel/marche-de-noel-de-molitg-les-bains-1770161_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-noel-vinca": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-a-vinca-1107062-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/marche-de-noel/marche-de-noel-a-vinca-1771886_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-ordino-arcalis-apertura": {
-"img": "https://instagram.fleu1-1.fna.fbcdn.net/v/t39.30808-6/937799694_1210393361660481_533200689172452531_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MjA2NDQyNjkzNjE0ODc5MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0FST1VTRUxfSVRFTS5DMyJ9&_nc_ohc=C7P-reIfFAsQ7kNvwGbLMlV&_nc_oc=AdrIgT3cBkImyEMEmtGu6fJE8fjnRmsjJrDlBvEPwS39psHgZK2cY97iZo-QoK7Q_hs&_nc_zt=23&_nc_ht=instagram.fleu1-1.fna&edm=ANo9K5cEAAAA&_nc_gid=lq9qs2t-k8Xxdd_125n-7A&_nc_tpa=Q5bMBQKNNuNG1cqAP90YQvZz4RVPtDlWPeNv2Yj_Cm_2AqH5HM0-OUkXjD6eTm2qiWr9d_1BTiWmXWeg6A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVBxjd1BLbE6mva7sWYJF2iiw9YiPjX8Ka-moPWl1d4Bw&oe=6B261ADE",
-"src": "https://www.ordinoarcalis.com/en/resort/opening-times",
-"site": "ordinoarcalis.com",
-"fecha": "2026-12-14"
-},
-"ev-b-pal-arinsal-apertura": {
-"img": "https://instagram.fleu1-1.fna.fbcdn.net/v/t51.82787-15/958103724_1654200372372295_911015788815760556_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1MTQxNzk1MjU2MjYxMTg5Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=lHHblIdq5I0Q7kNvwGoid56&_nc_oc=AdotcUVherqljWI2pXcA9CaigzkMGUS5fFWuohjhtZ0434C9MKKRXa5EAUIaHTX7oMQ&_nc_zt=23&_nc_ht=instagram.fleu1-1.fna&edm=ANo9K5cEAAAA&_nc_gid=JLZf18xnLxCdpEumGgb-UQ&_nc_tpa=Q5bMBQIZcNJZuF_O8FODDieyhcEZbP-BTofW3y8TCxXXiy1-ZX8o73zDio2V2SzvYA-IyXY3x_re_7qtyA&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXAm92s6awaxhjvqoxaJ5cqfVRq-lI0HSWSGajjrZYgkw&oe=6B2631C6",
-"src": "https://www.palarinsal.com/en",
-"site": "palarinsal.com",
-"fecha": "2026-12-14"
-},
-"ev-b-porte-puymorens-apertura": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-b-salon-agricultura-perpignan": {
-"img": "https://www.jds.fr/medias/image/salon-regional-de-l-agriculture-1050515-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/foires-et-salons/foires/salon-regional-de-l-agriculture-1689845_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-salon-camping-car-narbonne": {
-"img": "https://www.jds.fr/medias/image/salon-du-camping-car-a-narbonne-le-rendez-vous-inc-902650-1200-630.webp",
-"src": "https://www.jds.fr/narbonne/foires-et-salons/foires/salon-du-camping-car-a-narbonne-le-rendez-vous-incontournable-au-parc-des-expositions-1457266_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-salon-chiot-narbonne": {
-"img": "https://www.jds.fr/medias/image/7504cfb67ab714d43a880b168de40a2c819088b5ff11ea30-1113010-1200-630.webp",
-"src": "https://www.jds.fr/narbonne/foires-et-salons/foires/salon-du-chiot-et-du-chaton-narbonne-1778746_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-b-tren-papa-noel-carcassonne": {
-"img": "https://www.trainhistorique-toulouse.com/wp-content/uploads/2025/04/loco0002-1024x675-1.jpg",
-"src": "https://www.trainhistorique-toulouse.com/",
-"site": "Train Historique Toulouse",
-"fecha": "2026-10-06"
-},
-"ev-b-tren-papa-noel-narbonne": {
-"img": "https://www.trainhistorique-toulouse.com/wp-content/uploads/2026/01/affiche_A3_TPN2026.jpg",
-"src": "https://www.trainhistorique-toulouse.com/produit/train-du-pere-noel-narbonne-13-12-2026/",
-"site": "Train Historique Toulouse",
-"fecha": "2026-10-06"
-},
-"ev-baga-medieval": {
-"img": "https://totnens.cat/wp-content/uploads/2024/07/fires-medievals-00.jpg",
-"src": "https://totnens.cat/fires-medievals-de-catalunya/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-ball-bruixes-viladrau": {
-"img": "https://totnens.cat/wp-content/uploads/2023/06/calendari-fires-i-festes-de-bruixes.jpg",
-"src": "https://totnens.cat/calendari-fires-i-festes-de-bruixes/",
-"site": "totnens",
-"fecha": "2026-10-06"
 },
 "ev-belen-ayuntamiento-valencia-va": {
 "img": "https://www.valenciaextra.com/uploads/s1/17/13/78/92/f511c0fc-1a5d-58de-e8ac-3b9d37b12717-version-1_46_1200x675.jpeg",
@@ -295,810 +10,32 @@
 "site": "València Extra",
 "fecha": "2026-10-06"
 },
-"ev-bitxos-billy-boom-castello-va": {
-"img": "https://castellonturismo.org/wp-content/uploads/2026/10/2026.10.11-ConcertBitxos.jpg",
-"src": "https://castellonturismo.org/agenda/cicle-bitxos-concert-billy-boom-band/",
-"site": "Castellon Turismo",
-"fecha": "2026-10-06"
+"ev-calcotada-valls": {
+"img": "https://festacalcotadavalls.cat/wp-content/uploads/2026/10/12118-CARTELL-CALCOT27-2.jpg",
+"src": "https://festacalcotadavalls.cat/la-festa-de-la-calcotada/",
+"site": "Gran Festa de la Calçotada de Valls",
+"fecha": "2026-12-26"
 },
-"ev-bolet-vilassar-dalt": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"ev-campament-reial-olot": {
+"img": "https://www.olotcultura.cat/wp-content/uploads/2026/12/campament-guilla.jpg",
+"src": "https://www.olotcultura.cat/agenda/acte/campament-reial-20/",
+"site": "Olot Cultura",
+"fecha": "2026-12-26"
 },
-"ev-bonbons-deveze-oce": {
-"img": "https://upload.onivapp.com/blog/heroes/halloween-2026-chasses-aux-bonbons.fc446249.webp?v=1791032406057",
-"src": "https://onivapp.com/blog/halloween-2026-chasses-aux-bonbons",
-"site": "onivapp.com",
-"fecha": "2026-10-06"
-},
-"ev-brickania-montblanc": {
+"ev-campament-reial-sabadell": {
 "error": "sin-imagen",
-"fecha": "2026-12-14",
+"fecha": "2026-12-26",
 "wiki": 1
-},
-"ev-bruixes-sant-feliu-sasserra": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/13878fira-bruixes-sant-feliu-sasserra.jpg",
-"src": "https://www.escapadaambnens.com/festival/42/fira-de-bruixes-a-sant-feliu-sasserra-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-canalla-vic": {
-"img": "https://www.vic.cat/ciutat/agenda/canalla-festival-del-llibre-infantil-i-juvenil/@@images/image/large",
-"src": "https://www.vic.cat/ciutat/agenda/canalla-festival-del-llibre-infantil-i-juvenil",
-"site": "Ajuntament de Vic",
-"fecha": "2026-10-09"
-},
-"ev-canto-sibila-teruel-te": {
-"img": "https://www.teruel.es/wp-content/uploads/2026/09/PATRIMONIO-EUROPEO-e1790247829263.webp",
-"src": "https://www.teruel.es/noticias/teruel-celebra-las-ii-jornadas-europeas-del-patrimonio-con-dos-propuestas-que-unen-cultura-musica-y-tradicion/",
-"site": "Ayuntamiento de Teruel",
-"fecha": "2026-10-06"
-},
-"ev-castagnade-antraigues-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-castagnade-chalencon-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-castagnade-crouvelus-oce": {
-"error": "sin-imagen",
-"fecha": "2026-11-30",
-"wiki": 1
-},
-"ev-castagnade-desaignes-oce": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mairie_D%C3%A9saignes_2011-08-23-013.jpg/1280px-Mairie_D%C3%A9saignes_2011-08-23-013.jpg",
-"src": "https://fr.wikipedia.org/wiki/D%C3%A9saignes",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-castagnade-jaujac-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-castagnade-joannas-oce": {
-"error": "sin-imagen",
-"fecha": "2026-11-30",
-"wiki": 1
-},
-"ev-castagnade-joyeuse-oce": {
-"img": "https://www.cevennes-ardeche.com/app/uploads/2025/01/castagnades-joyeuse-2023-a-patrick-copetti-6-1.webp",
-"src": "https://www.cevennes-ardeche.com/temps-fort/castagnades-automne-cevennes-ardeche/",
-"site": "Office de Tourisme Cévennes d'Ardèche",
-"fecha": "2026-10-06"
-},
-"ev-castagnade-les-vans-oce": {
-"img": "https://www.cevennes-ardeche.com/app/uploads/2025/01/castagnades-joyeuse-2023-a-patrick-copetti-6-1.webp",
-"src": "https://www.cevennes-ardeche.com/temps-fort/castagnades-automne-cevennes-ardeche/",
-"site": "Office de Tourisme Cévennes d'Ardèche",
-"fecha": "2026-10-06"
-},
-"ev-castagnade-meyras-oce": {
-"img": "https://flanerbouger.fr/img/sport decouverte.png",
-"src": "https://flanerbouger.fr/events/fetes-locales/07380-castagnade-fete-chataigne-meyras-653511",
-"site": "FlânerBouger",
-"fecha": "2026-12-21"
-},
-"ev-castagnade-privas-oce": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Privas2.jpg/1280px-Privas2.jpg",
-"src": "https://fr.wikipedia.org/wiki/Privas",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-castagnade-saint-pierreville-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-castagnade-st-laurent-bains-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-castagnade-vesseaux-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-castanyada-halloween-seu-urgell": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/42332halloween-museu-cera-23.jpg",
-"src": "https://www.escapadaambnens.com/festival/720/castanyada-i-halloween-a-la-seu-durgell-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-castaween-sant-benet": {
-"img": "https://www.socpetit.cat/wp-content/uploads/2026/10/castaween-monsantbenet-26.jpg",
-"src": "https://www.socpetit.cat/operacio-castaween-2026-a-mon-sant-benet/",
-"site": "Socpetit.cat",
-"fecha": "2026-10-06"
-},
-"ev-chataigne-cidre-sauveterre-rouergue-oco": {
-"img": "https://www.festivalenfrance.com/images/image_hero.webp",
-"src": "https://www.festivalenfrance.com/festival/fete-de-la-chataigne-et-du-cidre-doux",
-"site": "Festivals en France",
-"fecha": "2026-10-06"
-},
-"ev-chataigne-coiron-darbres-oce": {
-"img": "https://flanerbouger.fr/storage/events/832298/FetedelaChataigne2018FB.jpg",
-"src": "https://flanerbouger.fr/events/fete/07170-fete-de-la-chataigne-en-coiron-darbres-832298",
-"site": "FlânerBouger",
-"fecha": "2026-10-06"
-},
-"ev-chataigne-lasalle-oce": {
-"img": "https://www.sudcevennes.com/wp-content/apidae/objects/6098187/photos/marche-de-lasalle_35490259.jpg",
-"src": "https://www.sudcevennes.com/agenda/6098187_fete-de-la-chataigne/",
-"site": "Destination Sud Cévennes Tourisme",
-"fecha": "2026-10-06"
-},
-"ev-chataigne-saint-pons-oce": {
-"img": "https://media.vivop.fr/categories/cover_activity/cover_activity_16.jpg?w=600",
-"src": "https://www.vivop.fr/ville/saint-pons-de-thomieres-34284/evenement/fete-de-la-chataigne/cf6f9ac9-47bc-376b-894f-a28e891c8234",
-"site": "Vivop",
-"fecha": "2026-10-06"
-},
-"ev-chateau-hante-bourg-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-circa-auch-oco": {
-"img": "https://www.tourisme-gers.com/app/uploads/2026/02/festival-circa-a-collection-tourisme-gers-arnaud-spani-61.webp",
-"src": "https://www.tourisme-gers.com/temps-fort/circa/",
-"site": "Tourisme Gers",
-"fecha": "2026-10-06"
-},
-"ev-clownic-torrelles": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-cometas-gandia-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/09/festival-cometas-Gandia-octubre-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/09/26/festival-de-cometas-gandia-11-de-octubre-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-10-06"
-},
-"ev-culla-1233-va": {
-"img": "https://demercadosmedievales.es/wp-content/uploads/2026/09/cartel-culla.webp",
-"src": "https://demercadosmedievales.es/recreacion-historica/recreacion-medieval-de-culla-castellon-17-al-18-de-octubre-2026/",
-"site": "DeMedievales.es",
-"fecha": "2026-10-06"
-},
-"ev-dau-barcelona-festival-joc": {
-"img": "https://totnens.cat/wp-content/uploads/2018/11/dau-barcelona.jpg",
-"src": "https://totnens.cat/dau-barcelona-festival-del-joc/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-diada-castellers-lleida": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-diada-castellers-sants": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-diada-del-roser-vilafranca": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-diada-moixiganguers-igualada": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-diada-santa-ursula-valls": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-diada-tots-sants-vilafranca": {
-"img": "https://revistacastells.cat/wp-content/uploads/2026/02/Concurs24_3-1024x461.jpg",
-"src": "https://revistacastells.cat/2026/02/les-dates-de-les-diades-clau-del-2026/",
-"site": "revistacastells.cat",
-"fecha": "2026-10-06"
-},
-"ev-diada-xiquets-reus": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/3_de_9_amb_folre_al_XXIX_Concurs_de_Castells.jpg/1280px-3_de_9_amb_folre_al_XXIX_Concurs_de_Castells.jpg",
-"src": "https://ca.wikipedia.org/wiki/Xiquets_de_Reus",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-diba-animals-fantastics-montesquiu": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Castell_de_Montesquiu.jpg/1280px-Castell_de_Montesquiu.jpg",
-"src": "https://es.wikipedia.org/wiki/Castillo_de_Montesquiu",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-diba-fageda-collformic": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Les_agudes.jpg/1280px-Les_agudes.jpg",
-"src": "https://ca.wikipedia.org/wiki/Mass%C3%ADs_del_Montseny",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-diba-masia-mariona": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
-"ev-diba-ruta-inclusiva-emboscada": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/La_Mola%2C_Matadepera.jpg/1280px-La_Mola%2C_Matadepera.jpg",
-"src": "https://ca.wikipedia.org/wiki/Sant_Lloren%C3%A7_del_Munt",
-"site": "Wikipedia",
-"fecha": "2026-11-02"
-},
-"ev-diba-tardor-castanyes-viladrau": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
-"ev-diba-tines-vall-flequer": {
-"img": "https://do.diba.cat/imgs/baner-do-petit.jpg",
-"src": "https://do.diba.cat/data/ds/actesparcs/graella",
-"site": "do.diba.cat",
-"fecha": "2026-12-21"
-},
-"ev-elfinena-ontinena-ar": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
-"ev-els-pallaresos-1900": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/18666festival-familiar-begur-indians-shutterstock1591358932.jpg",
-"src": "https://www.escapadaambnens.com/festival/344/els-pallaresos-1900-jornades-modernistes-2025/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-esoteric-ripoll": {
-"img": "https://totnens.cat/wp-content/uploads/2023/06/calendari-fires-i-festes-de-bruixes.jpg",
-"src": "https://totnens.cat/calendari-fires-i-festes-de-bruixes/",
-"site": "totnens",
-"fecha": "2026-10-06"
 },
 "ev-expo-guay-alcaniz-te": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"img": "https://ecodeteruel.tv/wp-content/uploads/2026/01/autoclassic-alcaniz-2023-visita-este-puente-un-centenar-de-vehiculos-historicos_2_790x454.jpeg",
+"src": "https://ecodeteruel.tv/ferias-teruel-2026-un-ano-de-ferias-con-sabor-a-trufa-jamon-y-motor/",
+"site": "Eco de Teruel",
+"fecha": "2026-12-26"
 },
-"ev-expocalamocha-te": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-exproreus-2026": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/12755dsc04928.jpg",
-"src": "https://www.escapadaambnens.com/festival/449/exproreus-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-feria-aceite-enguera-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/09/mercados-medievales-Valencia-octubre-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/09/30/mercados-medievales-valencia-octubre-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-12-21"
-},
-"ev-feria-agro-muro-alcoy-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/09/mercados-medievales-Valencia-octubre-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/09/30/mercados-medievales-valencia-octubre-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-12-21"
-},
-"ev-feria-animales-turia-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/09/Feria-de-los-Animales-Valencia-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/09/29/feria-animales-valencia-y-vetland-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-10-06"
-},
-"ev-feria-artesania-naval-ar": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Naval_01.jpg/1280px-Naval_01.jpg",
-"src": "https://ca.wikipedia.org/wiki/Naval",
-"site": "Wikipedia",
-"fecha": "2026-11-02"
-},
-"ev-feria-dos-aguas-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/10/Feria-Gastronomica-y-Artesanal-de-Dos-Aguas-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/10/03/feria-gastronomica-artesanal-dos-aguas-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-10-06"
-},
-"ev-feria-ganadera-benasque-ar": {
-"img": "https://ganasdevivir.es/vivir/wp-content/uploads/2026/09/744a8e45-ab12-44ab-a882-cf1af9c8f0f4_Easy-Resize.com_.jpg",
-"src": "https://ganasdevivir.es/agenda-octubre-2026/",
-"site": "ganasdevivir.es",
-"fecha": "2026-10-06"
-},
-"ev-feria-libro-aragones-monzon-ar": {
-"img": "https://i0.wp.com/www.elcruzado.es/wp-content/uploads/2026/01/La-Feria-de-Oficios-Tradicionales.jpg?fit=2048%2C1207&ssl=1",
-"src": "https://www.elcruzado.es/el-ayuntamiento-de-monzon-organizara-tres-ferias-en-2026/",
-"site": "El Cruzado",
-"fecha": "2026-10-06"
-},
-"ev-feria-medieval-mascarell-va": {
-"img": "https://www.elperiodicodeaqui.com/uploads/s1/20/00/79/6/la-fira-medieval-de-mascarell-vuelve-a-convertirse-en-escenario-medieval-del-6-al-8-de-noviembre_23_1200x630.png",
-"src": "https://www.elperiodicodeaqui.com/castellon/la-plana/fira-medieval-mascarell-regresa-6-8-noviembre-con-recreaciones-historicas-caballeros-espectaculos_100121683_102.html",
-"site": "El Periodico de Aquí",
-"fecha": "2026-10-06"
-},
-"ev-feria-mendialdea-areso-na": {
-"img": "https://www.visitnavarra.es/o/adaptive-media/image/13466793/turismo-navarra-400xauto/0. Gastronomía_Francis Vaquero_Turismo de Navarra.jpg",
-"src": "https://www.visitnavarra.es/es/w/marche-de-produits-locaux",
-"site": "visitnavarra.es",
-"fecha": "2026-10-06"
-},
-"ev-feria-olivo-calaceite-te": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/E61_Calaceit_des_de_Sant_Crist%C3%B2fol.jpg/1280px-E61_Calaceit_des_de_Sant_Crist%C3%B2fol.jpg",
-"src": "https://es.wikipedia.org/wiki/Calaceite",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-feria-otono-biescas-ar": {
-"img": "https://feriasenaragon.com/assets/sites/fer_cdir/shop_thumbnail_ferias_aragon-3ca41f5e53027020f9ea90a9664f9e085b700f41c0f694aa7915adae8b5e4ad6.jpg",
-"src": "https://feriasenaragon.com/es/user/events/feria-de-otono-biescas-huesca",
-"site": "Ferias en Aragón",
-"fecha": "2026-10-06"
-},
-"ev-feria-pilar-estopinan-ar": {
-"img": "https://ganasdevivir.es/vivir/wp-content/uploads/2026/09/744a8e45-ab12-44ab-a882-cf1af9c8f0f4_Easy-Resize.com_.jpg",
-"src": "https://ganasdevivir.es/agenda-octubre-2026/",
-"site": "ganasdevivir.es",
-"fecha": "2026-10-06"
-},
-"ev-feria-san-martin-lascuarre-ar": {
+"ev-fira-oli-borges": {
 "error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
-"ev-feria-trufa-graus-ar": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
-"ev-ferias-otono-elizondo-na": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Panoramica_de_Elizondo.jpg/1280px-Panoramica_de_Elizondo.jpg",
-"src": "https://es.wikipedia.org/wiki/Elizondo",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-ferma-barbastro-ar": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
-"ev-festa-bolet-calella": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-festa-bolet-ribes": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-festa-bolet-seva": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-festa-clotxa-garcia": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/99562clotxa.jpg",
-"src": "https://www.escapadaambnens.com/festival/159/festa-de-la-clotxa-de-la-ribera-debre-2026/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-festa-del-tren-mora-la-nova": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/13149moralanova-shutterstock1952508955.jpg",
-"src": "https://www.escapadaambnens.com/es/festival/262/fiesta-del-tren-2026-en-mora-la-nova-programa-y-actividades/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-festa-tardor-sabadell": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/38558festatardorbbva1.jpg",
-"src": "https://www.escapadaambnens.com/festival/755/festa-bbva-de-la-tardor-2026-a-sabadell-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-festa-tardor-sant-feliu-llobregat": {
-"img": "https://femturisme.cat/_fotos/agenda/main/festa-de-tardor-a-sant-feliu-de-llobregat.jpg",
-"src": "https://femturisme.cat/en/events/autumn-festival-in-sant-feliu-de-llobregat",
-"site": "femturisme.cat",
-"fecha": "2026-10-06"
-},
-"ev-festival-magia-solsona": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-festival-pallasses-circ-cric": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/24181festival-familiar-teatre-shutterstock249721537.jpg",
-"src": "https://www.escapadaambnens.com/festival/700/circ-cric-2026-programa-i-activitats-del-festival-internacional-de-pallasses/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-festival-pallassos-cornella": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/24823festival-familiar-pallasso-shutterstock58287961.jpg",
-"src": "https://www.escapadaambnens.com/festival/117/festival-internacional-de-pallassos-de-cornella-2026/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-festival-terror-granen-ar": {
-"img": "https://ganasdevivir.es/vivir/wp-content/uploads/2024/10/november-010-copy.jpg",
-"src": "https://ganasdevivir.es/agenda-noviembre-2026/",
-"site": "ganasdevivir.es",
-"fecha": "2026-10-06"
-},
-"ev-fete-chataigne-st-caprais-oco": {
-"img": "https://api.cloudly.space/resize/crop/1200/627/75/aHR0cHM6Ly9jZHQ0Ni5tZWRpYS50b3VyaW5zb2Z0LmV1L3VwbG9hZC9DaGF0YWlnbmUtLWNvbWl0ZS1kZXMtZmV0ZXMuanBn/image.webp",
-"src": "https://www.tourisme-lot.com/offres/fete-de-la-chataigne-a-saint-caprais-saint-caprais-fr-2569734/",
-"site": "Tourisme Lot",
-"fecha": "2026-10-06"
-},
-"ev-fete-chataignes-entraygues-oco": {
-"img": "https://medias.hit.enaveyron.fr/fiches/16121/images/181807_bb95e8a7-d0f4-4423-a725-fa473b744e94/600.webp",
-"src": "https://www.guide-tarn-aveyron.com/fr/agenda/festivals/entraygues-sur-truyere-597/fete-des-chataignes-36849.html",
-"site": "guide-tarn-aveyron.com",
-"fecha": "2026-10-06"
-},
-"ev-fete-marianne-puylaurens-oco": {
-"img": "https://www.tourisme-tarn.com/wp-content/uploads/2016/09/apero-concert-gaillac-6©Gregory-Cassiau.jpg",
-"src": "https://www.tourisme-tarn.com/agenda/fete-de-marianne/",
-"site": "Tarn Tourisme",
-"fecha": "2026-10-12"
-},
-"ev-fete-noix-thegra-oco": {
-"img": "https://api.cloudly.space/resize/crop/1200/627/75/aHR0cHM6Ly9jZHQ0Ni5tZWRpYS50b3VyaW5zb2Z0LmV1L3VwbG9hZC9GZXRlLU5vaXgtMDItT0suanBn/image.webp",
-"src": "https://www.tourisme-lot.com/offres/fete-de-la-noix-thegra-fr-2635652/",
-"site": "Tourisme Lot",
-"fecha": "2026-10-06"
-},
-"ev-fete-pomme-assac-oco": {
-"img": "https://www.tourisme-tarn.com/wp-content/uploads/2016/09/apero-concert-gaillac-6©Gregory-Cassiau.jpg",
-"src": "https://www.tourisme-tarn.com/agenda/fete-de-la-pomme/",
-"site": "Tarn Tourisme",
-"fecha": "2026-10-12"
-},
-"ev-fete-pomme-sauveterre-oco": {
-"img": "https://cdt31.media.tourinsoft.eu/upload/fete-pomme-sauveterre-pyrenees31.jpg",
-"src": "https://www.pyrenees31.com/fete-manifestation/FMAMID031V50DG64-sauveterre-de-comminges-fete-de-la-pomme",
-"site": "Pyrénées 31, Office de Tourisme",
-"fecha": "2026-10-06"
-},
-"ev-fete-safran-cajarc-oco": {
-"img": "https://api.cloudly.space/resize/crop/1200/627/75/aHR0cHM6Ly9jZHQ0Ni5tZWRpYS50b3VyaW5zb2Z0LmV1L3VwbG9hZC9GZXRlLWR1LXNhZnJhbi0yMDI2LXBvc3QtaW5zdGEtMS0ucG5n/image.webp",
-"src": "https://www.tourisme-lot.com/offres/fete-du-safran-du-quercy-a-cajarc-cajarc-fr-980748/",
-"site": "Tourisme Lot",
-"fecha": "2026-10-06"
-},
-"ev-fete-saint-michel-meett-oco": {
-"img": "https://www.jds.fr/medias/image/20260917-171609-img-article-6aac04398463c5-36640805-1094053-1200-630.webp",
-"src": "https://www.jds.fr/toulouse/manifestations/fete-foraine/fete-saint-michel-la-grande-foire-foraine-aux-abords-du-meett-a-aussonne-1752604_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fiestas-pilar-fraga-ar": {
-"img": "https://primary.jwwb.nl/public/t/r/p/temp-pvzblsbtrswcgjmrydqq/zaragoza_-_ofrenda_de_flores-high.jpg?enable-io=true&enable=upscale&fit=bounds&width=1200",
-"src": "https://www.fiestasdeespanapuebloapueblo.es/por-comunidad-autonoma/guia-de-fiestas-de-aragon-calendario-y-eventos-destacados/agenda-de-fiestas-en-los-pueblos-de-aragon-actualizacion-constante",
-"site": "fiestasdeespanapuebloapueblo.es",
-"fecha": "2026-10-06"
-},
-"ev-fiestas-pilar-zaragoza-ar": {
-"img": "https://larevueltazaragoza.es/wp-content/uploads/2026/10/Fiestas-del-Pilar-Zaragoza-2026-en-la-Plaza-del-Pilar-1024x576.png",
-"src": "https://larevueltazaragoza.es/fiestas-pilar-zaragoza-2026/",
-"site": "La revuelta",
-"fecha": "2026-10-06"
-},
-"ev-fiestas-villava-na": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-avet-espinelves": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-bolet-albanya": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-bolet-cantonigros": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-bolet-llagostera": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/28555bolets-shutterstock290822378.jpg",
-"src": "https://www.escapadaambnens.com/festival/738/fira-del-bolet-de-llagostera-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-borja-xativa-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/10/FIRA-BORJA-XATIVA-2026-768.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/fira-borja-de-xativa-2026/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-fira-bosc-canyamars": {
-"img": "https://totnens.cat/wp-content/uploads/2024/09/fires-de-tardor.jpg",
-"src": "https://totnens.cat/fires-de-tardor/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fira-bosc-pagesia-vallgorguina": {
-"img": "https://totnens.cat/wp-content/uploads/2024/06/fira-del-bosc-i-la-pagesia-a-vallgorguina.jpg",
-"src": "https://totnens.cat/esdeveniment/fira-del-bosc-i-la-pagesia/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fira-bruixes-lloret": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-bruixes-martorell": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-carbassa-sant-joan": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-cassalla-real-va": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-castanya-navarcles": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/27265navarcles-shutterstock1488186677.jpg",
-"src": "https://www.escapadaambnens.com/festival/46/fira-de-la-castanya-i-festa-de-la-tardor-a-navarcles-2026/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-castanya-viladrau": {
-"img": "https://totnens.cat/wp-content/uploads/2023/09/fira-castanya-viladrau.jpg",
-"src": "https://totnens.cat/fira-de-la-castanya-de-viladrau/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fira-coca-mato-monistrol": {
-"img": "https://totnens.cat/wp-content/uploads/2021/10/fira-de-la-coca-i-el-mato.jpg",
-"src": "https://totnens.cat/fira-de-la-coca-i-el-mato/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fira-codony-tremp": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-de-fires-castelltercol": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-del-bosc-sant-celoni": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/97676firaboscsantceloni1.jpg",
-"src": "https://www.escapadaambnens.com/festival/730/fira-del-bosc-de-sant-celoni-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-del-conte-tordera": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/76465foto-7-bis-video.jpg",
-"src": "https://www.escapadaambnens.com/festival/335/fira-del-conte-2026-de-tordera-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-del-vent-pla-santa-maria": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/34576festival-familiar-avio-shutterstock326700110.jpg",
-"src": "https://www.escapadaambnens.com/festival/75/la-fira-del-vent-2026-del-pla-de-santa-maria/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-embarrats-sant-joan-vilatorrada": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/55727festival-familiar-textil-shutterstock707579920.jpg",
-"src": "https://www.escapadaambnens.com/festival/41/fira-embarrats-2026-a-sant-joan-de-vilatorrada-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-gall-vilafranca": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-guilleries": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-llenega-cardona": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/CastellCardona.jpg/1280px-CastellCardona.jpg",
-"src": "https://ca.wikipedia.org/wiki/Cardona",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-fira-mediterrania-manresa": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Casa_d%27Exercicis_Espirituals_in_Manresa_%285%29.jpg/1280px-Casa_d%27Exercicis_Espirituals_in_Manresa_%285%29.jpg",
-"src": "https://fr.wikipedia.org/wiki/Manresa",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-fira-muntanya-vic": {
-"img": "https://www.vic.cat/ciutat/agenda/fira-de-la-muntanya-2026/@@images/image/large",
-"src": "https://www.vic.cat/ciutat/agenda/fira-de-la-muntanya-2026",
-"site": "Ajuntament de Vic",
-"fecha": "2026-10-09"
-},
-"ev-fira-nadal-banyoles": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-nadal-cardedeu": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-nou-montesquiu": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-onda-va": {
-"img": "https://www.elperiodic.com/archivos/imagenes/noticias/2026/09/29/crida2_og.jpg",
-"src": "https://www.elperiodic.com/onda/fira-donda-2026-desplegara-tres-semanas-musica-toros-cultura-tradicion_1095383",
-"site": "elperiodic.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-origens-olot": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-pessebre-olot": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-poma-barbens": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-rocaguinarda-olost": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/52847olost.jpg",
-"src": "https://www.escapadaambnens.com/festival/154/fira-den-rocaguinarda-2026-a-olost-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-rovello-alfara-de-carles": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/68551rovellons-shutterstock366221030.jpg",
-"src": "https://www.escapadaambnens.com/festival/746/fira-del-rovello-alfara-de-carles-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-rovello-coll-de-nargo": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/17238rovellons-shutterstock366221030.jpg",
-"src": "https://www.escapadaambnens.com/festival/744/fira-del-rovello-2026-a-coll-de-nargo-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-sant-ermengol": {
-"img": "https://www.laseu.cat/news/lajuntament-de-la-seu-presenta-la-programacio-de-la-fira-de-sant-ermengol-2026-amb-mes-de-30-activitats-i-un-important-reforc-cultural-i-gastronomic/image_large",
-"src": "https://www.laseu.cat/news/lajuntament-de-la-seu-presenta-la-programacio-de-la-fira-de-sant-ermengol-2026-amb-mes-de-30-activitats-i-un-important-reforc-cultural-i-gastronomic",
-"site": "laseu.cat",
-"fecha": "2026-10-06"
-},
-"ev-fira-sant-lluc-olot": {
-"img": "https://www.descobreixolot.cat/wp-content/uploads/do-20o0x500-1.jpg",
-"src": "https://www.descobreixolot.cat/fira-de-sant-lluc-olot/",
-"site": "descobreixolot.cat",
-"fecha": "2026-10-06"
-},
-"ev-fira-santa-teresa-vendrell": {
-"img": "https://www.elvendrell.net/images/stories/el-vendrell-per-temes/promocio_economica/Fira/Fira_2026/ImaFirVendrell2026.jpeg",
-"src": "https://www.elvendrell.net/fira-santa-teresa",
-"site": "elvendrell.net",
-"fecha": "2026-10-06"
-},
-"ev-fira-tardor-mataro": {
-"img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/FB-7zK-SgpZ87VIHVp7x2w-1.jpg",
-"src": "https://ca.wikipedia.org/wiki/Les_Santes",
-"site": "Wikipedia",
-"fecha": "2026-10-09"
-},
-"ev-fira-tardor-navas": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/39734tardor-nen-2.jpg",
-"src": "https://www.escapadaambnens.com/festival/751/fira-de-tardor-navas-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-fira-tardor-sort": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-tio-arbucies": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-tofona-centelles": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-fira-torrada-sant-salvador-guardiola": {
-"img": "https://totnens.cat/wp-content/uploads/2021/10/fira-de-la-torrada-01.jpg",
-"src": "https://totnens.cat/fira-de-la-torrada/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fira-torro-agramunt": {
-"img": "https://totnens.cat/wp-content/uploads/2024/09/fires-de-tardor.jpg",
-"src": "https://totnens.cat/fires-de-tardor/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fira-tots-sants-cocentaina-va": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Cocentaina_a_l%27ombra.JPG/1280px-Cocentaina_a_l%27ombra.JPG",
-"src": "https://ca.wikipedia.org/wiki/Cocentaina",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-fira-xocolata-ratafia-berga": {
-"img": "https://totnens.cat/wp-content/uploads/2024/11/fira-xocolata-i-ratafia-berga.jpg",
-"src": "https://totnens.cat/esdeveniment/fira-de-la-xocolata-i-la-ratafia/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-fires-sant-narcis": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/3_de_10_dels_Minyons_a_Sant_Narc%C3%ADs_2014.jpg/1280px-3_de_10_dels_Minyons_a_Sant_Narc%C3%ADs_2014.jpg",
-"src": "https://ca.wikipedia.org/wiki/Diada_de_Sant_Narc%C3%ADs",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-fitruf-sarrion-te": {
-"img": "https://www.tuberuniversum.com/wp-content/uploads/2024/03/Una-feria-para-todos-los-publicos.jpg",
-"src": "https://www.tuberuniversum.com/eventos/fitruf-2026/",
-"site": "tuberuniversum.com",
-"fecha": "2026-10-06"
-},
-"ev-flabiol-arbucies": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/130_Bassa_de_la_Farga_%28Arb%C3%BAcies%29.jpg/1280px-130_Bassa_de_la_Farga_%28Arb%C3%BAcies%29.jpg",
-"src": "https://es.wikipedia.org/wiki/Balsa_de_la_Farga",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-foire-pomme-oignon-vigan-oce": {
-"img": "https://www.levigan.fr/apidae/files/7480209_fpo.jpg",
-"src": "https://www.levigan.fr/agenda/31eme-foire-de-la-pomme-et-de-loignon-doux-des-cevennes/7480209/",
-"site": "Le Vigan",
-"fecha": "2026-10-06"
-},
-"ev-foire-saint-martin-isle-jourdain-oco": {
-"img": "https://cdn.iris-etourism.io/media/cdt_gers/7749421/ffb0e6e923eb50de-800x520.webp",
-"src": "https://www.tourisme-gers.com/en/fete-manifestation/foire-de-la-saint-martin/",
-"site": "Tourisme Gers",
-"fecha": "2026-10-06"
-},
-"ev-foire-santons-arles-oce": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-follarasca-ainsa-ar": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "ev-fr-barcares-christmas-tour": {
@@ -1106,12 +43,6 @@
 "src": "https://www.jds.fr/perpignan/manifestations/marche-de-noel/jeu-de-piste-marche-de-noel-christmas-tour-le-barcares-1713713_A",
 "site": "jds.fr",
 "fecha": "2026-10-06"
-},
-"ev-fr-castanyada-saint-cyprien": {
-"img": "https://flanerbouger.fr/uploads/sponsor_images/image-6b23aa3611a5f815560617.jpg",
-"src": "https://flanerbouger.fr/fete/66-fetes-pyrenees-orientales.php",
-"site": "FlânerBouger",
-"fecha": "2026-12-21"
 },
 "ev-fr-collioure-lumiere-sur-mer": {
 "error": "generica",
@@ -1128,123 +59,10 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
-"ev-fr-escape-amelia-les-angles": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
 "ev-fr-feeries-noel-narbonne": {
 "img": "https://www.jds.fr/medias/image/feeries-de-noel-a-narbonne-768984-1200-630.webp",
 "src": "https://www.jds.fr/narbonne/manifestations/marche-de-noel/feeries-de-noel-a-narbonne-1247908_A",
 "site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-fete-automne-amelie": {
-"img": "https://flanerbouger.fr/storage/events/271677/25734390_2172920732935520_6244079973040184932_o.jpg",
-"src": "https://www.flanerbouger.fr/events/fetes-locales/66110-la-fete-d-automne-amelie-les-bains-palalda-271677",
-"site": "FlânerBouger",
-"fecha": "2026-10-06"
-},
-"ev-fr-fete-patate-matemale": {
-"img": "https://www.azinat.com/wp-content/uploads/2026/10/fete-patate-matemale2026.jpg",
-"src": "https://www.azinat.com/2026/10/fete-de-la-patate-a-matemale-10-11-octobre/",
-"site": "Actualités en Ariège, Cerdagne, Capcir, ",
-"fecha": "2026-10-06"
-},
-"ev-fr-fete-velo-gruissan": {
-"img": "https://www.gruissan-mediterranee.com/wp-content/uploads/wpetourisme/Tourinsoft--76-.jpg",
-"src": "https://www.gruissan-mediterranee.com/agenda-evenement-gruissan/a-bicyclette-fete-du-velo/",
-"site": "Gruissan Tourisme",
-"fecha": "2026-10-06"
-},
-"ev-fr-foire-gras-prades": {
-"img": "https://www.escapadeslr.com/img/agenda/580-foire-gras-prades-2.jpg",
-"src": "https://www.escapadeslr.com/agenda-foire-au-gras-et-aux-volailles-festives-de-prades-prades-pyrenees-orientales-580.html",
-"site": "Escapadeslr",
-"fecha": "2026-10-06"
-},
-"ev-fr-foire-saint-martin-perpignan": {
-"img": "https://www.perpignantourisme.com/assets/uploads/sites/7/2024/02/perpignan-hotelpamsmarcnouss-1-scaled-e1711462798120-800x375.jpg",
-"src": "https://www.perpignantourisme.com/en/agenda/foire-saint-martin",
-"site": "Perpignan",
-"fecha": "2026-10-09"
-},
-"ev-fr-halloween-aquasud": {
-"img": "https://www.jds.fr/medias/image/halloween-party-1107038-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-party-1771861_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-bedeilhac": {
-"img": "https://www.sites-touristiques-ariege.fr/wp-content/uploads/wpetourisme/42839590-diaporama-780x508.jpg",
-"src": "https://www.sites-touristiques-ariege.fr/agenda/halloween-a-la-grotte-de-bedeilhac/",
-"site": "Sites Touristiques Ariège",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-chalets-gruissan": {
-"img": "https://www.gruissan-mediterranee.com/wp-content/uploads/wpetourisme/Halloween-1-4.jpg",
-"src": "https://www.gruissan-mediterranee.com/agenda-evenement-gruissan/halloween-aux-chalets/",
-"site": "Gruissan Tourisme",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-citrouilles-st-cyprien": {
-"img": "https://www.jds.fr/medias/image/halloween-ateliers-citrouilles-1061973-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-ateliers-citrouilles-1705873_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-elne": {
-"img": "https://www.jds.fr/medias/image/halloween-1106024-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-1770131_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-fourques": {
-"img": "https://www.jds.fr/medias/image/halloween-des-kids-1106067-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-des-kids-1770174_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-mas-azil": {
-"img": "https://www.sites-touristiques-ariege.fr/wp-content/uploads/wpetourisme/42835045-diaporama-780x560.jpg",
-"src": "https://www.sites-touristiques-ariege.fr/en/agenda/halloween-a-la-grotte-du-mas-dazil/",
-"site": "Sites Touristiques Ariège",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-palais-majorque": {
-"img": "https://www.jds.fr/medias/image/halloween-au-palais-des-rois-de-majorque-1112280-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-au-palais-des-rois-de-majorque-1778203_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-rigarda": {
-"img": "https://www.jds.fr/medias/image/halloween-1100372-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/halloween-1762575_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-taxo": {
-"img": "https://www.jds.fr/medias/image/01d456f792b2bf6ec506f36529a7fcbb55d03032ec23d853-1077959-1200-630.webp",
-"src": "https://www.jds.fr/perpignan/manifestations/halloween/le-chateau-de-taxo-prepare-son-cirque-1729507_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-fr-halloween-trebes": {
-"img": "https://www.grand-carcassonne-tourisme.fr/app/uploads/2024/10/pexels-daisy-anderson-5581156.webp",
-"src": "https://www.grand-carcassonne-tourisme.fr/votre-sejour-chez-nous/agenda/agenda-jeune-public/animations-dhalloween/",
-"site": "Grand Carcassonne",
-"fecha": "2026-10-06"
-},
-"ev-fr-jazzebre-cierre": {
-"img": "https://www.jazzebre.com/wp-content/uploads/2026/07/danse-cirque-1069x1200.png",
-"src": "https://www.jazzebre.com/",
-"site": "Jazzèbre",
-"fecha": "2026-10-09"
-},
-"ev-fr-jazzebre-petites-oreilles": {
-"img": "https://i0.wp.com/madeinperpignan.com/wp-content/uploads/2023/09/ILLUSTRATION-JAZZEBRE-01-2023-01-19.jpg?fit=1200%2C800&ssl=1",
-"src": "https://madeinperpignan.com/decouvertes-festival-jazzebre-pyrenees-orientales/",
-"site": "MADE IN PERPIGNAN",
 "fecha": "2026-10-06"
 },
 "ev-fr-noche-des-neiges": {
@@ -1268,138 +86,22 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
-"ev-fr-transbordeuse-cerbere": {
-"img": "https://66.agendaculturel.fr/apercu/01a10abd-873e-7f5e-a78e-f255771571bb.jpg?v=1791188759",
-"src": "https://66.agendaculturel.fr/festival/fete-de-la-transbordeuse.html",
-"site": "Agenda Culturel",
-"fecha": "2026-10-06"
-},
-"ev-fr-trobades-medievales-perpignan": {
-"img": "https://www.perpignantourisme.com/assets/uploads/sites/7/2024/02/perpignan-hotelpamsmarcnouss-1-scaled-e1711462798120-800x375.jpg",
-"src": "https://www.perpignantourisme.com/agenda/trobades-medievales/",
-"site": "Perpignan",
-"fecha": "2026-10-09"
-},
-"ev-fr-vendanges-banyuls": {
-"img": "https://www.tourisme-pyrenees-mediterranee.com/app/uploads/2026/09/fete-des-vendanges-2025-guillaume-levasseur-coupe.webp",
-"src": "https://www.tourisme-pyrenees-mediterranee.com/blog/temps-fort/fete-des-vendanges-2026/",
-"site": "Office de tourisme Pyrénées Méditerranée",
-"fecha": "2026-10-06"
-},
 "ev-fr-village-noel-barcares": {
 "img": "https://www.jds.fr/medias/image/le-village-de-noel-au-barcares-774225-1200-630.webp",
 "src": "https://www.jds.fr/perpignan/manifestations/marche-de-noel/le-village-de-noel-au-barcares-1255473_A",
 "site": "jds.fr",
 "fecha": "2026-10-06"
 },
-"ev-funifira-gelida": {
-"img": "https://totnens.cat/wp-content/uploads/2023/09/funifira-gelida.jpg",
-"src": "https://totnens.cat/funifira-a-gelida/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-girocomic": {
-"img": "https://d5r1tkwwv7d5g.cloudfront.net/articulos/articulos-764402.jpg",
-"src": "https://www.criar.cat/plans/que-fer-amb-nens-i-nenes-aquest-cap-de-setmana-activitats-el-10-11-i-12-doctubre-de-2026.html",
-"site": "Criar",
-"fecha": "2026-10-06"
-},
-"ev-gran-festa-romesco-tarragona": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/14447romesc.jpg",
-"src": "https://www.escapadaambnens.com/festival/779/gran-festa-del-romesco-i-fira-tarragona-marida-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-halloween-orgnac-oce": {
-"img": "https://www.orgnac.com/image/vignette/aven_orgnac_halloween_ardeche_enfants.jpeg",
-"src": "https://www.orgnac.com/infos-pratiques/evenements-agenda/frissons-et-friandises-sous-terre",
-"site": "Aven d’Orgnac",
-"fecha": "2026-10-06"
-},
-"ev-halloween-poble-espanyol": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/85976img2895.jpg",
-"src": "https://www.escapadaambnens.com/festival/148/halloween-al-poble-espanyol-2026-programa-i-activitats-familiars/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-halloween-portaventura": {
-"img": "https://www.portaventuraworld.com/blog/wp-content/uploads/2026/08/imagen-blog-halloween-1-580x580-1.jpg",
-"src": "https://www.portaventuraworld.com/blog/en/halloween26",
-"site": "PortAventura World Blog",
-"fecha": "2026-10-06"
-},
-"ev-halloween-roure-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-halloween-sendaviva-na": {
-"img": "https://www.infoarguedas.com/wp-content/uploads/2026/09/Senda-Viva-R-Halloween-2025-38.jpg",
-"src": "https://www.infoarguedas.com/sendaviva-estrena-nuevos-pasajes-de-terror-para-celebrar-halloween/",
-"site": "InfoArguedas.com |  Puerta de Las Barden",
-"fecha": "2026-10-06"
-},
-"ev-halloween-terra-mitica-va": {
-"img": "https://s3.elespanol.com/k/imgp/cms/elespanol/11364813.jpg?p=f:jpeg/w:1706/h:960&h=72ezXKLV",
-"src": "https://www.elespanol.com/alicante/benidorm/20260928/terror-extremo-llega-terra-mitica-nuevas-espeluznantes-horror-nights-halloween/1003744400548_0.html",
-"site": "El Español",
-"fecha": "2026-10-06"
-},
-"ev-halloween-trabuc-oce": {
-"img": "https://grotte-de-trabuc.com/wp-content/uploads/2025/04/Vignette-Site-Web.jpg",
-"src": "https://grotte-de-trabuc.com/2026/09/22/halloween-2026/",
-"site": "Grotte de Trabuc",
-"fecha": "2026-10-06"
-},
-"ev-halloween-vogue-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-huesca-es-dulce-ar": {
-"img": "https://zaragozala.com/wp-content/uploads/2025/10/Tallerraulbernalferiadeldulce2024huesca11.webp",
-"src": "https://zaragozala.com/huesca/huesca-es-dulce-2026/",
-"site": "ZARAGOZALA",
-"fecha": "2026-10-06"
-},
-"ev-joc-joc-tona": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-jornadas-micologicas-ayerbe-ar": {
-"img": "https://www.pueblosmagicos.es/wp-content/uploads/2023/09/1-AYERBE-HUESCA.jpg",
-"src": "https://www.pueblosmagicos.es/ayerbe-otono-jornadas-micologicas-2026/",
-"site": "Ayerbe en otoño: un fin de semana alrede",
-"fecha": "2026-10-06"
-},
-"ev-la-feria-castejon-sos-ar": {
-"error": "sin-imagen",
-"fecha": "2026-11-02",
-"wiki": 1
-},
 "ev-lapislazuli-fraga-ar": {
 "error": "sin-imagen",
 "fecha": "2026-11-02",
 "wiki": 1
 },
-"ev-lumieres-quai-savoirs-oco": {
-"img": "https://quaidessavoirs.toulouse-metropole.fr/wp-content/uploads/sites/13/2026/04/couverture-stephanie-roland.jpg",
-"src": "https://quaidessavoirs.toulouse-metropole.fr/",
-"site": "Quai des savoirs",
-"fecha": "2026-10-06"
-},
-"ev-magia-alcaniz-te": {
-"img": "https://culturadearagon.es/wp-content/uploads/2026/09/Escenas-de-Otono-2026-Alcaniz.webp",
-"src": "https://culturadearagon.es/agenda-raee/escenas-de-otono-2026/",
-"site": "Cultura de Aragón",
-"fecha": "2026-10-06"
-},
-"ev-manges-castagnes-st-jean-bruel-oco": {
-"img": "https://www.guide-tarn-aveyron.com/_bibli/pages/568/thumb/concerts.jpg",
-"src": "https://www.guide-tarn-aveyron.com/fr/agenda/concerts/saint-jean-du-bruel-754/fete-de-la-chataigne-les-manges-castagnes--32946.html",
-"site": "guide-tarn-aveyron.com",
-"fecha": "2026-10-06"
+"ev-lleuresport-girona": {
+"img": "https://bravaparty.com/wp-content/uploads/2023/08/BRAVAPARTU-FESTA-300x200.jpg",
+"src": "https://bravaparty.com/actualitat/nadal-girona-2026-programa-ca/",
+"site": "BravaParty - Troba el pla que més t'enca",
+"fecha": "2026-12-26"
 },
 "ev-marche-gras-gimont-oco": {
 "img": "https://www.tourisme-occitanie.com/uploads/2024/10/marche-foix-aude-caballero-adt09.jpg",
@@ -1418,126 +120,30 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
-"ev-marionnettissimo-oco": {
-"img": "https://static.wixstatic.com/media/847f97_dcc6b3d88e7644bab4b87f914bf0e108%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/847f97_dcc6b3d88e7644bab4b87f914bf0e108%7Emv2.jpg",
-"src": "https://www.marionnettissimo.com/festival",
-"site": "Marionnettissimo",
-"fecha": "2026-10-06"
-},
-"ev-mecanik-paradize-familia-oco": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-medieval-alcasser-va": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Alc%C3%A0sser._Entrada_Norte.JPG/1280px-Alc%C3%A0sser._Entrada_Norte.JPG",
-"src": "https://es.wikipedia.org/wiki/Alc%C3%A1cer",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-medieval-alfafar-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/02/Copia-de-alfafar_2026_fb_oct.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/mercado-medieval-de-alfafar-valencia-23-al-25-de-octubre-2026/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-medieval-bocairent-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/07/medieval-bocairent-2026-1200.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/medieval-de-bocairent/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-medieval-brignon-oce": {
-"img": "https://flanerbouger.fr/storage/events/445673/IMG_3553.JPG",
-"src": "https://flanerbouger.fr/events/fetes-medievales/30190-au-siecle-den-temps-brignon-445673",
-"site": "FlânerBouger",
-"fecha": "2026-10-06"
-},
-"ev-medieval-la-llosa-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/09/mercado-medieval-llosa-768.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/mercado-medieval-de-la-llosa-2026/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-medieval-manises-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/10/Mercado-Medieval-de-Manises-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/10/03/mercado-medieval-manises-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-10-06"
-},
-"ev-medieval-oropesa-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/09/mercado-medieval-oropesa-mar-768.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/mercado-medieval-de-oropesa-del-mar-2026/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-medieval-pobla-vallbona-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/10/feria_medieval_la_pobla_de_vallbona_2026_768.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/mercado-medieval-de-la-pobla-de-vallbona-2026/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-medieval-sagunto-va": {
-"img": "https://www.valenciaextra.com/uploads/s1/17/35/97/24/03cde8e169d388d4d6c1d1ce4cbfc66f.jpeg",
-"src": "https://www.valenciaextra.com/es/c/camp-de-morvedre/sagunt/sagunto-se-viste-de-fiesta-mercado-medieval-mascleta-panorama-y-medallas-para-celebrar-el-9-d-octubre_600081_102.html",
-"site": "València Extra",
-"fecha": "2026-10-06"
-},
-"ev-medieval-suria": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-medieval-turia-valencia-va": {
-"img": "https://www.visitvalencia.com/sites/default/files/media/media-images/images/MOSTRA_VINOS_PROAVA_VALENCIA%20_5__1024.jpg",
-"src": "https://www.visitvalencia.com/agenda-valencia/mercado-medieval-en-el-jardin-del-turia",
-"site": "Visit Valencia",
-"fecha": "2026-10-06"
-},
-"ev-medievales-uzes-oce": {
-"img": "https://upload.wikimedia.org/wikipedia/commons/7/75/Cath%C3%A9drale_Uz%C3%A8s.JPG",
-"src": "https://ca.wikipedia.org/wiki/Bisbat_d%27Us%C3%A8s",
-"site": "Wikipedia",
-"fecha": "2026-10-09"
-},
-"ev-mercado-navideno-villar-arzobispo-va": {
-"img": "https://demercadosmedievales.info/wp-content/uploads/2026/08/navidad-villar-del-arzobispo-2026-768.jpg",
-"src": "https://demercadosmedievales.info/mercadomedieval/mercado-navideno-de-villar-del-arzobispo-2026-convocatoria-para-artesanos/",
-"site": "DEMERCADOSMEDIEVALES",
-"fecha": "2026-10-06"
-},
-"ev-mercat-artesanal-saldes": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/31994saldes-mirdor-del-grasolet-shutterstock1113313205.jpg",
-"src": "https://www.escapadaambnens.com/festival/134/mercat-artesanal-de-saldes-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-mercat-castanya-vilanova-prades": {
-"img": "https://www.escapadaambnens.com/fotografies/petites/21529captura-de-pantalla-2024-10-23-a-les-164534.jpg",
-"src": "https://www.escapadaambnens.com/festival/455/mercat-de-la-castanya-a-vilanova-de-prades-2026-programa-i-activitats/",
-"site": "escapadaambnens.com",
-"fecha": "2026-10-06"
-},
-"ev-mercat-medieval-tarragona": {
-"img": "https://www.tarragona.cat/la-ciutat/agenda/2026/octubre/xxxiv-mercat-medieval-de-tarragona-2026/imatge_large",
-"src": "https://www.tarragona.cat/la-ciutat/agenda/2026/octubre/xxxiv-mercat-medieval-de-tarragona-2026",
-"site": "tarragona.cat",
-"fecha": "2026-10-06"
-},
-"ev-mercat-medieval-vic": {
-"img": "https://www.vic.cat/ciutat/agenda/mercat-medieval-vic-2026/@@images/image/large",
-"src": "https://www.vic.cat/ciutat/agenda/mercat-medieval-vic-2026",
-"site": "Ajuntament de Vic",
-"fecha": "2026-10-09"
-},
-"ev-mercat-nadal-caldes": {
+"ev-mataro-campament-reial": {
 "error": "generica",
-"fecha": "2026-12-14",
+"fecha": "2026-12-26",
 "wiki": 1
 },
-"ev-mercat-nadal-valls": {
+"ev-mataro-circ-nadal": {
+"img": "https://www.mataro.cat/ca/actualitat/agenda/2026-circ-de-nadal/@@images/image/preview",
+"src": "https://www.mataro.cat/ca/actualitat/agenda/2026-circ-de-nadal",
+"site": "mataro.cat",
+"fecha": "2026-12-26"
+},
+"ev-mataro-firamagic": {
+"error": "generica",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-mataro-reis": {
+"error": "generica",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-mercat-nadal-bellver": {
 "error": "sin-imagen",
-"fecha": "2026-12-14",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "ev-mon-magic-seu": {
@@ -1546,14 +152,25 @@
 "site": "RàdioSeu 107.2 FM",
 "fecha": "2026-10-06"
 },
-"ev-monstres-balazuc-oce": {
-"error": "generica",
-"fecha": "2026-12-14",
+"ev-nadal-girona": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
 "wiki": 1
 },
-"ev-mostra-gastronomica-garrigues": {
-"error": "generica",
-"fecha": "2026-12-14",
+"ev-nadal-lloret": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-nadal-poble-espanyol": {
+"img": "https://www.escapadaambnens.com/fotografies/petites/97747nadal-2022-pobleespanyol.jpg",
+"src": "https://www.escapadaambnens.com/festival/346/nadal-al-poble-espanyol-2026-novetats-i-activitats-familiars/",
+"site": "escapadaambnens.com",
+"fecha": "2026-12-26"
+},
+"ev-nadal-port-vell": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "ev-nadal-reis-montblanc": {
@@ -1561,6 +178,21 @@
 "src": "https://femturisme.cat/en/events/christmas-festivities-and-kingdoms-in-montblanc",
 "site": "femturisme.cat",
 "fecha": "2026-10-06"
+},
+"ev-nadal-reis-vilanova": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-nadal-tarragona": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-nadal-vic": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
 },
 "ev-navidad-zaragoza-ar": {
 "img": "https://www.aragondigital.es/media/aragondigital/images/2025/11/29/2025112921130421848.jpg",
@@ -1571,60 +203,6 @@
 "ev-noel-beziers-oce": {
 "img": "https://www.jds.fr/medias/image/marche-de-noel-de-beziers-1-752321-1200-630.webp",
 "src": "https://www.jds.fr/beziers/manifestations/marche-de-noel/marche-de-noel-de-beziers-1224602_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-blagnac-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-de-blagnac-1-268137-1200-630.webp",
-"src": "https://www.jds.fr/toulouse/manifestations/marche-de-noel/marche-noel-blagnac-171277_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-camares-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-a-camares-1094864-1200-630.webp",
-"src": "https://www.jds.fr/manifestations/marche-de-noel/marche-de-noel-a-camares-1753965_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-lalbenque-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-de-lalbenque-1113844-1200-630.webp",
-"src": "https://www.jds.fr/cahors/manifestations/marche-de-noel/marche-de-noel-de-lalbenque-1779773_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-lapeyrouse-fossat-oco": {
-"img": "https://www.jds.fr/medias/image/55d20442a7aa8ac7e632dd14fe71e8f38da1c49df83c6e68-1103440-1200-630.webp",
-"src": "https://www.jds.fr/toulouse/manifestations/marche-de-noel/marche-de-noel-lapeyrouse-fossat-1766010_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-luzech-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-d-ensemble-pour-luzech-967573-1200-630.webp",
-"src": "https://www.jds.fr/cahors/manifestations/marche-de-noel/marche-de-noel-d-ensemble-pour-luzech-1560432_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-martres-tolosane-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-1084133-1200-630.webp",
-"src": "https://www.jds.fr/toulouse/manifestations/marche-de-noel/marche-de-noel-1737250_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-medieval-peyrilles-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-medieval-au-chateau-de-peyrilles-1072498-1200-630.webp",
-"src": "https://www.jds.fr/cahors/manifestations/marche-de-noel/marche-de-noel-medieval-au-chateau-de-peyrilles-1719354_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-mirande-avignon-oce": {
-"img": "https://static1.vaucluseenprovence.com/obt_img/950x500/7163154_1.jpg",
-"src": "https://www.provenceguide.com/fetes-et-manifestations/avignon/le-marche-de-noel-de-la-mirande/provence-7163154-1.html",
-"site": "provenceguide.com",
-"fecha": "2026-10-06"
-},
-"ev-noel-montdoumerc-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-a-montdoumerc-1113834-1200-630.webp",
-"src": "https://www.jds.fr/cahors/manifestations/marche-de-noel/marche-de-noel-a-montdoumerc-1779763_A",
 "site": "jds.fr",
 "fecha": "2026-10-06"
 },
@@ -1640,70 +218,69 @@
 "site": "jds.fr",
 "fecha": "2026-10-06"
 },
-"ev-noel-rignac-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-1107658-1200-630.webp",
-"src": "https://www.jds.fr/rodez/manifestations/marche-de-noel/marche-de-noel-1772894_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-saint-cirq-lapopie-oco": {
-"img": "https://www.jds.fr/medias/image/marche-de-noel-a-saint-cirq-lapopie-1106647-1200-630.webp",
-"src": "https://www.jds.fr/cahors/manifestations/marche-de-noel/marche-de-noel-a-saint-cirq-lapopie-1770892_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
-"ev-noel-saint-leons-oco": {
-"img": "https://www.jds.fr/medias/image/0e430da80553eeb65d359427b16a823cc85fdeb5975d6681-1076170-1200-630.webp",
-"src": "https://www.jds.fr/millau/manifestations/marche-de-noel/marche-de-noel-saint-leons-1726198_A",
-"site": "jds.fr",
-"fecha": "2026-10-06"
-},
 "ev-noel-sanctuaire-lourdes-oco": {
 "img": "https://www.jds.fr/medias/image/matchs-et-competitions-sportives-1043008-400-400.webp",
 "src": "https://www.jds.fr/lourdes/manifestations/noel-au-sanctuaire-de-lourdes-1712029_A",
 "site": "jds.fr",
 "fecha": "2026-10-06"
 },
-"ev-noel-uzes-oce": {
-"img": "https://www.uzes.fr/wp-content/uploads/2026/09/csm_Mardis_nocturnes_Uzes_1_2020_085_d8ae1d80a6-1.jpg",
-"src": "https://www.uzes.fr/loisirs-et-sorties/animations-et-festivites/animations-et-festivites-2026",
-"site": "Ville d'Uzès, site officiel",
-"fecha": "2026-12-14"
-},
-"ev-oli-verd-maials": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Esgl%C3%A9sia_barroca_a_Maials.JPG/1280px-Esgl%C3%A9sia_barroca_a_Maials.JPG",
-"src": "https://ca.wikipedia.org/wiki/Maials",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-olive-corconne-oce": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Village_de_corconne.JPG/1280px-Village_de_corconne.JPG",
-"src": "https://fr.wikipedia.org/wiki/Corconne",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-ordenes-militares-vilafames-va": {
-"img": "https://www.discovercastellon.es/wp-content/uploads/2026/07/vilafames02-1.jpg",
-"src": "https://www.discovercastellon.es/trobada-ordenes-militares-vilafames/",
-"site": "Discover Castellon",
-"fecha": "2026-10-06"
-},
-"ev-parque-infantil-navidad-calamocha-te": {
-"error": "generica",
-"fecha": "2026-12-14",
+"ev-parc-nadal-cerdanyola": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
 "wiki": 1
 },
-"ev-patate-thueyts-oce": {
-"img": "https://flanerbouger.fr/storage/events/832297/potatoes.jpg",
-"src": "https://flanerbouger.fr/events/fetes-locales/07330-fete-de-la-patate-thueyts-832297",
-"site": "FlânerBouger",
-"fecha": "2026-10-06"
+"ev-parc-nadal-reus": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
 },
-"ev-pelerinage-saintes-maries-oce": {
-"img": "https://www.saintsdeprovence.com/wp-content/uploads/2013/10/cropped-cropped-cropped-ban-2.jpg",
-"src": "https://www.saintsdeprovence.com/pelerinage-doctobre-2026-saintes-maries-de-la-mer/",
-"site": "Association de soutien à la tradition de",
-"fecha": "2026-10-06"
+"ev-parque-infantil-navidad-calamocha-te": {
+"img": "https://ecodeteruel.tv/wp-content/uploads/2026/01/autoclassic-alcaniz-2023-visita-este-puente-un-centenar-de-vehiculos-historicos_2_790x454.jpeg",
+"src": "https://ecodeteruel.tv/ferias-teruel-2026-un-ano-de-ferias-con-sabor-a-trufa-jamon-y-motor/",
+"site": "Eco de Teruel",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-ardevol": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/25/000/26/annexos/0a(1)(12)(1).jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500026",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-bascara": {
+"img": "https://www.elpessebre.cat/wp-content/uploads/2024/09/DSF4770-1500x630.jpg",
+"src": "https://www.elpessebre.cat/",
+"site": "elpessebre.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-brunyola": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/23/000/05/annexos/Brunyola-Pessebre-Vivent-imatge3.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112300005",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-calonge": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/25/000/60/annexos/Calonge-Pessebre-Vivent-imatge2.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500060",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-canyelles": {
+"img": "https://www.canyelles.cat/images/stories/Cultura/2026_Cartell_Pessebre_vivent_.jpg",
+"src": "https://www.canyelles.cat/festes-cultura-i-patrimoni/el-pessebre-vivent-de-canyelles-torna-els-dies-9-i-10-de-gener-per-celebrar-la-seva-20a-edicio",
+"site": "canyelles.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-castell-aro": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/19/000/32/annexos/Castell-dAro-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111900032",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-corbera": {
+"img": "https://tickets.pessebrecorbera.cat/wp-content/uploads/2024/08/Grupo-19.png",
+"src": "https://tickets.pessebrecorbera.cat/",
+"site": "Tickets Pessebre Corbera",
+"fecha": "2026-12-26"
 },
 "ev-pessebre-espluga": {
 "img": "https://i0.wp.com/pessebredelespluga.com/wp-content/uploads/2026/03/pessebre-vivent-2024-blai-rosell-cabrol-145.jpg?fit=900%2C1200&ssl=1",
@@ -1711,136 +288,172 @@
 "site": "Associació del Pessebre Vivent de l'Espl",
 "fecha": "2026-10-06"
 },
-"ev-pessebre-estels": {
-"img": "https://www.hospitalet-valldellors.cat/en/schedule/pessebre-dels-estels-2026/@@images/image/large",
-"src": "https://www.hospitalet-valldellors.cat/en/schedule/pessebre-dels-estels-2026",
-"site": "L",
-"fecha": "2026-10-06"
+"ev-pessebre-fals": {
+"img": "https://pessebre.cat/wp-content/uploads/2026/12/Pessebre-Vivent-del-Bages-–-La-cova-del-naixement.jpg",
+"src": "https://pessebre.cat/",
+"site": "Pessebre Vivent del Bages a les Torres d",
+"fecha": "2026-12-26"
 },
-"ev-planetalleres-castello-va": {
-"img": "https://castellonturismo.org/wp-content/uploads/2025/12/GAMA2021-05-29-1015-scaled.jpg",
-"src": "https://castellonturismo.org/calendario/",
-"site": "Castellon Turismo",
-"fecha": "2026-10-06"
+"ev-pessebre-figueres": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/14/000/38/annexos/figueres-esglesia-parroquial-de-sant-pere.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026121400038",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
 },
-"ev-pomme-prades-oce": {
-"img": "https://flanerbouger.fr/storage/events/864198/apple-1702316__340.jpg",
-"src": "https://flanerbouger.fr/events/fetes-locales/07380-fete-de-la-pomme-prades-864198",
-"site": "FlânerBouger",
-"fecha": "2026-10-06"
+"ev-pessebre-fontcoberta": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/01/000/62/annexos/Fontcoberta-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120100062",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
 },
-"ev-pratdip-llegendari": {
-"img": "https://totnens.cat/wp-content/uploads/2023/09/pratdip-llegendari.jpg",
-"src": "https://totnens.cat/festival-pratdip-llegendari/",
-"site": "totnens",
-"fecha": "2026-10-06"
+"ev-pessebre-gunyoles": {
+"img": "https://pessebrelesgunyoles.cat/wp-content/uploads/2026/12/cartell_pessebre_2026_ab-724x1024.jpg",
+"src": "https://pessebrelesgunyoles.cat/",
+"site": "pessebrelesgunyoles.cat",
+"fecha": "2026-12-26"
 },
-"ev-primer-corte-miel-ayora-va": {
-"img": "https://www.valenciabonita.es/wp-content/uploads/2026/09/Primer-Corte-de-la-Miel-de-Ayora-2026.jpg",
-"src": "https://www.valenciabonita.es/2026/09/29/primer-corte-de-la-miel-de-ayora-2026/",
-"site": "Valenciabonita",
-"fecha": "2026-10-06"
-},
-"ev-purissima-sant-boi": {
+"ev-pessebre-jesus": {
 "error": "sin-imagen",
-"fecha": "2026-12-14",
+"fecha": "2026-12-26",
 "wiki": 1
 },
-"ev-reus-1900-festa-modernista": {
-"img": "https://diaridigital.tarragona21.com/wp-content/uploads/2026/09/dones1-1.jpg",
-"src": "https://diaridigital.tarragona21.com/la-reus-1900-festa-modernista-convertira-la-ciutat-en-escenari-de-lany-gaudi/",
-"site": "DiariTots21",
-"fecha": "2026-10-06"
+"ev-pessebre-joanetes": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/23/000/43/annexos/Joanetes-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112300043",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-llemena": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/03/000/32/annexos/Sant-Martí-de-Llémena-Pessebre-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120300032",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-llers": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/02/000/10/annexos/Llers-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120200010",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-macanet-selva": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/02/000/13/annexos/Maçanet-de-la-Selva-Pessebre-Vivent-imatge2.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120200013",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-martorelles": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/25/000/12/annexos/martorelles-3.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500012",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-nit-viva": {
+"img": "https://www.nitviva.cat/wp-content/uploads/2026/11/nitviva-text-clar-nitid-1024x174.png",
+"src": "https://nitviva.cat/",
+"site": "nitviva.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-pals": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/19/000/36/annexos/Pals-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026111900036",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-peralada": {
+"img": "https://images.hoobaweb.com/2624/img-480-206/diseno-sin-titulo-1-2710568.png",
+"src": "https://www.visitperalada.cat/ca/agenda/pessebre-vivent/",
+"site": "Ajuntament de Peralada",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-pobla-montornes": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-pessebre-prats-de-rei": {
+"img": "http://www.acrsigarra.cat/pessebreprats/wp-content/uploads/2011/06/no-recorregut4.jpg",
+"src": "https://www.acrsigarra.cat/pessebreprats/?page_id=69",
+"site": "acrsigarra.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-ribes": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/25/000/18/annexos/ribes-3.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500018",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-rupit": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-pessebre-sant-feliu-llob": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-pessebre-sant-feliu-raco": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/02/000/23/annexos/pessebre sfr.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026120200023",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-sant-fost": {
+"img": "http://www.pessebreviventsantfost.cat/wp-content/uploads/2022/10/Pastoret.png",
+"src": "https://www.pessebreviventsantfost.cat/",
+"site": "Pessebre Vivent Sant Fost",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-sant-guim": {
+"img": "http://pessebre.org/wp-content/uploads/2021/11/026-0-Cuina-e1636822461490.jpg",
+"src": "https://pessebre.org/",
+"site": "Pessebre Vivent de Sant Guim de la Plana",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-seu-urgell": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/25/000/24/annexos/0a(1)(12)(1).jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500024",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-tona": {
+"img": "http://pessebre-vivent-osona.cat/wp-content/uploads/2016/10/TITOL-CAPÇALERA.jpg",
+"src": "https://pessebre-vivent-osona.cat/",
+"site": "pessebre-vivent-osona.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-vila-sacra": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/11/25/000/58/annexos/Vila-sacra-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026112500058",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-pessebre-vilablareix": {
+"img": "https://agenda.cultura.gencat.cat:443/content/dam/agenda/ca/activitats/2026/12/16/000/08/annexos/Vilablareix-Pessebre-Vivent-imatge1.jpg",
+"src": "https://agenda.cultura.gencat.cat/ca/activitat.html/2026121600008",
+"site": "agenda.cultura.gencat.cat",
+"fecha": "2026-12-26"
+},
+"ev-reis-igualada": {
+"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Benvingut_Patge_Faruk_a_Les_Comes_-_desembre_2013_b.JPG/1280px-Benvingut_Patge_Faruk_a_Les_Comes_-_desembre_2013_b.JPG",
+"src": "https://ca.wikipedia.org/wiki/Festa_dels_Reis_d%27Igualada",
+"site": "Wikipedia",
+"fecha": "2026-12-26"
+},
+"ev-reis-palautordera": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
+},
+"ev-reis-sant-cugat": {
+"error": "sin-imagen",
+"fecha": "2026-12-26",
+"wiki": 1
 },
 "ev-salon-santonniers-arles-oce": {
 "img": "https://www.myprovence.fr/sites/default/files/poi/6536760/38315432_2026-04-24T06492026500040888895.jpg",
 "src": "https://www.myprovence.fr/agenda/exposition/arles/le-salon-des-santonniers",
 "site": "MyProvence",
-"fecha": "2026-10-06"
-},
-"ev-sant-andreu-manresa": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-sant-andreu-torroella": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-sant-martiria-banyoles": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-santa-llucia-canyelles": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-santa-llucia-manresa": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-sarroca-medieval": {
-"img": "https://totnens.cat/wp-content/uploads/2024/07/fires-medievals-00.jpg",
-"src": "https://totnens.cat/fires-medievals-de-catalunya/",
-"site": "totnens",
-"fecha": "2026-10-06"
-},
-"ev-sobre-ruedas-teruel-te": {
-"img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Plaza_de_toros_de_Teruel.jpg/1280px-Plaza_de_toros_de_Teruel.jpg",
-"src": "https://es.wikipedia.org/wiki/Plaza_de_toros_de_Teruel",
-"site": "Wikipedia",
-"fecha": "2026-12-14"
-},
-"ev-solsoterra": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-sorcieres-saint-chaptes-oce": {
-"img": "https://www.les-sorcieres-de-st-chaptes.com/images/2018/Affiche.jpg",
-"src": "http://www.les-sorcieres-de-st-chaptes.com/marche.html",
-"site": "les-sorcieres-de-st-chaptes.com",
-"fecha": "2026-10-06"
-},
-"ev-tardor-dolca-llavaneres": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-tgn-juga": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-tiempo-nueces-viver-va": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-titeres-alcaniz-te": {
-"img": "https://culturadearagon.es/wp-content/uploads/2026/09/Escenas-de-Otono-2026-Alcaniz.webp",
-"src": "https://culturadearagon.es/agenda-raee/escenas-de-otono-2026/",
-"site": "Cultura de Aragón",
-"fecha": "2026-10-06"
-},
-"ev-tocats-bolets-montmajor": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-tots-sants-oliana": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"ev-toulouse-game-show-oco": {
-"img": "https://www.jds.fr/medias/image/cosplay-toulouse-game-show-tgs-494583-1200-630.webp",
-"src": "https://www.jds.fr/toulouse/foires-et-salons/foires/toulouse-game-show-171283_A",
-"site": "jds.fr",
 "fecha": "2026-10-06"
 },
 "ev-toulouse-space-festival-oco": {
@@ -1849,32 +462,29 @@
 "site": "jds.fr",
 "fecha": "2026-10-06"
 },
-"ev-trobada-colles-sud-montblanc": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"ev-traginers-balsareny": {
+"img": "https://festacatalunya.cat/storage/imatges/IMG129178_Pessebre-Parets-del-Valles.jpg",
+"src": "https://www.festacatalunya.cat/es/festes/festes-recreacions-historiques/festa-dels-traginers-a-balsareny",
+"site": "Festa Catalunya",
+"fecha": "2026-12-26"
 },
-"ev-turno-del-torno-manises-va": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"ev-tres-tombs-argentona": {
+"img": "https://trestombs.cat/trestombs23/wp-content/uploads/2022/10/trestombs-1.png",
+"src": "https://trestombs.cat/",
+"site": "trestombs.cat",
+"fecha": "2026-12-26"
 },
-"ev-utiel-gastronomica-va": {
-"img": "https://multimedia.comunitatvalenciana.com/57A8C9E7264D48669AA0CB8BF011E5B3/img/9ACA76411CB04EB1ABB696FBD04D9477/boton_flotante_red_webcams.png",
-"src": "https://www.comunitatvalenciana.com/es/valencia/utiel/eventos/utiel-gastronomica",
-"site": "comunitatvalenciana.com",
-"fecha": "2026-10-09"
+"ev-tres-tombs-barcelona": {
+"img": "https://trestombs.cat/trestombs23/wp-content/uploads/2022/10/trestombs-1.png",
+"src": "https://trestombs.cat/",
+"site": "trestombs.cat",
+"fecha": "2026-12-26"
 },
-"ev-vendanges-histoire-chusclan-oce": {
-"img": "https://flanerbouger.fr/img/sport decouverte.png",
-"src": "https://flanerbouger.fr/events/fetes-locales/30200-les-vendanges-de-l-histoire-chusclan-413564",
-"site": "FlânerBouger",
-"fecha": "2026-12-21"
-},
-"ev-vilamagore-medieval": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
+"ev-tres-tombs-valls": {
+"img": "https://imagenes.diaridetarragona.com/files/og_thumbnail/uploads/2026/12/21/6b296e27d3706.jpeg",
+"src": "https://www.diaridetarragona.com/camp/278757/els-tres-tombs-valls-2027-estrenaran-carro-i-recuperaran-recorregut-tradicional.html",
+"site": "Diari de Tarragona",
+"fecha": "2026-12-26"
 },
 "ev-zagalandia-barbastro-ar": {
 "error": "sin-imagen",
@@ -4921,8 +3531,8 @@
 "fecha": "2026-10-09"
 },
 "osm-n12099501272": {
-"error": "sin-imagen",
-"fecha": "2026-10-26",
+"error": "generica",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "osm-n12106094407": {
@@ -5132,8 +3742,8 @@
 "fecha": "2026-10-09"
 },
 "osm-n12228151107": {
-"error": "sin-imagen",
-"fecha": "2026-10-26",
+"error": "generica",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "osm-n12230007090": {
@@ -6945,8 +5555,8 @@
 "fecha": "2026-10-19"
 },
 "osm-w1306434916": {
-"error": "sin-imagen",
-"fecha": "2026-10-26",
+"error": "generica",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "osm-w1306440351": {
@@ -7123,10 +5733,9 @@
 "wiki": 1
 },
 "osm-w1318914355": {
-"img": "https://www.tourisme64.com/wp-content/uploads/2024/01/Vallon-de-Bious-rando-avec-enfants-001-©Gaillard-Munsch-1.jpg.webp",
-"src": "https://www.tourisme64.com/en/accommodations/camping-car-parks/uhart-mixe/ACCAMAQU064V508AC1-aire-de-service-et-stationnement-duhart-mixe/",
-"site": "Tourisme 64",
-"fecha": "2026-10-19"
+"error": "generica",
+"fecha": "2026-12-26",
+"wiki": 1
 },
 "osm-w1318918585": {
 "error": "sin-imagen",
@@ -7555,8 +6164,8 @@
 "fecha": "2026-10-12"
 },
 "osm-w159677129": {
-"error": "sin-imagen",
-"fecha": "2026-10-26",
+"error": "generica",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "osm-w159837812": {
@@ -10084,8 +8693,8 @@
 "wiki": 1
 },
 "osm-w527573111": {
-"error": "sin-imagen",
-"fecha": "2026-10-26",
+"error": "generica",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "osm-w53187371": {
@@ -10555,8 +9164,8 @@
 "fecha": "2026-10-09"
 },
 "osm-w67174963": {
-"error": "sin-imagen",
-"fecha": "2026-10-26",
+"error": "generica",
+"fecha": "2026-12-26",
 "wiki": 1
 },
 "osm-w673317950": {

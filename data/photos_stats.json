@@ -1,9 +1,9 @@
 {
- "fecha": "2026-12-21",
- "consultados": 162,
- "genericas": 5,
+ "fecha": "2026-12-26",
+ "consultados": 142,
+ "genericas": 10,
  "wiki": {
-  "wiki_req": 38,
+  "wiki_req": 62,
   "wiki_hit": 2
  },
  "errores": []
