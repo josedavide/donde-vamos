@@ -5,59 +5,104 @@ on:
   workflow_dispatch:
     inputs:
       all:
-        description: "Revisar también fotos que ya existen"
+        description: "Volver a buscar también fotos que ya existen"
         type: boolean
         default: false
   push:
     branches: [main]
     paths: [data/places.json]
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: enriquecer
   cancel-in-progress: false
 jobs:
-  photos:
+  # Lee cientos de webs ajenas: solo permiso de lectura. Los datos pasan al trabajo siguiente como fichero.
+  buscar:
     runs-on: ubuntu-latest
-    environment: github-pages
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.cambios.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
       - name: Áreas de autocaravanas de OpenStreetMap
+        id: areas
         continue-on-error: true
         run: python scripts/fetch_areas.py
       - name: Afinar coordenadas aproximadas
+        id: geo
         continue-on-error: true
         run: python scripts/geocode_aprox.py
-      - name: Buscar og:image en las fuentes
+      - name: Buscar y revisar fotos
         run: python scripts/fetch_photos.py ${{ inputs.all && '--all' || '' }}
-      - name: Guardar cambios
-        id: commit
+      - name: Avisar de lo que no se ha podido actualizar
+        if: steps.areas.outcome == 'failure' || steps.geo.outcome == 'failure'
+        run: echo "::warning::Áreas ${{ steps.areas.outcome }}, coordenadas ${{ steps.geo.outcome }}. Se conservan los datos anteriores."
+      - name: Validar datos
+        run: python scripts/validar.py
+      - name: Preparar cambios
+        id: cambios
         run: |
           git add -A data/
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git diff --cached --binary > datos.patch
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - if: steps.cambios.outputs.changed == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: datos
+          path: datos.patch
+          retention-days: 7
+  guardar:
+    needs: buscar
+    if: needs.buscar.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: datos
+          path: ${{ runner.temp }}
+      - name: Guardar cambios
+        run: |
+          # --include: el parche solo puede tocar data/. Si main ha cambiado lo mismo, falla en vez de pisarlo.
+          git apply --3way --index --include='data/*' "$RUNNER_TEMP/datos.patch"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Enriquecer datos: áreas OSM, coordenadas y fotos"
-          git pull --rebase && git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
-      # Los pushes hechos con GITHUB_TOKEN no disparan otros workflows: publicamos aquí.
-      - name: Preparar sitio
-        if: steps.commit.outputs.changed == 'true'
+          git push
+  # Los pushes hechos con GITHUB_TOKEN no disparan otros flujos: se publica desde aquí.
+  publicar:
+    needs: guardar
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+  avisar:
+    needs: [buscar, guardar, publicar]
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Abrir un aviso (uno solo mientras siga fallando)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          mkdir _site
-          cp -r index.html manifest.webmanifest sw.js assets data _site/
-          touch _site/.nojekyll
-          v="${GITHUB_SHA::7}"; sed -i "s#assets/app.css#assets/app.css?v=$v#; s#assets/app.js#assets/app.js?v=$v#; s#assets/icons.js#assets/icons.js?v=$v#" _site/index.html
-      - if: steps.commit.outputs.changed == 'true'
-        uses: actions/configure-pages@v5
-      - if: steps.commit.outputs.changed == 'true'
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - if: steps.commit.outputs.changed == 'true'
-        uses: actions/deploy-pages@v4
+          title="La actualización semanal ha fallado"
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body "Ha vuelto a fallar: $RUN_URL"
+          else gh issue create --title "$title" --body "Detalle: $RUN_URL"; fi

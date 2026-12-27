@@ -7,13 +7,14 @@ admiten autocaravanas en el radio de la web, y escribe data/areas.json.
 Descarta las que ya están en data/places.json (pernocta a menos de 250 m), que
 son las revisadas a mano. Se ejecuta en GitHub Actions (aquí sí hay red).
 """
-import json, math, time, urllib.parse, urllib.request
+import json, time, urllib.parse, urllib.request
 
-ROOT = __file__.rsplit("/scripts/", 1)[0]
+from comun import AREAS, PLACES, UA, dump_items, http_url, km, load
+
 BBOX = (39.4, -1.9, 44.6, 5.0)  # sur, oeste, norte, este (≈5 h desde Mataró)
 ENDPOINTS = ["https://overpass-api.de/api/interpreter",
              "https://overpass.kumi.systems/api/interpreter"]
-UA = "donde-vamos/1.0 (+https://github.com/josedavide/donde-vamos)"
+MIN_KEEP = 0.8  # si desaparece más del 20 % de golpe, la respuesta está incompleta
 Q = f"""[out:json][timeout:180];
 (
   nwr["tourism"="caravan_site"]({BBOX[0]},{BBOX[1]},{BBOX[2]},{BBOX[3]});
@@ -23,11 +24,6 @@ Q = f"""[out:json][timeout:180];
 out center tags;"""
 
 
-def km(a, b, c, d):
-    a, b, c, d = map(math.radians, (a, b, c, d))
-    return 6371 * 2 * math.asin(math.sqrt(math.sin((c - a) / 2) ** 2 + math.cos(a) * math.cos(c) * math.sin((d - b) / 2) ** 2))
-
-
 def overpass():
     data = urllib.parse.urlencode({"data": Q}).encode()
     for url in ENDPOINTS:
@@ -35,7 +31,11 @@ def overpass():
             try:
                 req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
                 with urllib.request.urlopen(req, timeout=240) as r:
-                    return json.load(r)["elements"]
+                    res = json.load(r)
+                # Overpass responde 200 aunque se quede sin tiempo: lo avisa en "remark"
+                if "error" in (res.get("remark") or ""):
+                    raise RuntimeError(res["remark"])
+                return res["elements"]
             except Exception as e:  # noqa: BLE001
                 print("Overpass falló:", url, e)
                 time.sleep(20)
@@ -76,13 +76,13 @@ def item(e):
         "ac7m": "si" if not camping else "desconocido",
         "precio": precio, "precio_txt": t.get("charge"),
         "descripcion": ". ".join(bits) + ". Datos de OpenStreetMap: confirma antes de ir.",
-        "consejo": None, "url": t.get("website") or t.get("contact:website") or osm, "osm": osm,
+        "consejo": None, "url": http_url(t.get("website")) or http_url(t.get("contact:website")) or osm, "osm": osm,
         "fuente": "OpenStreetMap", "nivel": 2, "verificado": t.get("check_date") or None,
     }
 
 
 def main():
-    places = json.load(open(f"{ROOT}/data/places.json", encoding="utf-8"))["items"]
+    places = load(PLACES)["items"]
     curated = [(p["lat"], p["lng"]) for p in places if p.get("capa") == "pernocta"]
     out, seen = [], set()
     for e in overpass():
@@ -93,10 +93,10 @@ def main():
             continue
         seen.add(it["id"]); out.append(it)
     out.sort(key=lambda x: x["id"])
-    with open(f"{ROOT}/data/areas.json", "w", encoding="utf-8") as f:
-        f.write('{"fuente":"OpenStreetMap (ODbL)","actualizado":"%s","items":[\n' % time.strftime("%Y-%m-%d"))
-        f.write(",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in out))
-        f.write("\n]}\n")
+    before = len(load(AREAS, {"items": []})["items"])
+    if len(out) < before * MIN_KEEP:
+        raise SystemExit(f"Overpass solo devuelve {len(out)} áreas y había {before}: no se toca areas.json")
+    dump_items(AREAS, {"fuente": "OpenStreetMap (ODbL)", "actualizado": time.strftime("%Y-%m-%d")}, out)
     print(f"Áreas/campings de OSM: {len(out)} (sin contar las {len(curated)} revisadas a mano)")
 
 

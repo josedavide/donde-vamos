@@ -11,20 +11,20 @@ Orden de búsqueda por punto:
 Después comprueba que la imagen se descarga sin cabecera Referer (hotlink) y
 que no es diminuta.
 
-Uso:  python scripts/fetch_photos.py [--all] [--limit N]
-  --all    vuelve a comprobar también los puntos que ya tienen foto
+Uso:  python scripts/fetch_photos.py [--all] [--limit N] [--recheck N]
+  --all      vuelve a buscar también para los puntos que ya tienen foto
+  --recheck  cuántas fotos ya encontradas comprobar en cada pasada (las más antiguas primero)
 No descarga imágenes: guarda la URL original y el enlace a la fuente.
+photos.json lleva solo las fotos buenas; los fallos y revisiones van en photos_estado.json.
 """
-import json, re, sys, time, argparse, html, math, threading
+import json, os, re, sys, time, argparse, html, threading
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse, quote, urlencode
 import urllib.request, urllib.error
 
-ROOT = __file__.rsplit("/scripts/", 1)[0]
-PLACES = f"{ROOT}/data/places.json"
-AREAS = f"{ROOT}/data/areas.json"
-PHOTOS = f"{ROOT}/data/photos.json"
+from comun import AREAS, DATA, PHOTOS, PHOTOS_STATE, PLACES, dump_map, km, load, write_text
+
 UA = "Mozilla/5.0 (compatible; donde-vamos/1.1; +https://josedavide.github.io/donde-vamos/)"
 WIKI_UA = "donde-vamos/1.1 (https://github.com/josedavide/donde-vamos; mapa de salidas familiar)"
 META_RE = [
@@ -45,11 +45,6 @@ WIKI_LAST = [0.0]
 
 def safe_url(u):
     return quote(u, safe=":/?&=#%+,;@!$'()*[]~")
-
-
-def km(a, b, c, d):
-    a, b, c, d = map(math.radians, (a, b, c, d))
-    return 6371 * 2 * math.asin(math.sqrt(math.sin((c - a) / 2) ** 2 + math.cos(a) * math.cos(c) * math.sin((d - b) / 2) ** 2))
 
 
 def get(url, timeout=15, headers=None, maxbytes=700_000):
@@ -193,14 +188,16 @@ def work(args):
     try:
         return _work(args)
     except Exception as e:  # noqa: BLE001
-        return args[0]["id"], {"error": type(e).__name__, "fecha": TODAY}
+        print("error", args[0]["id"], repr(e))
+        return args[0]["id"], {"error": "red", "fecha": TODAY}
 
 
 def _work(args):
     p, generic = args
     url = p.get("url")
     cands, site = ([], "") if not url or "openstreetmap.org" in url or generic is None else page_candidates(url)
-    if cands is None:
+    down = cands is None
+    if down:
         cands, site = [], ""
     for u in cands:
         if u in generic:
@@ -215,7 +212,26 @@ def _work(args):
         c = commons_image(p)
         if c and image_ok(c["img"]):
             return p["id"], c
-    return p["id"], {"error": "sin-imagen", "fecha": TODAY, "wiki": 1}
+    return p["id"], {"error": "red" if down else "sin-imagen", "fecha": TODAY, "wiki": 1}
+
+
+def recheck(photos, state, items, n):
+    """Comprueba las n fotos que hace más tiempo que no se miran. Devuelve los ids cuya foto
+    ha fallado en dos revisiones de días distintos (un fallo suelto puede ser pasajero)."""
+    known = {p["id"] for p in items}
+    ids = sorted((k for k in photos if k in known), key=lambda k: state.get(k, {}).get("rev") or photos[k].get("fecha") or "")[:n]
+    dead = set()
+    with ThreadPoolExecutor(8) as ex:
+        for pid, ok in zip(ids, ex.map(lambda k: image_ok(photos[k]["img"]), ids)):
+            st = state.get(pid, {})
+            if ok:
+                state[pid] = {"rev": TODAY}
+            elif st.get("fallo") and st["fallo"] != TODAY:
+                dead.add(pid)
+            else:
+                state[pid] = {"rev": st.get("rev", ""), "fallo": TODAY}
+    print(f"Fotos revisadas: {len(ids)}; caídas: {len(dead)}", flush=True)
+    return dead
 
 
 def main():
@@ -223,62 +239,69 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--retry-days", type=int, default=60, help="reintentar los fallidos hace más de N días")
+    ap.add_argument("--recheck", type=int, default=250, help="cuántas fotos ya encontradas comprobar en cada pasada")
     a = ap.parse_args()
-    items = json.load(open(PLACES, encoding="utf-8"))["items"]
-    try:
-        items += [x for x in json.load(open(AREAS, encoding="utf-8"))["items"] if x.get("url") and "openstreetmap.org" not in x["url"]]
-    except Exception:  # noqa: BLE001
-        pass
-    try:
-        photos = json.load(open(PHOTOS, encoding="utf-8"))
-    except Exception:  # noqa: BLE001
-        photos = {}
+    items = load(PLACES)["items"]
+    items += [x for x in load(AREAS, {"items": []})["items"] if x.get("url") and "openstreetmap.org" not in x["url"]]
     ids = {p["id"] for p in items}
-    photos = {k: v for k, v in photos.items() if k in ids}
-    uses = Counter(v["img"] for v in photos.values() if v.get("img"))
+    photos = {k: v for k, v in load(PHOTOS, {}).items() if k in ids}
+    state = {k: v for k, v in load(PHOTOS_STATE, {}).items() if k in ids}
+    uses = Counter(v["img"] for v in photos.values())
     generic = {u for u, n in uses.items() if n >= 3}
-    for pid, v in photos.items():  # desmarcar las genéricas para reintentarlas
-        if v.get("img") in generic:
-            photos[pid] = {"error": "generica", "fecha": v.get("fecha", "")}
+    for pid in [k for k, v in photos.items() if v["img"] in generic]:  # desmarcar las genéricas para reintentarlas
+        state[pid] = {"error": "generica", "fecha": photos.pop(pid).get("fecha", "")}
+    dead = recheck(photos, state, items, a.recheck) if a.recheck else set()
     cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - a.retry_days * 86400))
 
     def pending(p):
-        v = photos.get(p["id"]) or {}
-        if a.all or not v:
+        pid, v = p["id"], state.get(p["id"]) or {}
+        if a.all or pid in dead:
             return True
-        if v.get("img"):
+        if pid in photos:
             return False
-        return v.get("error") == "generica" or (v.get("fecha") or "") < cutoff or (v.get("error") == "sin-imagen" and not v.get("wiki"))
+        if v.get("error") == "red" and v.get("intentos", 1) < 3:  # la web no respondió: puede ser pasajero
+            return True
+        return not v or v.get("error") == "generica" or (v.get("fecha") or "") < cutoff or (v.get("error") == "sin-imagen" and not v.get("wiki"))
     todo = [p for p in items if pending(p)]
     if a.limit:
         todo = todo[: a.limit]
     print(f"Consultando {len(todo)} puntos…", flush=True)
+    before = {k: dict(v) for k, v in state.items()}
     ok = 0
+
+    def keep(pid, res):
+        nonlocal ok
+        if res.get("img"):
+            photos[pid] = res
+            state.pop(pid, None)
+            ok += 1
+        elif pid in photos and pid not in dead:
+            pass  # --all: un fallo de hoy no borra una foto que ya teníamos
+        else:
+            photos.pop(pid, None)
+            if res.get("error") == "red":
+                res["intentos"] = (before.get(pid) or {}).get("intentos", 0) + 1
+            state[pid] = res
+
     with ThreadPoolExecutor(8) as ex:
         for pid, res in ex.map(work, [(p, generic) for p in todo]):
-            if res.get("img"):
-                ok += 1
-            photos[pid] = res
+            keep(pid, res)
     # una misma imagen en 3+ sitios no representa a ninguno: segunda pasada solo con Wikipedia/Commons
-    uses = Counter(v["img"] for v in photos.values() if v.get("img"))
-    gen_ids = {p["id"] for p in items if photos.get(p["id"], {}).get("img") and uses[photos[p["id"]]["img"]] >= 3}
-    prev = json.load(open(PHOTOS, encoding="utf-8")) if True else {}
-    again = [p for p in items if p["id"] in gen_ids and not (prev.get(p["id"], {}).get("wiki") and (prev[p["id"]].get("fecha") or "") >= cutoff)]
+    uses = Counter(v["img"] for v in photos.values())
+    gen_ids = {k for k, v in photos.items() if uses[v["img"]] >= 3}
+    again = [p for p in items if p["id"] in gen_ids and not (before.get(p["id"], {}).get("wiki") and (before[p["id"]].get("fecha") or "") >= cutoff)]
     for pid in gen_ids:
-        photos[pid] = {"error": "generica", "fecha": prev.get(pid, {}).get("fecha", TODAY), "wiki": prev.get(pid, {}).get("wiki", 0)}
+        photos.pop(pid)
+        state[pid] = {"error": "generica", "fecha": before.get(pid, {}).get("fecha", TODAY), "wiki": before.get(pid, {}).get("wiki", 0)}
     print(f"Genéricas: {len(gen_ids)}; probando Wikipedia/Commons en {len(again)}…", flush=True)
     with ThreadPoolExecutor(6) as ex:
         for pid, res in ex.map(work, [(p, None) for p in again]):
-            photos[pid] = res if res.get("img") else {"error": "generica", "fecha": TODAY, "wiki": 1}
-            ok += 1 if res.get("img") else 0
+            keep(pid, res if res.get("img") else {"error": "generica", "fecha": TODAY, "wiki": 1})
     print("Wikipedia:", dict(STATS), *ERRS, sep="\n")
-    with open(f"{ROOT}/data/photos_stats.json", "w", encoding="utf-8") as f:
-        json.dump({"fecha": TODAY, "consultados": len(todo), "genericas": len(again), "wiki": dict(STATS), "errores": ERRS}, f, ensure_ascii=False, indent=1)
-    with open(PHOTOS, "w", encoding="utf-8") as f:
-        json.dump(dict(sorted(photos.items())), f, ensure_ascii=False, indent=0)
-        f.write("\n")
-    total = sum(1 for v in photos.values() if v.get("img"))
-    print(f"Nuevas fotos: {ok}. Puntos con foto: {total}/{len(items)}")
+    dump_map(PHOTOS, photos)
+    dump_map(PHOTOS_STATE, state)
+    write_text(os.path.join(DATA, "photos_stats.json"), json.dumps({"fecha": TODAY, "consultados": len(todo), "caidas": len(dead), "genericas": len(again), "wiki": dict(STATS), "errores": ERRS}, ensure_ascii=False, indent=1))
+    print(f"Nuevas fotos: {ok}. Puntos con foto: {len(photos)}/{len(items)}")
 
 
 if __name__ == "__main__":
