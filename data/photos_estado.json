@@ -4,6 +4,9 @@
 "fecha": "2026-12-26",
 "wiki": 1
 },
+"ev-belen-ayuntamiento-valencia-va": {
+"rev": "2026-12-28"
+},
 "ev-campament-reial-sabadell": {
 "error": "sin-imagen",
 "fecha": "2026-12-26",
@@ -13,6 +16,9 @@
 "error": "sin-imagen",
 "fecha": "2026-12-26",
 "wiki": 1
+},
+"ev-fr-barcares-christmas-tour": {
+"rev": "2026-12-28"
 },
 "ev-fr-collioure-lumiere-sur-mer": {
 "error": "generica",
@@ -29,6 +35,12 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ev-fr-feeries-noel-narbonne": {
+"rev": "2026-12-28"
+},
+"ev-fr-noche-des-neiges": {
+"rev": "2026-12-28"
+},
 "ev-fr-noel-canet": {
 "error": "generica",
 "fecha": "2026-12-14",
@@ -44,10 +56,19 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ev-fr-village-noel-barcares": {
+"rev": "2026-12-28"
+},
 "ev-lapislazuli-fraga-ar": {
 "error": "sin-imagen",
 "fecha": "2026-11-02",
 "wiki": 1
+},
+"ev-marche-gras-gimont-oco": {
+"rev": "2026-12-28"
+},
+"ev-marche-gras-samatan-oco": {
+"rev": "2026-12-28"
 },
 "ev-marche-noel-toulouse-oco": {
 "error": "sin-imagen",
@@ -74,6 +95,10 @@
 "fecha": "2026-12-26",
 "wiki": 1
 },
+"ev-mon-magic-seu": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "ev-nadal-girona": {
 "error": "sin-imagen",
 "fecha": "2026-12-26",
@@ -88,6 +113,10 @@
 "error": "sin-imagen",
 "fecha": "2026-12-26",
 "wiki": 1
+},
+"ev-nadal-reis-montblanc": {
+"rev": "",
+"fallo": "2026-12-28"
 },
 "ev-nadal-reis-vilanova": {
 "error": "sin-imagen",
@@ -104,6 +133,21 @@
 "fecha": "2026-12-26",
 "wiki": 1
 },
+"ev-navidad-zaragoza-ar": {
+"rev": "2026-12-28"
+},
+"ev-noel-beziers-oce": {
+"rev": "2026-12-28"
+},
+"ev-noel-montpellier-oce": {
+"rev": "2026-12-28"
+},
+"ev-noel-palavas-oce": {
+"rev": "2026-12-28"
+},
+"ev-noel-sanctuaire-lourdes-oco": {
+"rev": "2026-12-28"
+},
 "ev-parc-nadal-cerdanyola": {
 "error": "sin-imagen",
 "fecha": "2026-12-26",
@@ -113,6 +157,9 @@
 "error": "sin-imagen",
 "fecha": "2026-12-26",
 "wiki": 1
+},
+"ev-pessebre-espluga": {
+"rev": "2026-12-28"
 },
 "ev-pessebre-jesus": {
 "error": "sin-imagen",
@@ -144,55 +191,195 @@
 "fecha": "2026-12-26",
 "wiki": 1
 },
+"ev-salon-santonniers-arles-oce": {
+"rev": "2026-12-28"
+},
+"ev-toulouse-space-festival-oco": {
+"rev": "2026-12-28"
+},
 "ev-zagalandia-barbastro-ar": {
 "error": "sin-imagen",
 "fecha": "2026-11-02",
 "wiki": 1
+},
+"na-aiguamolls-emporda": {
+"rev": "2026-12-28"
+},
+"na-aiguestortes-boi": {
+"rev": "2026-12-28"
+},
+"na-ar-ordesa-cascadas": {
+"rev": "2026-12-28"
+},
+"na-ar-pasarelas-alquezar": {
+"rev": "",
+"fallo": "2026-12-28"
 },
 "na-ar-selva-oza": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-ar-valle-pineta": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-bouillouses": {
+"rev": "2026-12-28"
+},
 "na-brama-boumort": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"na-cala-montgo": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-cami-ronda-calella-llafranc": {
+"rev": "2026-12-28"
+},
+"na-cami-ronda-sant-pol-calella": {
+"rev": "2026-12-28"
+},
+"na-cap-bear": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-cap-de-creus-tudela": {
+"rev": "2026-12-28"
+},
+"na-cap-leucate": {
+"rev": "2026-12-28"
+},
+"na-cap-salou-calas": {
+"rev": "2026-12-28"
 },
 "na-carança": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-cascade-gincla": {
+"rev": "2026-12-28"
+},
 "na-castell-eramprunya": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"na-chulilla-va": {
+"rev": "2026-12-28"
 },
 "na-cirerers-sant-climent": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-coves-meravelles": {
+"rev": "2026-12-28"
+},
+"na-coves-salnitre": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-dunes-sant-pere-pescador": {
+"rev": "2026-12-28"
+},
+"na-empuries-portitxol": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-espadan-eslida-va": {
+"rev": "2026-12-28"
+},
+"na-estany-ivars": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-estany-montcortes": {
+"rev": "2026-12-28"
+},
+"na-estany-sils": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-estrets-arnes": {
+"rev": "2026-12-28"
+},
+"na-fageda-grevolosa": {
+"rev": "2026-12-28"
+},
+"na-fageda-retaule": {
+"rev": "2026-12-28"
+},
+"na-galamus": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-gorg-blau-sant-aniol": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-gorg-can-poeti": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "na-gorg-mola-corbera": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-gorg-sort-aiguafreda": {
+"rev": "2026-12-28"
+},
+"na-gorgs-febro": {
+"rev": "2026-12-28"
+},
+"na-gorgs-tenes": {
+"rev": "2026-12-28"
+},
 "na-hoz-calomarde-te": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
+},
+"na-lago-puigcerda": {
+"rev": "2026-12-28"
+},
+"na-les-angles-nieve": {
+"rev": "2026-12-28"
+},
+"na-les-llosses-riera": {
+"rev": "2026-12-28"
+},
+"na-liausson-oce": {
+"rev": "2026-12-28"
 },
 "na-lles-nordic": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-mare-deu-mont": {
+"rev": "2026-12-28"
+},
 "na-masmut-te": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
+},
+"na-montsacopa-olot": {
+"rev": "2026-12-28"
+},
+"na-montserrat": {
+"rev": "2026-12-28"
+},
+"na-na-bardenas": {
+"rev": "",
+"fallo": "2026-12-28"
 },
 "na-na-bertiz": {
 "error": "sin-imagen",
@@ -210,44 +397,143 @@
 "wiki": 1
 },
 "na-na-selva-irati": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
+},
+"na-na-urederra": {
+"rev": "",
+"fallo": "2026-12-28"
 },
 "na-na-vv-plazaola": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-oco-autoire": {
+"rev": "2026-12-28"
+},
+"na-oco-gavarnie": {
+"rev": "2026-12-28"
+},
+"na-oco-lac-gaube": {
+"rev": "2026-12-28"
+},
+"na-oco-lac-lourdes": {
+"rev": "2026-12-28"
+},
+"na-oco-montpellier-vieux": {
+"rev": "2026-12-28"
+},
+"na-oco-payolle": {
+"rev": "2026-12-28"
+},
+"na-oco-pic-jer": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-oco-pic-midi": {
+"rev": "2026-12-28"
+},
+"na-oco-pont-espagne": {
+"rev": "2026-12-28"
+},
+"na-oco-sidobre": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "na-oliveres-ulldecona": {
 "error": "sin-imagen",
 "fecha": "2026-12-21",
 "wiki": 1
+},
+"na-orgues-ille": {
+"rev": "2026-12-28"
 },
 "na-palmar-barca-va": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-panta-de-sau": {
+"rev": "2026-12-28"
+},
+"na-paulilles": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "na-pi-gros-senia": {
 "error": "sin-imagen",
 "fecha": "2026-12-21",
 "wiki": 1
+},
+"na-platja-castell": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-platja-de-pals": {
+"rev": "2026-12-28"
+},
+"na-platja-sant-pol-sagaro": {
+"rev": "2026-12-28"
 },
 "na-playa-peniscola-va": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-pont-arc-pr": {
+"rev": "2026-12-28"
+},
 "na-pont-diable-oce": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-port-comte-raquetas": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-puigsacalm": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-punta-fangar": {
+"rev": "2026-12-28"
+},
 "na-racou-sentier-littoral": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"na-reserva-sebes": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-route-gorges-ardeche-pr": {
+"rev": "2026-12-28"
+},
+"na-sa-tuna-aiguafreda": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-salagou-oce": {
+"rev": "2026-12-28"
+},
+"na-salt-de-sallent-rupit": {
+"rev": "2026-12-28"
+},
+"na-salt-del-grill": {
+"rev": "2026-12-28"
+},
+"na-salt-olla-hostalets": {
+"rev": "2026-12-28"
+},
+"na-sant-maurici": {
+"rev": "2026-12-28"
+},
+"na-santuari-angels": {
+"rev": "2026-12-28"
 },
 "na-santuari-corredor": {
 "error": "sin-imagen",
@@ -259,6 +545,9 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"na-sentier-rousty-pr": {
+"rev": "2026-12-28"
+},
 "na-serra-cardo-rasquera": {
 "error": "sin-imagen",
 "fecha": "2026-12-21",
@@ -268,6 +557,36 @@
 "error": "sin-imagen",
 "fecha": "2026-12-21",
 "wiki": 1
+},
+"na-set-gorgs-campdevanol": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-siurana": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"na-tavertet": {
+"rev": "2026-12-28"
+},
+"na-valdelinares-te": {
+"rev": "2026-12-28"
+},
+"na-vall-sant-daniel": {
+"rev": "2026-12-28"
+},
+"na-vv-baix-ebre-xerta": {
+"rev": "2026-12-28"
+},
+"na-vv-carrilet-planes-amer": {
+"rev": "2026-12-28"
+},
+"na-vv-terra-alta": {
+"rev": "2026-12-28"
+},
+"na-zoo-pirineu": {
+"rev": "",
+"fallo": "2026-12-28"
 },
 "osm-n10049532655": {
 "error": "sin-imagen",
@@ -1170,9 +1489,10 @@
 "wiki": 1
 },
 "osm-w196771967": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "osm-w198926898": {
 "error": "sin-imagen",
@@ -1280,11 +1600,6 @@
 "wiki": 1
 },
 "osm-w298506671": {
-"error": "sin-imagen",
-"fecha": "2026-12-14",
-"wiki": 1
-},
-"osm-w299822091": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
@@ -1729,11 +2044,6 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
-"osm-w67174963": {
-"error": "generica",
-"fecha": "2026-12-26",
-"wiki": 1
-},
 "osm-w673317950": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
@@ -1760,29 +2070,34 @@
 "wiki": 1
 },
 "osm-w729827410": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "osm-w730105435": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "osm-w730105438": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "osm-w730105456": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "osm-w731815331": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "osm-w73438544": {
 "error": "generica",
@@ -2004,10 +2319,25 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-alenya-ccp": {
+"rev": "2026-12-28"
+},
 "pe-alos-de-balaguer": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-amposta-casa-fusta": {
+"rev": "2026-12-28"
+},
+"pe-andorra-camping-valira": {
+"rev": "2026-12-28"
+},
+"pe-andorra-canrodes": {
+"rev": "2026-12-28"
+},
+"pe-andorra-sant-julia": {
+"rev": "2026-12-28"
 },
 "pe-anduze-oce": {
 "error": "sin-imagen",
@@ -2034,14 +2364,17 @@
 "fecha": "2026-11-02",
 "wiki": 1
 },
+"pe-ar-calatayud": {
+"rev": "2026-12-28"
+},
 "pe-ar-canfranc": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "pe-ar-fiscal": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "pe-ar-grisel": {
@@ -2055,13 +2388,16 @@
 "wiki": 1
 },
 "pe-ar-loarre": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
+"pe-ar-nuevalos": {
+"rev": "2026-12-28"
+},
 "pe-ar-sallent": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "pe-ar-sos": {
@@ -2084,6 +2420,9 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-arles-quais-pr": {
+"rev": "2026-12-28"
+},
 "pe-artesa-de-segre": {
 "error": "generica",
 "fecha": "2026-12-14",
@@ -2093,6 +2432,9 @@
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-banyoles-draga": {
+"rev": "2026-12-28"
 },
 "pe-belianes": {
 "error": "generica",
@@ -2104,10 +2446,25 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-berga-queralt": {
+"rev": "2026-12-28"
+},
+"pe-berga-resort": {
+"rev": "2026-12-28"
+},
+"pe-besalu": {
+"rev": "2026-12-28"
+},
+"pe-cadaques-wecamp": {
+"rev": "2026-12-28"
+},
 "pe-camarles-area-arrossaires": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-cambrils-platja": {
+"rev": "2026-12-28"
 },
 "pe-camping-albera-capmany": {
 "error": "sin-imagen",
@@ -2169,10 +2526,16 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-camprodon-vall": {
+"rev": "2026-12-28"
+},
 "pe-camprodon-zona-ac": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-canet-oliviers": {
+"rev": "2026-12-28"
 },
 "pe-cantallops-can-pau": {
 "error": "sin-imagen",
@@ -2183,6 +2546,15 @@
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-carcassonne": {
+"rev": "2026-12-28"
+},
+"pe-castellar-de-nhug": {
+"rev": "2026-12-28"
+},
+"pe-castellgali": {
+"rev": "2026-12-28"
 },
 "pe-castello-de-farfanya": {
 "error": "generica",
@@ -2199,10 +2571,25 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-collioure-cap-dourats": {
+"rev": "2026-12-28"
+},
+"pe-colonia-guell": {
+"rev": "2026-12-28"
+},
 "pe-culla-ccp-va": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-delta-taiga": {
+"rev": "2026-12-28"
+},
+"pe-deltebre": {
+"rev": "2026-12-28"
+},
+"pe-empuriabrava": {
+"rev": "2026-12-28"
 },
 "pe-falset-area": {
 "error": "sin-imagen",
@@ -2214,10 +2601,19 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-figueres-exstoso": {
+"rev": "2026-12-28"
+},
 "pe-folgueroles": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-girona-vayreda": {
+"rev": "2026-12-28"
+},
+"pe-gironella": {
+"rev": "2026-12-28"
 },
 "pe-guimera": {
 "error": "generica",
@@ -2229,10 +2625,34 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-la-seu-durgell": {
+"rev": "2026-12-28"
+},
+"pe-laldea": {
+"rev": "2026-12-28"
+},
+"pe-le-barcares": {
+"rev": "2026-12-28"
+},
+"pe-le-boulou": {
+"rev": "2026-12-28"
+},
+"pe-lescala-empuries-oils": {
+"rev": "2026-12-28"
+},
 "pe-lesquirol-cantonigros": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-lestartit-costa-brava-area": {
+"rev": "2026-12-28"
+},
+"pe-llanca": {
+"rev": "2026-12-28"
+},
+"pe-lleida-barris-nord": {
+"rev": "2026-12-28"
 },
 "pe-lleida-camping-car-park-sanui": {
 "error": "sin-imagen",
@@ -2259,10 +2679,17 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-monistrol-montserrat": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "pe-montroig-playa-y-fiesta": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-montserrat-monestir": {
+"rev": "2026-12-28"
 },
 "pe-morella-ccp-va": {
 "error": "sin-imagen",
@@ -2275,13 +2702,13 @@
 "wiki": 1
 },
 "pe-na-baquedano": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "pe-na-irache": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "pe-na-isaba": {
@@ -2304,20 +2731,74 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-nomadic-va": {
+"rev": "2026-12-28"
+},
 "pe-oasis-montseny": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-oco-albi": {
+"rev": "2026-12-28"
+},
+"pe-oco-cite-espace": {
+"rev": "2026-12-28"
+},
+"pe-oco-cordes": {
+"rev": "2026-12-28"
+},
+"pe-oco-couvertoirade": {
+"rev": "2026-12-28"
+},
+"pe-oco-gavarnie": {
+"rev": "2026-12-28"
+},
+"pe-oco-lourdes-gave": {
+"rev": "2026-12-28"
+},
+"pe-oco-lourdes-gosun": {
+"rev": "2026-12-28"
+},
+"pe-oco-luchon": {
+"rev": "2026-12-28"
 },
 "pe-oco-millau": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-oco-padirac": {
+"rev": "2026-12-28"
+},
+"pe-oco-rocamadour-p1": {
+"rev": "2026-12-28"
+},
+"pe-oco-rocamadour-p4": {
+"rev": "2026-12-28"
+},
+"pe-oco-saint-bertrand": {
+"rev": "2026-12-28"
+},
+"pe-oco-saint-cirq": {
+"rev": "2026-12-28"
+},
+"pe-oco-saint-gaudens": {
+"rev": "2026-12-28"
+},
 "pe-oco-sainte-eulalie": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-olot-santa-coloma": {
+"rev": "2026-12-28"
+},
+"pe-palamos-autocaravaning": {
+"rev": "2026-12-28"
+},
+"pe-palamos-emporda-area": {
+"rev": "2026-12-28"
 },
 "pe-parking-ac-arties": {
 "error": "sin-imagen",
@@ -2333,6 +2814,9 @@
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-peniscola-rotonda-va": {
+"rev": "2026-12-28"
 },
 "pe-pla-ermita-taull": {
 "error": "sin-imagen",
@@ -2369,10 +2853,19 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-ripoll-can-guetes": {
+"rev": "2026-12-28"
+},
+"pe-ripoll-devesa": {
+"rev": "2026-12-28"
+},
 "pe-rocallaura": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-roses-park": {
+"rev": "2026-12-28"
 },
 "pe-rubielos-te": {
 "error": "sin-imagen",
@@ -2449,10 +2942,19 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-saint-cyprien": {
+"rev": "2026-12-28"
+},
+"pe-saint-guilhem-d4-oce": {
+"rev": "2026-12-28"
+},
 "pe-sainte-marie-night4campingcar": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-saintes-maries-d85a-pr": {
+"rev": "2026-12-28"
 },
 "pe-salagou-ccp-oce": {
 "error": "sin-imagen",
@@ -2469,6 +2971,18 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-sant-gregori": {
+"rev": "2026-12-28"
+},
+"pe-sant-hilari": {
+"rev": "2026-12-28"
+},
+"pe-sant-joan-abadesses": {
+"rev": "2026-12-28"
+},
+"pe-sant-joan-les-fonts": {
+"rev": "2026-12-28"
+},
 "pe-sant-julia-vilatorta": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
@@ -2479,10 +2993,22 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-santa-pau-lava": {
+"rev": "2026-12-28"
+},
+"pe-santa-pau-mas-patxet": {
+"rev": "2026-12-28"
+},
+"pe-tarragona-budallera": {
+"rev": "2026-12-28"
+},
 "pe-tarrega-joan-tous": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-taull-camping": {
+"rev": "2026-12-28"
 },
 "pe-teruel-planos-te": {
 "error": "sin-imagen",
@@ -2500,14 +3026,21 @@
 "wiki": 1
 },
 "pe-torres-albarracin-te": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
+},
+"pe-torroella-la-granja": {
+"rev": "2026-12-28"
 },
 "pe-ultramort-camperfarm": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"pe-uzes-saint-firmin-oce": {
+"rev": "2026-12-28"
 },
 "pe-val-daran-camper-park": {
 "error": "sin-imagen",
@@ -2524,6 +3057,15 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-vic": {
+"rev": "2026-12-28"
+},
+"pe-vila-seca-portaventura": {
+"rev": "2026-12-28"
+},
+"pe-viladrau": {
+"rev": "2026-12-28"
+},
 "pe-vilanova-sau": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
@@ -2534,9 +3076,19 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"pe-xirivella-va": {
+"rev": "2026-12-28"
+},
+"ru-andorra-lagos": {
+"rev": "2026-12-28"
+},
+"ru-ar-huesca-6dias": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "ru-ar-pirineo-3dias": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "ru-ardeche-cece-autocaravanas-pr": {
@@ -2544,60 +3096,226 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ru-ariege-prehistoria-castillos": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-baix-emporda-medieval": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-bergueda": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "ru-camarga-acpasion-pr": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"ru-castillos-cataros": {
+"rev": "2026-12-28"
+},
+"ru-cerdanya-francesa-capcir": {
+"rev": "2026-12-28"
+},
+"ru-cerdanya-ninos": {
+"rev": "2026-12-28"
+},
+"ru-conflent-vallee-tet": {
+"rev": "2026-12-28"
+},
+"ru-costa-brava-norte-sant-pere-rodes": {
+"rev": "2026-12-28"
+},
+"ru-cote-vermeille": {
+"rev": "2026-12-28"
+},
+"ru-delta-ebre-familia": {
+"rev": "2026-12-28"
+},
+"ru-garrotxa-volcanes-santa-pau": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-golf-roses-empuries-medes": {
+"rev": "",
+"fallo": "2026-12-28"
 },
 "ru-herault-salagou-guilhem-oce": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ru-matarranya": {
+"rev": "2026-12-28"
+},
+"ru-morella": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "ru-na-pirineo-navarro-3dias": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
 },
 "ru-na-tierra-estella-baztan": {
-"error": "generica",
-"fecha": "2026-12-14",
+"error": "sin-imagen",
+"fecha": "2026-12-28",
 "wiki": 1
+},
+"ru-navidad-mercados-girona": {
+"rev": "2026-12-28"
 },
 "ru-nuria-queralbs": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ru-oco-hautes-pyrenees": {
+"rev": "2026-12-28"
+},
+"ru-oco-quercy-finde": {
+"rev": "2026-12-28"
+},
+"ru-oco-tarn-pueblos-familia": {
+"rev": "2026-12-28"
+},
+"ru-pallars-jussa-mont-rebei": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-penedes-vino": {
+"rev": "2026-12-28"
+},
 "ru-prades-priorat-siurana": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ru-ripolles-garrotxa-banyoles": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-rupit-collsacabra": {
+"rev": "2026-12-28"
+},
 "ru-sierra-albarracin-gudar-te": {
-"error": "generica",
-"fecha": "2026-12-14",
-"wiki": 1
+"error": "red",
+"fecha": "2026-12-28",
+"wiki": 1,
+"intentos": 1
 },
 "ru-terra-alta-miravet": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"ru-teruel-dinopolis-te": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-teruel-sunvan-te": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"ru-vall-de-boi-ninos": {
+"rev": "2026-12-28"
+},
+"vi-aiguamolls-cortalet": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-aigues-mortes-oce": {
+"rev": "2026-12-28"
+},
+"vi-alcaniz-te": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-ar-alquezar": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-ar-castillo-loarre": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-ar-estacion-canfranc": {
+"rev": "2026-12-28"
+},
+"vi-bains-dorres": {
+"rev": "2026-12-28"
+},
+"vi-bains-saint-thomas": {
+"rev": "2026-12-28"
+},
+"vi-baux-chateau-pr": {
+"rev": "2026-12-28"
+},
+"vi-beget": {
+"rev": "2026-12-28"
+},
+"vi-begur": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-bellver-cerdanya": {
+"rev": "2026-12-28"
+},
+"vi-bioparc-va": {
+"rev": "2026-12-28"
+},
+"vi-cadaques": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-calanda-te": {
+"rev": "2026-12-28"
+},
+"vi-caldea": {
+"rev": "2026-12-28"
+},
+"vi-carcassonne-cite": {
+"rev": "2026-12-28"
+},
+"vi-cardona-castell": {
+"rev": "2026-12-28"
+},
 "vi-carrieres-lumieres-pr": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"vi-castell-miravet": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-castell-montgri": {
+"rev": "2026-12-28"
 },
 "vi-castell-palau-bisbal": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"vi-castell-sant-ferran": {
+"rev": "2026-12-28"
+},
 "vi-castell-sant-joan-algars-batea": {
 "error": "sin-imagen",
 "fecha": "2026-12-21",
 "wiki": 1
+},
+"vi-castelnou": {
+"rev": "2026-12-28"
+},
+"vi-castillo-mora-te": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-caverne-pont-arc-pr": {
+"rev": "2026-12-28"
 },
 "vi-centre-aeronautic-prat": {
 "error": "sin-imagen",
@@ -2614,25 +3332,69 @@
 "fecha": "2026-12-21",
 "wiki": 1
 },
+"vi-chateau-foix": {
+"rev": "2026-12-28"
+},
+"vi-chateau-puilaurens": {
+"rev": "2026-12-28"
+},
+"vi-chateau-termes": {
+"rev": "2026-12-28"
+},
+"vi-clamouse-oce": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "vi-coll-del-moro-gandesa": {
 "error": "sin-imagen",
 "fecha": "2026-12-21",
 "wiki": 1
+},
+"vi-collioure": {
+"rev": "2026-12-28"
 },
 "vi-cova-mallada-perello": {
 "error": "sin-imagen",
 "fecha": "2026-12-21",
 "wiki": 1
 },
+"vi-coves-montserrat": {
+"rev": "2026-12-28"
+},
 "vi-cram-prat": {
 "error": "generica",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"vi-cremallera-montserrat": {
+"rev": "2026-12-28"
+},
+"vi-cremallera-nuria": {
+"rev": "2026-12-28"
+},
+"vi-cuixa": {
+"rev": "2026-12-28"
+},
+"vi-dinopolis-te": {
+"rev": "2026-12-28"
+},
+"vi-dinosauria-esperaza": {
+"rev": "2026-12-28"
+},
+"vi-dinosfera": {
+"rev": "2026-12-28"
+},
 "vi-ecozonia": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"vi-elne-cloitre": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-empuries": {
+"rev": "2026-12-28"
 },
 "vi-espai-ceretania-bolvir": {
 "error": "sin-imagen",
@@ -2644,20 +3406,58 @@
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"vi-farinera-castello": {
+"rev": "2026-12-28"
+},
+"vi-ferrocarril-mora-nova": {
+"rev": "2026-12-28"
+},
+"vi-fontfroide": {
+"rev": "2026-12-28"
+},
 "vi-formatges-cuirols": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"vi-girona-barri-vell": {
+"rev": "2026-12-28"
+},
+"vi-gouffre-cabrespine": {
+"rev": "2026-12-28"
+},
+"vi-granja-aventura-park": {
+"rev": "2026-12-28"
 },
 "vi-granja-corominas-beguda": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
 },
+"vi-granja-palautordera": {
+"rev": "",
+"fallo": "2026-12-28"
+},
 "vi-grotte-aguzou": {
 "error": "sin-imagen",
 "fecha": "2026-12-14",
 "wiki": 1
+},
+"vi-grotte-fontrabiouse": {
+"rev": "2026-12-28"
+},
+"vi-grutas-molinos-te": {
+"rev": "2026-12-28"
+},
+"vi-grutas-san-jose-va": {
+"rev": "2026-12-28"
+},
+"vi-inhospitak-te": {
+"rev": "",
+"fallo": "2026-12-28"
+},
+"vi-lastours": {
+"rev": "2026-12-28"
 },
 "vi-mines-cercs": {
 "error": "sin-imagen",
